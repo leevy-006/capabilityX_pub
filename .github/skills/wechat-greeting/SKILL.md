@@ -2,7 +2,7 @@
 name: wechat-greeting
 description: >
   Send a message to contacts via WeChat. Supports greeting generation
-  (≤50 Chinese characters and >= 20 Chinese characters) or sending custom messages.
+  (≤50 Chinese characters) or sending custom messages.
   Supports both Windows and macOS.
   Use when asked to "send greeting", "微信问候", "给暖宝发消息",
   "给某人发消息", "send message to xxx", "wechat greeting message",
@@ -51,7 +51,7 @@ When this skill is triggered:
    - If user says "发早安" / "send greeting" → generate greeting, send to all default contacts
 
 2. Generate greeting (only when needed):
-   - Length: ≤ 50 Chinese characters (strict, truncate if needed)
+   - Length: ≤ 50 Chinese characters (strict, truncate if needed), and ≥ 20 Chinese characters
    - Style: warm, natural, like talking to family
    - Themes (rotate randomly):
      - Encouragement for the day ahead
@@ -64,10 +64,10 @@ When this skill is triggered:
 3. Execute the send script:
    ```bash
    # Send to specific contact
-   python scripts/send_greeting.py --message "消息内容" --contacts "联系人名字"
+   python scripts/send_greeting.py --message "message content" --contacts "contact name"
 
    # Send to multiple contacts
-   python scripts/send_greeting.py --message "消息内容" --contacts "联系人1" "联系人2"
+   python scripts/send_greeting.py --message "message content" --contacts "contact1" "contact2"
 
    # Send to all default contacts
-   python scripts/send_greeting.py --message "消息内容"
+   python scripts/send_greeting.py --message "message content"

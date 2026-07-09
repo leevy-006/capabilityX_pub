@@ -40,16 +40,16 @@ def generate_greeting_deepseek() -> str:
     client = OpenAI(api_key=AI_API_KEY, base_url=AI_BASE_URL)
 
     prompt = """
-    你现在是我的家人，请给我发一条问候。
-    
-    要求：
-    1. 语气要温暖、自然，像日常聊天一样。
-    2. 字数控制在 50 字以内。
-    3. 可以带 1-2 个 Emoji。
-    4. 不要说教，直接表达关心或鼓励。
-    5. 直接输出内容，不要加引号，不要解释。
-    
-    今天的主题可以是：天气提醒、鼓励加油、或者简单的想念。
+    You are now my family member. Please send me a Chinesegreeting.
+
+    Requirements:
+    1. Keep the tone warm and natural, like an everyday chat.
+    2. Limit the length to under 50 words.
+    3. Include 1-2 emojis.
+    4. Do not preach or lecture; simply express care or encouragement.
+    5. Output the message directly without quotation marks or any explanations.
+
+    Today's theme can be: a weather reminder, words of encouragement, or simply missing each other.
     """
 
     try:
@@ -66,14 +66,10 @@ def generate_greeting_deepseek() -> str:
         if greeting.endswith(("」", '"', '"', "'")):
             greeting = greeting[:-1]
 
-        # if len(greeting) > 50:
-        #     print(f"⚠️ AI生成的消息超过50字（{len(greeting)}字），已截断")
-        #     greeting = greeting[:50]
-
         return greeting
 
     except Exception as e:
-        print(f"❌ 调用 AI API 失败: {e}")
+        print(f"❌ Call AI API failed: {e}")
         sys.exit(1)
 
 def send_windows(message: str, contacts: list[str]) -> None:
@@ -81,13 +77,13 @@ def send_windows(message: str, contacts: list[str]) -> None:
     try:
         from wxauto import WeChat
     except ImportError:
-        print("❌ wxauto 未安装，请运行: pip install wxauto")
+        print("❌ wxauto not installed. Please run: pip install wxauto")
         sys.exit(1)
 
     try:
         wx = WeChat()
     except Exception as e:
-        print(f"❌ 无法连接微信，请确保PC微信已登录: {e}")
+        print(f"❌ Failed to connect to WeChat. Please make sure WeChat is logged in on your PC: {e}")
         sys.exit(1)
 
     success, failed = [], []
@@ -117,7 +113,7 @@ def send_macos(message: str, contacts: list[dict]) -> None:
         capture_output=True, text=True
     )
     if "true" not in result.stdout.lower():
-        print("❌ wechat not running. Please start WeChat and log in.")
+        print("❌ WeChat not running. Please start WeChat and log in.")
         sys.exit(1)
 
     success, failed = [], []
@@ -262,7 +258,7 @@ def _print_summary(success: list[str], failed: list[tuple[str, str]]) -> None:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="发送微信早安问候（跨平台）")
+    parser = argparse.ArgumentParser(description="send WeChat greetings (cross-platform)")
     parser.add_argument("--message", "-m", required=False, help="要发送的问候语")
     parser.add_argument(
         "--contacts", "-c", nargs="+", help="指定联系人（覆盖默认列表）"
@@ -271,11 +267,6 @@ if __name__ == "__main__":
         "--dry-run", action="store_true", help="仅预览，不实际发送"
     )
     args = parser.parse_args()
-
-    # Truncate message if over 50 chars
-    # if len(args.message) > 50:
-    #     print(f"⚠️ 消息超过50字（当前{len(args.message)}字），已自动截断")
-    #     args.message = args.message[:50]
 
     if args.contacts:
         target_contacts = []
@@ -291,16 +282,16 @@ if __name__ == "__main__":
     contact_names = [c["name"] for c in target_contacts]
 
     if args.dry_run:
-        print("🔍 Dry Run 模式 - 不会实际发送")
-        print(f"📝 消息内容: {args.message}")
-        print(f"👥 目标联系人: {', '.join(contact_names)}")
-        print(f"💻 当前平台: {platform.system()}")
+        print("🔍 Dry Run mode")
+        print(f"📝 Message content: {args.message}")
+        print(f"👥 Target contacts: {', '.join(contact_names)}")
+        print(f"💻 Current platform: {platform.system()}")
         sys.exit(0)
 
     current_os = platform.system()
-    print(f"💻 检测到平台: {current_os}")
-    print(f"📝 发送消息: {args.message}")
-    print(f"👥 目标联系人: {', '.join(contact_names)}")
+    print(f"💻 Detected platform: {current_os}")
+    print(f"📝 Message to send: {args.message}")
+    print(f"👥 Target contacts: {', '.join(contact_names)}")
     print("-" * 40)
 
     if args.message:
@@ -311,7 +302,7 @@ if __name__ == "__main__":
     if current_os == "Windows":
         send_windows(message, contact_names)
     elif current_os == "Darwin":
-        send_macos(message, target_contacts)  # 传字典列表
+        send_macos(message, target_contacts)
     else:
-        print(f"❌ 不支持的平台: {current_os}，仅支持 Windows 和 macOS")
+        print(f"❌ Unsupported platform: {current_os}, only Windows and macOS are supported")
         sys.exit(1)

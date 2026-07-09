@@ -1,16 +1,16 @@
-# 环境配置指南
 
-## 通用要求
+# Environment Setup Guide
 
-- 微信桌面版已安装并保持登录状态
-- Python 3.8+ 已安装
-- 联系人名称必须与微信中的备注名/昵称完全一致
+## General Requirements
 
----
+- WeChat installed and logged in
+- Python 3.8+ installed
+- Contact names must exactly match the remarks/nicknames in WeChat
 
-## Windows 配置
+## Windows Setup
 
-### 安装依赖
+### Install Dependencies
 
 ```bash
 pip install wxauto
+```
