@@ -11,7 +11,7 @@ Please analyze the following bug data and classify it by meeting module and acce
 Based on the provided bug information, please classify the bug into the following categories:
 
 ### 1. Meeting Module Classification
-Identify which Webex meeting module this bug belongs to:
+Identify which CapxApp meeting module this bug belongs to:
 - **Settings**: Configuration, preferences, account settings
 - **Meeting Info**: Meeting link, meeting number, topic, copy meeting link
 - **Audio**: Microphone, speakers, audio quality, mute/unmute

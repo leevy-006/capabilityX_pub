@@ -405,18 +405,18 @@ Chhattisgarhi:
 Chinese (Literary):
   de_DE: Chinese (Literary)
   en_US: Chinese (Literary)
-Choose what you'd like to see first every time Webex opens.Contacts:
+Choose what you'd like to see first every time CapxApp opens.Contacts:
   de_DE: Wählen Sie die Option aus, die Sie jedes Mal als Erstes anzeigen möchten,
-    wenn Webex geöffnet wird.Nachrichten
-  en_US: Choose what you'd like to see first every time Webex opens.Contacts
-Choose what you'd like to see first every time Webex opens.Messaging:
+    wenn CapxApp geöffnet wird.Nachrichten
+  en_US: Choose what you'd like to see first every time CapxApp opens.Contacts
+Choose what you'd like to see first every time CapxApp opens.Messaging:
   de_DE: Wählen Sie die Option aus, die Sie jedes Mal als Erstes anzeigen möchten,
-    wenn Webex geöffnet wird.Nachrichten
-  en_US: Choose what you'd like to see first every time Webex opens.Messaging
-Cisco Online Privacy Statement:
-  de_DE: Cisco-Online-Datenschutzerklärung unterliegt
-  en_US: Cisco Online Privacy Statement
-  zh_CN: Cisco 在线隐私声明
+    wenn CapxApp geöffnet wird.Nachrichten
+  en_US: Choose what you'd like to see first every time CapxApp opens.Messaging
+Capx Online Privacy Statement:
+  de_DE: Capx-Online-Datenschutzerklärung unterliegt
+  en_US: Capx Online Privacy Statement
+  zh_CN: Capx 在线隐私声明
 Clapping hands:
   de_DE: Daumen hoch
   en_US: Clapping hands
@@ -577,7 +577,7 @@ Device settings:
   en_US: Device settings
   zh_CN: 设备设置
 Devices:
-  de_DE: Meine Webex-App anzeigen
+  de_DE: Meine CapxApp-App anzeigen
   en_US: Devices
   zh_CN: 设备
 Did not receive activation email:
@@ -887,9 +887,9 @@ Hide meeting controls:
   de_DE: Meeting-Steuerelemente ausblenden
   en_US: Hide meeting controls
   zh_CN: 隐藏会议控件
-Hide or show Webex controls and panels while sharing content:
-  en_US: Hide or show Webex controls and panels while sharing content
-  zh_CN: 共享内容时隐藏或显示 Webex 控件和面板
+Hide or show CapxApp controls and panels while sharing content:
+  en_US: Hide or show CapxApp controls and panels while sharing content
+  zh_CN: 共享内容时隐藏或显示 CapxApp 控件和面板
 High:
   de_DE: Hoch
   en_US: High
@@ -1130,9 +1130,9 @@ Meeting Info:
 Meeting Topic:
   de_DE: Meeting-Thema
   en_US: Meeting Topic
-Meeting auf ein Videogerät verschieben, unter Cisco Videosystem-Gruppe:
-  de_DE: Meeting auf ein Videogerät verschieben, unter Cisco Videosystem-Gruppe
-  en_US: Meeting auf ein Videogerät verschieben, unter Cisco Videosystem-Gruppe
+Meeting auf ein Videogerät verschieben, unter Capx Videosystem-Gruppe:
+  de_DE: Meeting auf ein Videogerät verschieben, unter Capx Videosystem-Gruppe
+  en_US: Meeting auf ein Videogerät verschieben, unter Capx Videosystem-Gruppe
 Meeting beenden:
   de_DE: End meeting
   en_US: Meeting beenden
@@ -1159,10 +1159,10 @@ Meeting start time:
   de_DE: Meeting-Startzeit
   en_US: Meeting start time
   zh_CN: 会议开始时间
-'Meeting templates: Webex Meetings Default':
-  de_DE: 'Meeting-Vorlagen: Webex Meetings Default'
-  en_US: 'Meeting templates: Webex Meetings Default'
-  zh_CN: 会议模板： Webex Meetings Default
+'Meeting templates: CapxApp Meetings Default':
+  de_DE: 'Meeting-Vorlagen: CapxApp Meetings Default'
+  en_US: 'Meeting templates: CapxApp Meetings Default'
+  zh_CN: 会议模板： CapxApp Meetings Default
 Meeting-Info:
   de_DE: Meeting Info
   en_US: Meeting-Info
@@ -1260,9 +1260,9 @@ More participant options:
 More, has popup, 8 of 8:
   de_DE: Weitere, mit Kontextmenü, 8 von 8
   en_US: More, has popup, 8 of 8
-Move meeting to a video device, under Cisco video system group:
-  en_US: Move meeting to a video device, under Cisco video system group
-  zh_CN: 将会议转移到视频设备上, 在 Cisco 视频系统 组下
+Move meeting to a video device, under Capx video system group:
+  en_US: Move meeting to a video device, under Capx video system group
+  zh_CN: 将会议转移到视频设备上, 在 Capx 视频系统 组下
 Music mode:
   de_DE: Für alle Stimmen optimieren
   en_US: Music mode
@@ -1346,15 +1346,15 @@ Only the host and cohosts can start and stop the summary, Checked:
 Open AI Assistant panel:
   en_US: Open AI Assistant panel
   zh_CN: 打开 AI Assistant 面板
-Open Cisco AI Assistant panel (⌃I):
-  de_DE: Bereich für Cisco AI Assistant öffnen  (⌃I)
-  en_US: Open Cisco AI Assistant panel (⌃I)
+Open Capx AI Assistant panel (⌃I):
+  de_DE: Bereich für Capx AI Assistant öffnen  (⌃I)
+  en_US: Open Capx AI Assistant panel (⌃I)
 Open Keyboard shortcuts:
   de_DE: Tastenkombinationen öffnen
   en_US: Open Keyboard shortcuts
-Open Webex Settings:
-  de_DE: Webex-Einstellungen öffnen
-  en_US: Open Webex Settings
+Open CapxApp Settings:
+  de_DE: CapxApp-Einstellungen öffnen
+  en_US: Open CapxApp Settings
 Open chat panel:
   de_DE: Chat-Bereich öffnen
   en_US: Open chat panel
@@ -1580,10 +1580,10 @@ Search for GIFs:
   de_DE: Nach GIFs suchen
   en_US: Search for GIFs
   zh_CN: 搜索 GIF
-Select Webex system mode:
-  de_DE: Webex-Systemmodus auswählen
-  en_US: Select Webex system mode
-  zh_CN: 选择 Webex 系统模式
+Select CapxApp system mode:
+  de_DE: CapxApp-Systemmodus auswählen
+  en_US: Select CapxApp system mode
+  zh_CN: 选择 CapxApp 系统模式
 Self-view location...:
   de_DE: Selbstansichtsstandort...
   en_US: Self-view location...
@@ -2001,21 +2001,21 @@ Walisisch:
 Was my name mentioned?:
   en_US: Was my name mentioned?
   zh_CN: 有人提到我的名字吗？
-Webex Meetings Default, Checked, under Standard meeting templates group:
-  de_DE: Webex Meetings Default, Aktiviert, unter Standard-Meeting-Vorlagen-Gruppe
-  en_US: Webex Meetings Default, Checked, under Standard meeting templates group
-Webex help:
-  de_DE: Webex-Hilfe
-  en_US: Webex help
-  zh_CN: Webex 帮助
-Webex scheduler:
+CapxApp Meetings Default, Checked, under Standard meeting templates group:
+  de_DE: CapxApp Meetings Default, Aktiviert, unter Standard-Meeting-Vorlagen-Gruppe
+  en_US: CapxApp Meetings Default, Checked, under Standard meeting templates group
+CapxApp help:
+  de_DE: CapxApp-Hilfe
+  en_US: CapxApp help
+  zh_CN: CapxApp 帮助
+CapxApp scheduler:
   de_DE: Wählen Sie die Option aus, die Sie jedes Mal als Erstes anzeigen möchten,
-    wenn Webex geöffnet wird.Kontakte
-  en_US: Webex scheduler
-Webex uses artificial intelligence to enhance audio:
-  de_DE: Webex verwendet künstliche Intelligenz, um die Audioqualität zu verbessern
-  en_US: Webex uses artificial intelligence to enhance audio
-  zh_CN: Webex 使用人工智能增强音频
+    wenn CapxApp geöffnet wird.Kontakte
+  en_US: CapxApp scheduler
+CapxApp uses artificial intelligence to enhance audio:
+  de_DE: CapxApp verwendet künstliche Intelligenz, um die Audioqualität zu verbessern
+  en_US: CapxApp uses artificial intelligence to enhance audio
+  zh_CN: CapxApp 使用人工智能增强音频
 Wednesday:
   de_DE: Mittwoch
   en_US: Wednesday
@@ -2051,10 +2051,10 @@ Write a message to everyone, Shift + Enter for a new line:
   de_DE: Text formatieren
   en_US: Write a message to everyone, Shift + Enter for a new line
   zh_CN: 给所有人写消息，Shift + Enter 换行
-Wählen Sie die Option aus, die Sie jedes Mal als Erstes anzeigen möchten, wenn Webex geöffnet wird.Nachrichten:
-  de_DE: Choose what you'd like to see first every time Webex opens.Messaging
+Wählen Sie die Option aus, die Sie jedes Mal als Erstes anzeigen möchten, wenn CapxApp geöffnet wird.Nachrichten:
+  de_DE: Choose what you'd like to see first every time CapxApp opens.Messaging
   en_US: Wählen Sie die Option aus, die Sie jedes Mal als Erstes anzeigen möchten,
-    wenn Webex geöffnet wird.Nachrichten
+    wenn CapxApp geöffnet wird.Nachrichten
 Yoruba:
   de_DE: Yoruba
   en_US: Yoruba
@@ -2082,9 +2082,9 @@ contact us page:
   de_DE: Seite „Kontaktieren Sie uns“
   en_US: contact us page
   zh_CN: “联系我们”页面
-converged-bts.webex.com:
-  de_DE: converged-bts.webex.com
-  en_US: converged-bts.webex.com
+converged-bts.capxApp.com:
+  de_DE: converged-bts.capxApp.com
+  en_US: converged-bts.capxApp.com
 day:
   de_DE: Tag
   en_US: day

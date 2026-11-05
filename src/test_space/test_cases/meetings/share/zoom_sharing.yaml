@@ -14,18 +14,18 @@ test_case:
     - name: "add bot to meeting"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> join rtuser030@appletestci.webex.com sharing=on with 1 ucf_api duration 5"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> join rtuser030@appletestci.capxApp.com sharing=on with 1 ucf_api duration 5"
           duration: 120
       expect_state: ""
     # add 2nd bot to increase join rate
     - name: "add bot to meeting"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> join rtuser030@appletestci.webex.com sharing=on with 1 ucf_api duration 5"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> join rtuser030@appletestci.capxApp.com sharing=on with 1 ucf_api duration 5"
           duration: 120
       expect_state: ""
     - name: "Zoom out on shared content"

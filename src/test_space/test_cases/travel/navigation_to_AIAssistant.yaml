@@ -6,7 +6,7 @@ test_case:
     - meetings/actions/start_meeting
     - travel/navigation_to_meeting
   steps:
-    - name: "Open Cisco AI Assistant panel (Alt + I)"
+    - name: "Open Capx AI Assistant panel (Alt + I)"
       action:
         type: key
         value: default

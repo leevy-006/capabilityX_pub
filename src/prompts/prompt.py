@@ -1,15 +1,15 @@
 
 def prompts_template(test_scenario):
 
-    handle_webex_app_path = "src/prompts/handle_webex_app.md"
+    handle_capxApp_app_path = "src/prompts/handle_capxApp_app.md"
 
     output_template_path = "src/prompts/output_template.md"
 
     try:
-        with open(handle_webex_app_path, "r", encoding="utf-8") as file:
+        with open(handle_capxApp_app_path, "r", encoding="utf-8") as file:
             handle_meeting_template = file.read()
     except FileNotFoundError:
-        print("File not found:", handle_webex_app_path)
+        print("File not found:", handle_capxApp_app_path)
         return None
 
     try:

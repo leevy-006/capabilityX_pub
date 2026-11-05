@@ -22,7 +22,7 @@
     "microsoft_365": "Microsoft 365",
     "lobby_customize": "Customize lobby Personalize your lobby for all the meetings you host. Edit my lobby",
     "text_input_clear": "Clear text input",
-    "webex_controls_hide": "Hide Webex controls and panels",
+    "capxApp_controls_hide": "Hide CapxApp controls and panels",
     "files_add": " Add files",
     "files_add_1": "Add files",
     "help_menu_item_1_of_5": "Get help, Menu Item, 1 of 5",
@@ -33,8 +33,8 @@
     "picture_upload_profile":"Profile picture, upload picture",
     "calling_environment_export_3_of_6": "Export Calling Environment Data, Menu Item, 3 of 6",
     "calling_environment_export_4_of_7": "Export Calling Environment Data, Menu Item, 4 of 7",
-    "webex_help_5_of_6": "Webex Help, Menu Item, 5 of 6",
-    "webex_help_6_of_7": "Webex Help, Menu Item, 6 of 7",
+    "capxApp_help_5_of_6": "CapxApp Help, Menu Item, 5 of 6",
+    "capxApp_help_6_of_7": "CapxApp Help, Menu Item, 6 of 7",
     "meeting_schedule": "Schedule a meeting, Menu Item, 2 of 3",
     "meeting_start": "Start a meeting, Menu Item, 3 of 3",
     "busy_for_30_min": "Busy for, Set busy for 30 minutes, Menu Item, 1 of 7",
@@ -45,8 +45,8 @@
     "busy_for_14_days": "Set busy for 14 days, Menu Item, 6 of 7",
     "open_settings_voice_mail":"open settings",
     "Annotate": "Annotate",
-    "Try a test Webex meeting Check out all you can do in a meeting Start": "Try a test Webex meeting Check out all you can do in a meeting Start",
+    "Try a test CapxApp meeting Check out all you can do in a meeting Start": "Try a test CapxApp meeting Check out all you can do in a meeting Start",
     "Check your mic and camera Start a meeting to make sure your mic, camera and screen share work. Start a meeting":"Check your mic and camera Start a meeting to make sure your mic, camera and screen share work. Start a meeting",
     "connct_calendar":"Connect your calendar See and manage all your meetings here. Connect",   
-    "restart_webex": " Restart Webex"
+    "restart_capxApp": " Restart CapxApp"
 }

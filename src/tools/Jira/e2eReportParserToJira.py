@@ -98,7 +98,7 @@ class Ce2eReportParserToJira(object):
     def _getJiraLabels(self, jiraType: Optional[str]) -> Optional[list[str]]:
         labels = {
             "Focus Ring": ["WRS_FocusRing"],
-            "i18n": ["WebexRegressShield_localization"],
+            "i18n": ["CapxAppRegressShield_localization"],
             "Screen Reader": [],
             "Keyboard Navigation": ["KB_Navigate"]
         }
@@ -171,10 +171,10 @@ class Ce2eReportParserToJira(object):
         for jiraInfo in JiraInfos:
             jiraID = jiraInfo[0]
             title = jiraInfo[1]
-            newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID})** [{title}]\n'''
+            newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.capx.com/jira/browse/{jiraID})** [{title}]\n'''
             message = message + newLine
         
-        message = message + f'''* **[More ... ](https://jira-eng-gpk2.cisco.com/jira/secure/Dashboard.jspa?selectPageId=61721)**'''
+        message = message + f'''* **[More ... ](https://jira-eng-gpk2.capx.com/jira/secure/Dashboard.jspa?selectPageId=61721)**'''
         sendMessageToTeams(message,roomId="a48ab4a0-7d98-11f0-95e9-4735252c61fe")
 
     def ParserReportAndFileBugs(self):
@@ -238,7 +238,7 @@ class Ce2eReportParserToJira(object):
                 if jiraID is not None:
                     jiraIDs.append(jiraID)
                     jiraIDs_str = ",".join(jiraIDs)
-                    LOGGER_INFO(f'''New {self.jiraType} bug: https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID}''')
+                    LOGGER_INFO(f'''New {self.jiraType} bug: https://jira-eng-gpk2.capx.com/jira/browse/{jiraID}''')
                     if maxCount is not None:
                         maxCount = maxCount - 1
                     date = datetime.today().date()

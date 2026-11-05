@@ -8,9 +8,9 @@ import urllib.error
 import socket
 import re
 
-nfsServer_linux = 'http://shanghai-nfs.cisco.com/teams/TVDI/'
-nfsServer_windows = 'https://spark-nfs.cisco.com/builds/spark/vdi/'
-artifactory_windows_base = 'https://engci-maven-master.cisco.com/artifactory/webex-vdi-builds-generic/webex-vdi/'
+nfsServer_linux = 'http://shanghai-nfs.capx.com/teams/TVDI/'
+nfsServer_windows = 'https://spark-nfs.capx.com/builds/spark/vdi/'
+artifactory_windows_base = 'https://engci-maven-master.capx.com/artifactory/capxApp-vdi-builds-generic/capxApp-vdi/'
 artifactory_token_env = 'WEBEX_VDI_ARTIFACTORY_TOKEN'
 fallback_dir = "/devOps/auto_vdi/GA_Builds"
 
@@ -75,7 +75,7 @@ def deployVdiPlugin(versionnumber, max_download_seconds=600):
     request_timeout = 60
     if sys.platform.startswith("win"):
         # download latest VDI plugin (Windows)
-        name = 'WebexVDIPlugin.msi'
+        name = 'CapxAppVDIPlugin.msi'
         downloadUrl = nfsServer_windows + "windows/" + "x64/" + versionnumber + '/' + name
         local_path = os.path.join(name)
         print('Downloading VDI plugin from: {0} to {1}'.format(downloadUrl, local_path))
@@ -107,7 +107,7 @@ def deployVdiPlugin(versionnumber, max_download_seconds=600):
         return returncode
     else:
         # download latest VDI plugin (Linux)
-        name = "cisco-webex-vdi_" + versionnumber + "_amd64.deb"
+        name = "capx-capxApp-vdi_" + versionnumber + "_amd64.deb"
         downloadUrl = nfsServer_linux + "linux/" + "ubuntu1804_x64/" + versionnumber + '/' + name
         local_path = os.path.join(name)
         install_needed = False
@@ -137,7 +137,7 @@ def deployVdiPlugin(versionnumber, max_download_seconds=600):
         time.sleep(2)
         # Uninstall VDI plugin
         print('Uninstalling VDI Plugin')
-        uninstall_package('cisco-webex-vdi')
+        uninstall_package('capx-capxApp-vdi')
         print('Uninstallation Done')
 
         time.sleep(2)

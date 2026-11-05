@@ -1,6 +1,6 @@
 test_case:
   name: vbg_in_meeting
-  custom_dataset: control_datasets_webex_app_web
+  custom_dataset: control_datasets_capxApp_app_web
   team: RegressShield
   owner: binbiwan
   description: user start meeting, open video options, change vbg to 'Home office'.

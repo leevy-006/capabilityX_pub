@@ -20,7 +20,7 @@ from common.handler.settingsHandler import DynamicConfig
 from config.paths import SETTINGS_PATH, WINDOW_IMAGE_PATH, CONTROL_IMAGE_PATH, NAVIGATION_REPORT_PATH
 from common.utils.logger import LOGGER_ERROR, LOGGER_INFO
 from common.utils.featureToggle import FeatureToggle
-from tools.webexApp import appHandler
+from tools.capxAppApp import appHandler
 from common.finalizer import archive_processor, notifier
 from common.finalizer.notification_router import (
     get_notification_room_ids,
@@ -458,8 +458,8 @@ def apply_workflow_configuration(pramas):
     return settings_params
 
 
-def webexInitialize():
-    appHandler.installWebex() 
+def capxAppInitialize():
+    appHandler.installCapxApp() 
 
 def Windows_Main(test_suite=None, progress_callback=None, other_params=None):
     import pythoncom
@@ -588,9 +588,9 @@ def Mac_Main(test_suite=None, progress_callback=None):
             cec = failed_case["owner"]
             if not cec:
                 continue
-            if cec.endswith("@cisco.com"):
+            if cec.endswith("@capx.com"):
                 cec = cec.split("@")[0]
-            owner_email = f"{cec}@cisco.com|{cec}"
+            owner_email = f"{cec}@capx.com|{cec}"
             caseName = failed_case["name"]
             error = failed_case["error"]
             mention_message = (

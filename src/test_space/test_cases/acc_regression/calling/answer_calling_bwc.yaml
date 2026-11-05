@@ -7,10 +7,10 @@ test_case:
   pre_conditions: null
   need_initialization: false
   steps:
-    - name: connect_webex_app_main_window
+    - name: connect_capxApp_app_main_window
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
     - name: Focus on calling window
       action:
         type: shortcut

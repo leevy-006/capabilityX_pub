@@ -20,17 +20,17 @@ test_case:
         type: local_api
         value: "navigations/preconditions/app_core/meetings_menu_item"
 
-    - name: "join a meeting webex"
+    - name: "join a meeting capxApp"
       action:
         type: local_api
-        value: "navigations/preconditions/app_core/join_a_meeting_webex"
+        value: "navigations/preconditions/app_core/join_a_meeting_capxApp"
 
     - name: "enter the meeting information"
       action:
         type: local_api
         value: "navigations/preconditions/app_core/enter_the_meeting_information"
         parameters:
-          meeting_link: "binbiwan@cisco.webex.com"
+          meeting_link: "binbiwan@capx.capxApp.com"
 
     - name: "start meeting from get ready to join"
       action:

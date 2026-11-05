@@ -14,9 +14,9 @@ test_case:
     - name: "add bot to meeting"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> join rtuser030@appletestci.webex.com sharing=file with 1 ucf_api duration 8"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> join rtuser030@appletestci.capxApp.com sharing=file with 1 ucf_api duration 8"
           duration: 120
       expect_state: ""  
       
@@ -59,7 +59,7 @@ test_case:
       expect_state: ""
       wait_time: 1
       ai_check:
-        prompt: "Analyze this Webex meeting window screenshot and verify TWO independent conditions:
+        prompt: "Analyze this CapxApp meeting window screenshot and verify TWO independent conditions:
                 Condition 1: The main center area of the window is displaying the content of slide 2 (the second page). You can confirm this by checking which thumbnail is highlighted/selected in the left sidebar — it should be slide 2.
                 Condition 2: The orange 'Presenter' tag/badge is visible on the thumbnail of slide 1 (the first page) in the left sidebar.
                 This is the EXPECTED and CORRECT state — the presenter tag stays on slide 1 even when slide 2 is being viewed. Do NOT treat this as a mismatch or failure. Both conditions must be TRUE for success.
@@ -68,9 +68,9 @@ test_case:
     - name: "ask bot leave meeting"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> leave"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> leave"
           duration: 10
       expect_state: ""
   post_conditions:

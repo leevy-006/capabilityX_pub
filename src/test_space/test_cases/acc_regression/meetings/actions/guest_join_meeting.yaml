@@ -19,5 +19,5 @@ test_case:
         type: local_api
         value: "navigations/preconditions/app_entry/guest_join_a_meeting"
         parameters:
-          meeting_link: "binbiwan@cisco.webex.com"
+          meeting_link: "binbiwan@capx.capxApp.com"
           name: "tony"

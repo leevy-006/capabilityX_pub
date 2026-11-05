@@ -64,7 +64,7 @@ class CLocalizationReportParser(object):
         title = self._formatJiraTitle(row,df)
         descripiton = self._formatJiraDescription(row)
         jira = TeamsJiraIssueReporter(title,descripiton,self.jiraVersion)
-        jira.labels = ["WebexRegressShield_localization",]
+        jira.labels = ["CapxAppRegressShield_localization",]
         jiraID = jira.creatBug()
         title = title.replace("'", "\\'").replace("#!", "\\'")
         return (jiraID,title)
@@ -104,7 +104,7 @@ class CLocalizationReportParser(object):
 
             jiraID,title = self._fileJiraBug(row,df)
             if jiraID is not None:
-                print(f'''New Localiztion bug: https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID}''')
+                print(f'''New Localiztion bug: https://jira-eng-gpk2.capx.com/jira/browse/{jiraID}''')
                 maxCount = maxCount - 1
                 date = datetime.today().date()
                 sql1 = f'''INSERT INTO `Localization`.`issueinfo` (`jiraID`, `createDate`, `title`, `affectVersion`, `platform`, `hash`, `hashString`, `status`) VALUES ('{jiraID}', '{str(date)}', '{title}', '{self.releaseVersion}', '{self.osInfo}', '{IssueHash}', '{hashString}', 'open');'''
@@ -136,7 +136,7 @@ class CLocalizationReportParser(object):
             df.at[index, 'References'] = f'''<b>{row["References"]}</b>'''
 
             if len(data) >0:
-                df.at[index, 'Jira'] = f'''<a href="https://jira-eng-gpk2.cisco.com/jira/browse/{data[0][0]}" target="_blank">{data[0][0]}</a>''' 
+                df.at[index, 'Jira'] = f'''<a href="https://jira-eng-gpk2.capx.com/jira/browse/{data[0][0]}" target="_blank">{data[0][0]}</a>''' 
     
         MarkdownToDataframe.DataframeToHTML(df,htmlPath)
 

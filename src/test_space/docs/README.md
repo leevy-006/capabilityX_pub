@@ -1,6 +1,6 @@
 # Test Case Creation Guide
 
-This guide provides step-by-step instructions for creating test cases for accessibility testing in the Webex Regress Shield framework.
+This guide provides step-by-step instructions for creating test cases for accessibility testing in the CapxApp Regress Shield framework.
 
 ---
 
@@ -39,7 +39,7 @@ If "navigate" is the **first step**, it represents opening the site and then tra
 If "navigate" is the **second step**, it means first locate the control from the previous step, perform the action, and then traverse all controls on the resulting page:
 
 ```yaml
-- name: "Sign in for webex web page"
+- name: "Sign in for capxApp web page"
   action:
     type: key
     value: enter
@@ -53,7 +53,7 @@ If "navigate" is the **second step**, it means first locate the control from the
 ```
 
 **Explanation:** 
-1. First step: Find and activate the "Sign in for webex web page" button by pressing ENTER
+1. First step: Find and activate the "Sign in for capxApp web page" button by pressing ENTER
 2. Second step: After the page loads, traverse and record all controls on the new page
 
 #### Example 3: Handle Blocked Navigation
@@ -135,7 +135,7 @@ Multiple applications may have a "Sign In" button, which creates ambiguity:
 #### Solution:
 Modify control names in `control_datasets.json` to be more specific and descriptive:
 ```json
-{"name": "Sign in for webex web page"}  // Clear and unique
+{"name": "Sign in for capxApp web page"}  // Clear and unique
 {"name": "Sign in for admin portal"}     // Clear and unique
 ```
 
@@ -148,7 +148,7 @@ Modify control names in `control_datasets.json` to be more specific and descript
 3. manual create control datasets
 
 ```bash
-uv run python src/test_space/datasets/datasets_generator.py --mode reset --platform 'windows' --project 'webex_app'
+uv run python src/test_space/datasets/datasets_generator.py --mode reset --platform 'windows' --project 'capxApp_app'
 
 python src/test_space/datasets/datasets_generator.py \
   --mode reset \
@@ -188,41 +188,41 @@ Use the following template and customize for your workflow:
 test_case:
   name: sign_in
   account: allianz8                           # Account to use for testing
-  site_url: "https://testprod.webex.com"     # Target site URL
+  site_url: "https://testprod.capxApp.com"     # Target site URL
   description: Verify that a user can successfully sign in with valid credentials
   expect_result: The user is signed in successfully and focus is on the main page
   
   steps:
     # Step 1: Activate sign in button
-    - name: "Sign in for webex web page"
+    - name: "Sign in for capxApp web page"
       action:
         type: key
         value: enter
       expect_state: ""
 
     # Step 2: Input email address
-    - name: "Email address for webex web page"
+    - name: "Email address for capxApp web page"
       action:
         type: input
         value: ${email}                       # Variable from account config
       expect_state: ""
 
     # Step 3: Submit email
-    - name: "Sign in with email address for webex web page"
+    - name: "Sign in with email address for capxApp web page"
       action:
         type: key
         value: enter
       expect_state: ""
 
     # Step 4: Input password
-    - name: "Password for webex web page"
+    - name: "Password for capxApp web page"
       action:
         type: input
         value: ${password}                    # Variable from account config
       expect_state: ""
 
     # Step 5: Submit password and sign in
-    - name: "Sign in with password for webex web page"
+    - name: "Sign in with password for capxApp web page"
       action:
         type: key
         value: enter
@@ -256,7 +256,7 @@ Each step must have:
 | `key` | Keyboard key press | `enter`, `tab`, `escape`, `space` | `src\config\key_map.py` |
 | `input` | Text input | `${email}`, `${password}`, `"literal text"` | Use `${}` for variables |
 | `shortcut` | Keyboard shortcut | `ctrl+s`, `alt+f4`, `ctrl+shift+t` | Combination keys |
-| `function` | Custom function | `run_datasets_generator`, `send_message_to_webex` | `src\test_space\test_functions\` |
+| `function` | Custom function | `run_datasets_generator`, `send_message_to_capxApp` | `src\test_space\test_functions\` |
 | `api` | API call | API endpoint configurations | API handlers |
 
 **View all available keys:** Check `src\config\key_map.py` for complete key mapping
@@ -303,10 +303,10 @@ check_point: [Keyboard Navigation, Screen Reader, Focus Ring, Untranslated&Trunc
 - Example:
   ```yaml
   # ✅ Correct (matches dataset)
-  - name: "Sign in for webex web page"
+  - name: "Sign in for capxApp web page"
   
   # ❌ Wrong (case mismatch)
-  - name: "sign in for webex web page"
+  - name: "sign in for capxApp web page"
   
   # ❌ Wrong (different text)
   - name: "Sign In Button"
@@ -323,7 +323,7 @@ test_case:
 
 ### 3.6 Interactive Case Design Flow
 
-The following animation demonstrates how test cases interact with agent nodes and API configurations in the WebexRegressShield system:
+The following animation demonstrates how test cases interact with agent nodes and API configurations in the CapxAppRegressShield system:
 
 ![Interactive Case Design Flow](test_functions/interactive_case_design_flow.gif)
 
@@ -355,7 +355,7 @@ uv run python src/run_test_case_job.py --mode case --case "web/j2ee/sign_in"
 ### 4.2 Notifications
 
 After execution completes, you will receive:
-- **Webex Space Notification**: Summary of test results with links to detailed reports
+- **CapxApp Space Notification**: Summary of test results with links to detailed reports
 - **Console Output**: Real-time execution logs
 
 ### 4.3 Report Locations
@@ -406,7 +406,7 @@ wrs-output/
 3. Review JSON files for detailed metrics
 
 **Remote Viewing:**
-- Click the links in the Webex Space notification
+- Click the links in the CapxApp Space notification
 - Access centralized report dashboard (if configured)
 
 ---
@@ -447,7 +447,7 @@ uv run python src/run_test_case_job.py --test_suite "my_test"
 ### Step 5: Check Results
 ```bash
 # Results will be in wrs-output directory
-# Notification sent to Webex Space
+# Notification sent to CapxApp Space
 ```
 
 ---
@@ -506,7 +506,7 @@ uv run python src/run_test_case_job.py --test_suite "my_test"
 For questions or issues:
 1. Check the logs in `wrs-output/{machine}/{timestamp}/log/`
 2. Review existing test cases in `src\test_space\test_cases\sample\`
-3. Contact the RegressShield team in Webex Space
+3. Contact the RegressShield team in CapxApp Space
 
 ---
 

@@ -1,11 +1,11 @@
 test_case:
-  name: uninstall Webex app
+  name: uninstall CapxApp app
   owner: weiqli
-  description: User uninstalls the Webex application from their system.
-  expect_result: The Webex application is uninstalled successfully.
+  description: User uninstalls the CapxApp application from their system.
+  expect_result: The CapxApp application is uninstalled successfully.
   pre_conditions: null
   steps:
-    - name: "Uninstall Webex application"
+    - name: "Uninstall CapxApp application"
       platforms: ["windows", "mac"]
       action:
         type: function

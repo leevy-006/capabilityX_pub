@@ -199,7 +199,7 @@ test_case:
 
 ### Architecture Integration
 
-The feature integrates seamlessly with the existing WebexRegressShield architecture:
+The feature integrates seamlessly with the existing CapxAppRegressShield architecture:
 
 - Uses existing `ControlHandler` for UI interaction
 - Leverages current database infrastructure

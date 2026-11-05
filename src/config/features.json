@@ -3,7 +3,7 @@
     "devMode": false,
     "installer": true,
     "upload_output": true,
-    "webexApp": false,
+    "capxAppApp": false,
     "messageBot": true,
     "croppedImage": true,
     "resetImageFolder": false,

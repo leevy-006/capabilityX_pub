@@ -11,10 +11,10 @@ test_case:
   steps:
     # Tab sequence for in-meeting controls
 
-    - name: connect_webex_meeting_main_window
+    - name: connect_capxApp_meeting_main_window
       action:
         type: function
-        value: connect_webex_meeting_main_window
+        value: connect_capxApp_meeting_main_window
 
     - name: "Open participants panel"
       action:

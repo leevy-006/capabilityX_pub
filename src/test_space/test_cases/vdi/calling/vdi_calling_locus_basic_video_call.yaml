@@ -25,14 +25,14 @@ test_case:
       action:
         type: function
         value: vdi_read_account
-        save_to: peer_webex_account
+        save_to: peer_capxApp_account
         wait_time: 1
       expect_state: "" 
 
     - name: "Search region, Ctrl+F"
       action:
         type: input
-        value: "${peer_webex_account}"
+        value: "${peer_capxApp_account}"
       expect_state: ""
 
     - name: "Direct Tab Key Press"

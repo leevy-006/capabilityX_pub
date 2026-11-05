@@ -6,7 +6,7 @@ from common.handler import reportHandler
 
 class URLFilter(logging.Filter):
     def filter(self, record):
-        return "llm-proxy.us-east-2.int.infra.intelligence.webex.com" not in record.getMessage()
+        return "llm-proxy.us-east-2.int.infra.intelligence.capxApp.com" not in record.getMessage()
 
 class SequenceNumberFormatter(logging.Formatter):
     sequence_number = 0

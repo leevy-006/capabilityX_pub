@@ -18,9 +18,9 @@ test_case:
     - name: "add bot to meeting"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> join allianz32@testprod.webex.com audio=off video=on with 2 ucf_api duration 3"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> join allianz32@testprod.capxApp.com audio=off video=on with 2 ucf_api duration 3"
           duration: 120
       expect_state: ""
 

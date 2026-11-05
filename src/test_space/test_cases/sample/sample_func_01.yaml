@@ -10,7 +10,7 @@ test_case:
     - name: "test send message"
       action:
         type: function
-        value: send_message_to_webex
+        value: send_message_to_capxApp
         parameters:
           message: "Automated test message from sample05 test case"
       expect_state: ""

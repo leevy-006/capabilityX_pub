@@ -14,7 +14,7 @@ test_case:
     - name: "Enter the meeting information"
       action:
         type: input
-        value: "https://testprod.webex.com/meet/allianz31"
+        value: "https://testprod.capxApp.com/meet/allianz31"
     - name: "Direct Enter Key Press"
       action:
         type: direct_key

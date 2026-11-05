@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Simple test script for ProcessHandler.get_cisco_collab_pid_info() method
+Simple test script for ProcessHandler.get_capx_collab_pid_info() method
 """
 
 import sys
@@ -22,16 +22,16 @@ if pythonpath:
 from rs_sdk.utils.process_handler import ProcessHandler
 
 
-def test_cisco_collab_pid_info():
+def test_capx_collab_pid_info():
     """Test and print main_pid and media_pid information"""
-    print("Testing ProcessHandler.get_cisco_collab_pid_info()")
+    print("Testing ProcessHandler.get_capx_collab_pid_info()")
     print("=" * 50)
     
     # Create ProcessHandler instance
     process_handler = ProcessHandler()
     
-    # Get Cisco Collaboration Host process information
-    pid_info = process_handler.get_cisco_collab_pid_info()
+    # Get Capx Collaboration Host process information
+    pid_info = process_handler.get_capx_collab_pid_info()
     
     # Extract and print the required information
     main_pid = pid_info.get('main_pid')
@@ -40,7 +40,7 @@ def test_cisco_collab_pid_info():
     
     print(f"Main PID (Hosted process): {main_pid}")
     print(f"Media PID: {media_pid}")
-    print(f"All CiscoCollabHost.exe PIDs: {all_pids}")
+    print(f"All CapxCollabHost.exe PIDs: {all_pids}")
     print(f"Total processes found: {len(all_pids)}")
     
     # Additional details
@@ -55,11 +55,11 @@ def test_cisco_collab_pid_info():
         print("⚠️  Media process not found (no 'media' parameter)")
     
     if not all_pids:
-        print("ℹ️  No CiscoCollabHost.exe processes running")
-        print("   Start Webex application to see process information")
+        print("ℹ️  No CapxCollabHost.exe processes running")
+        print("   Start CapxApp application to see process information")
     
     return pid_info
 
 
 if __name__ == "__main__":
-    test_cisco_collab_pid_info()
+    test_capx_collab_pid_info()

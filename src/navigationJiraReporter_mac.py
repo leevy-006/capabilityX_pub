@@ -84,7 +84,7 @@ class CNavigationJiraReporter(object):
 
                     jiraID,title = self._fileJiraBug(row)
                     if jiraID is not None:
-                        LOGGER_INFO(f'''New Screen Reader bug: https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID}''')
+                        LOGGER_INFO(f'''New Screen Reader bug: https://jira-eng-gpk2.capx.com/jira/browse/{jiraID}''')
                         maxCount = maxCount - 1
                         date = datetime.today().date()
                         sql1 = f'''INSERT INTO `RegressShield`.`bugInfo` (`jiraID`, `createDate`, `title`, `affectVersion`, `platform`, `hash`, `hashString`, `status`) VALUES ('{jiraID}', '{str(date)}', '{title}', '{self.releaseVersion}', '{self.osInfo}', '{IssueHash}', '{hashString}', 'open');'''

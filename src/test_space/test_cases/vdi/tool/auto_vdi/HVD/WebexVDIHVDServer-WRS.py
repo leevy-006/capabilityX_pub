@@ -16,8 +16,8 @@ import shutil
 
 app = Flask(__name__)
 # manager = Manager(app)
-nfsServer='http://dlwebex.jabberqa.cisco.com/masterbuild/windows_qt6/'
-nfsServer1='http://dlwebex.jabberqa.cisco.com/eftbuild/windows_qt6/'
+nfsServer='http://dlcapxApp.jabberqa.capx.com/masterbuild/windows_qt6/'
+nfsServer1='http://dlcapxApp.jabberqa.capx.com/eftbuild/windows_qt6/'
 DEFAULT_DOWNLOAD_TIMEOUT = 60
 DEFAULT_MAX_DOWNLOAD_SECONDS = 600
 LAST_RUNTEST_START_EPOCH = None
@@ -72,9 +72,9 @@ def index():
 def disconnect():
 	start_time = time.time()
 	AppData_dir = os.getenv('LOCALAPPDATA')
-	Spark_dir = os.path.join(AppData_dir,'CiscoSpark')
+	Spark_dir = os.path.join(AppData_dir,'CapxSpark')
 	if os.path.exists(Spark_dir):
-		print("removing cisco spark local app data file...")    
+		print("removing capx spark local app data file...")    
 		shutil.rmtree(Spark_dir, ignore_errors=True)
 	
 	print ('Disconnect')
@@ -93,14 +93,14 @@ def getTestResult(filename):
 @app.route('/downloadlogs')
 def downloadLogs():
     from flask import send_file
-    logs_file = os.path.join(os.getcwd(), 'CiscoSpark-Logs.7z')
+    logs_file = os.path.join(os.getcwd(), 'CapxSpark-Logs.7z')
     print('downloadLogs:', logs_file)
     if not os.path.exists(logs_file):
-        return jsonify({'error': 'CiscoSpark-Logs.7z not found'}), 404
+        return jsonify({'error': 'CapxSpark-Logs.7z not found'}), 404
     return send_file(
         logs_file,
         as_attachment=True,
-        download_name='CiscoSpark-Logs.7z',
+        download_name='CapxSpark-Logs.7z',
         mimetype='application/x-7z-compressed'
     )
 
@@ -213,7 +213,7 @@ def tc_info():
 def deployTeamsWindows(versionnumber):
     start_time = time.time()
     #download latest Teams windows
-    name = 'Webex.msi'
+    name = 'CapxApp.msi'
 #    downloadUrl = nfsServer+"windows/"+"x64/"+ versionnumber+'/'+name
 #    downloadUrl = nfsServer + versionnumber + '-' + name    
 #    local_path = os.path.join(name)
@@ -241,7 +241,7 @@ def deployTeamsWindows(versionnumber):
     time.sleep(2)
     #Uninstall Teams windows
     print ('Uninstalling Teams Windows')
-    cmd=["wmic", "product", "where", "name='Webex'", "call", "uninstall"]
+    cmd=["wmic", "product", "where", "name='CapxApp'", "call", "uninstall"]
     returncode = runCommand(cmd)
     print ('Uninstallation Done')
 
@@ -269,7 +269,7 @@ def Runtest(testcase):
     filepath = os.getcwd()
     print ('Running TeamsVDIWRSTest',filepath)
     os.chdir(filepath)
-    cmd=["WebexVDIWRSTest.bat", testcase]
+    cmd=["CapxAppVDIWRSTest.bat", testcase]
     returncode = runCommand(cmd)
     print ('Run Test Done')
     return generateResponse(start_time, returncode)
@@ -278,8 +278,8 @@ def Runtest(testcase):
 def Killproc():
 	start_time = time.time()
 	filepath = os.getcwd()
-	print ('Kill CiscoCollabHost.exe')
-	cmd=['KillWebexAppProc.bat']
+	print ('Kill CapxCollabHost.exe')
+	cmd=['KillCapxAppAppProc.bat']
 	returncode = runCommand(cmd)
 	print ('Kill Done')
 	return generateResponse(start_time, returncode)
@@ -341,7 +341,7 @@ def _sync_control_datasets(versionnumber):
         print(f"Invalid versionnumber for datasets: {versionnumber}")
         return
 
-    datasets_root = r"C:\dev\webex-regress-shield\src\test_space\datasets"
+    datasets_root = r"C:\dev\capxApp-regress-shield\src\test_space\datasets"
     source_dir = os.path.join(datasets_root, version_prefix)
     source_file = os.path.join(source_dir, "control_datasets.json")
     target_file = os.path.join(datasets_root, "control_datasets.json")

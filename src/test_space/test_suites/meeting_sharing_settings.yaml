@@ -27,7 +27,7 @@ test_suite:
     - meetings/share/more_menu_share_something_else
     - meetings/share/more_menu_share_optimize
     - meetings/share/more_menu_immersive_share
-    - meetings/share/more_menu_include_webex
+    - meetings/share/more_menu_include_capxApp
     - meetings/share/sharing_clean_mode
     - meetings/share/give_remote_control
     - meetings/share/presenter_start_annotation

@@ -56,7 +56,7 @@ test_case:
         wait_time: 3
       expect_state: ""
       ai_check:
-        prompt: "Look at the Webex window. Check if the space has been left successfully. Signs of success: 1) The space is no longer visible in the conversation list, 2) A different conversation or the main messaging view is shown, 3) No error message is displayed. Output format: ✅Success if the space was left, ❌Failed if still in the space or error occurred"
+        prompt: "Look at the CapxApp window. Check if the space has been left successfully. Signs of success: 1) The space is no longer visible in the conversation list, 2) A different conversation or the main messaging view is shown, 3) No error message is displayed. Output format: ✅Success if the space was left, ❌Failed if still in the space or error occurred"
 
   post_conditions:
     - navigations/basic/sign_out_shortcut

@@ -1,9 +1,9 @@
 """
-Meeting-related functions for Webex meetings
+Meeting-related functions for CapxApp meetings
 """
 import os
 import sys
-from tools.webexApp import appHandler
+from tools.capxAppApp import appHandler
 from common.handler.settingsHandler import DynamicConfig
 from config.paths import SETTINGS_PATH
 from core.managers.app_manager import AppManager
@@ -21,7 +21,7 @@ def run_init_app_functions():
     """
     Run the specified test suites for app core
     """
-    appHandler.initWebex()
+    appHandler.initCapxApp()
     return {
         "status": "success",
         "message": "app restarted successfully",
@@ -30,9 +30,9 @@ def run_init_app_functions():
 
 def uninstall_app():
     """
-    Uninstall Webex application
+    Uninstall CapxApp application
     """
-    appHandler.uninstallWebex()
+    appHandler.uninstallCapxApp()
     
     return {
         "status": "success",
@@ -42,9 +42,9 @@ def uninstall_app():
 
 def install_app():
     """
-    Install Webex application
+    Install CapxApp application
     """
-    appHandler.installWebex(GT=True)
+    appHandler.installCapxApp(GT=True)
     return {
         "status": "success",
         "message": "install app successfully",
@@ -53,13 +53,13 @@ def install_app():
 
 # def focus_app(platform=None):
 #     """
-#     Focus on Webex application window
+#     Focus on CapxApp application window
 #     """
 #     if platform is None:
 #         import platform
 #         platform = platform.system().lower()
 #     app_manager = AppManager(platform)
-#     app_manager.focus_webex_app_if_needed()
+#     app_manager.focus_capxApp_app_if_needed()
 #     return {
 #         "status": "success",
 #         "message": "focus app successfully",

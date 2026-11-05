@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """
-Auto-answer incoming Webex desktop calls on Windows by UI automation.
+Auto-answer incoming CapxApp desktop calls on Windows by UI automation.
 
 Usage examples:
-  python WebexVDIPeerRunner.py
-  python WebexVDIPeerRunner.py --once --verbose
-  python WebexVDIPeerRunner.py --timeout 600 --interval 0.25
+  python CapxAppVDIPeerRunner.py
+  python CapxAppVDIPeerRunner.py --once --verbose
+  python CapxAppVDIPeerRunner.py --timeout 600 --interval 0.25
 
 Production run:
-    python WebexVDIPeerRunner.py --web-server --web-host 127.0.0.1 --share-cooldown 2.5
-    python WebexVDIPeerRunner.py --web-server --web-host 0.0.0.0 --share-cooldown 3.0
+    python CapxAppVDIPeerRunner.py --web-server --web-host 127.0.0.1 --share-cooldown 2.5
+    python CapxAppVDIPeerRunner.py --web-server --web-host 0.0.0.0 --share-cooldown 3.0
     # Enable only for troubleshooting; disabled by default.
-    python WebexVDIPeerRunner.py --web-server --enable-share-debug-endpoint
+    python CapxAppVDIPeerRunner.py --web-server --enable-share-debug-endpoint
 
 Requirements:
     Windows: pip install pywinauto flask
@@ -19,7 +19,7 @@ Requirements:
     Cross-platform web server: pip install flask
 
 Notes:
-- This relies on desktop UI labels and can break after Webex UI changes.
+- This relies on desktop UI labels and can break after CapxApp UI changes.
 - For non-English UI, pass localized button labels with --answer-label.
 """
 
@@ -85,9 +85,9 @@ class Config:
     verbose: bool
     answer_labels: List[str]
     window_title_regex: str
-    auto_start_webex: bool
-    webex_command: str
-    webex_monitor_interval: float
+    auto_start_capxApp: bool
+    capxApp_command: str
+    capxApp_monitor_interval: float
     enable_web_server: bool
     enable_share_debug_endpoint: bool
     share_cooldown: float
@@ -105,8 +105,8 @@ class RuntimeState:
     incoming_since: float | None = None
     last_seen: float | None = None
     answers: int = 0
-    webex_running: bool = False
-    last_webex_check: float | None = None
+    capxApp_running: bool = False
+    last_capxApp_check: float | None = None
     last_start_attempt: float | None = None
     last_start_success: bool | None = None
     last_matched_window: str = ""
@@ -200,7 +200,7 @@ def _start_reaction_sender(interval_seconds: float = REACTION_INTERVAL_SECONDS) 
         REACTION_THREAD = threading.Thread(
             target=_reaction_sender_loop,
             args=(interval_seconds,),
-            name="webex-vdi-reaction-sender",
+            name="capxApp-vdi-reaction-sender",
             daemon=True,
         )
         REACTION_THREAD.start()
@@ -344,14 +344,14 @@ def _create_app(cfg: Config) -> Flask:
     def index():
         return jsonify(
             {
-                "service": "webex-vdi-peer-runner",
+                "service": "capxApp-vdi-peer-runner",
                 "routes": [
                     "/",
                     "/healthz",
                     "/version",
                     "/status",
                     "/incoming-call-visible",
-                    "/restart-webex",
+                    "/restart-capxApp",
                     "/sharescreen",
                     "/sharefile",
                     "/immersiveshare",
@@ -371,7 +371,7 @@ def _create_app(cfg: Config) -> Flask:
     def version():
         return jsonify(
             {
-                "service": "webex-vdi-peer-runner",
+                "service": "capxApp-vdi-peer-runner",
                 "version": SCRIPT_VERSION,
                 "platform": sys.platform,
                 "python": sys.version.split()[0],
@@ -392,8 +392,8 @@ def _create_app(cfg: Config) -> Flask:
                     "ring_interval": cfg.ring_interval,
                     "interval": cfg.interval,
                     "timeout": cfg.timeout,
-                    "auto_start_webex": cfg.auto_start_webex,
-                    "webex_monitor_interval": cfg.webex_monitor_interval,
+                    "auto_start_capxApp": cfg.auto_start_capxApp,
+                    "capxApp_monitor_interval": cfg.capxApp_monitor_interval,
                 },
                 "runtime": _state_snapshot(),
             }
@@ -411,14 +411,14 @@ def _create_app(cfg: Config) -> Flask:
             payload["button"] = label
         return jsonify(payload)
 
-    @app.get("/restart-webex")
-    def restart_webex():
-        started = _start_webex(cfg)
+    @app.get("/restart-capxApp")
+    def restart_capxApp():
+        started = _start_capxApp(cfg)
         return jsonify(
             {
                 "started": started,
-                "command": cfg.webex_command,
-                "webex_running": _is_webex_running(),
+                "command": cfg.capxApp_command,
+                "capxApp_running": _is_capxApp_running(),
             }
         )
 
@@ -493,9 +493,9 @@ def _create_app(cfg: Config) -> Flask:
                 429,
             )
 
-        file_path = request.args.get("path", r"C:\WebexVDI-VC-Status.pdf").strip()
+        file_path = request.args.get("path", r"C:\CapxAppVDI-VC-Status.pdf").strip()
         if not file_path:
-            file_path = r"C:\WebexVDI-VC-Status.pdf"
+            file_path = r"C:\CapxAppVDI-VC-Status.pdf"
 
         _update_state(last_share_attempt=now)
         try:
@@ -540,7 +540,7 @@ def _create_app(cfg: Config) -> Flask:
     @app.get("/sendAudio")
     def send_audio_route():
         script_dir = os.path.dirname(os.path.abspath(__file__))
-        script_path = os.path.join(script_dir, "WebexVDITxAudio.py")
+        script_path = os.path.join(script_dir, "CapxAppVDITxAudio.py")
         if not os.path.isfile(script_path):
             return jsonify({"error": f"Missing script: {script_path}"}), 404
 
@@ -575,7 +575,7 @@ def _create_app(cfg: Config) -> Flask:
     @app.get("/detectAudio")
     def detect_audio_route():
         script_dir = os.path.dirname(os.path.abspath(__file__))
-        script_path = os.path.join(script_dir, "WebexVDIAudioPresenceDetector.py")
+        script_path = os.path.join(script_dir, "CapxAppVDIAudioPresenceDetector.py")
         if not os.path.isfile(script_path):
             return jsonify({"error": f"Missing script: {script_path}"}), 404
 
@@ -646,7 +646,7 @@ def _start_web_server(cfg: Config) -> None:
     def _run_server() -> None:
         app.run(host=cfg.web_host, port=cfg.web_port, debug=False, use_reloader=False)
 
-    thread = threading.Thread(target=_run_server, name="webex-vdi-peer-runner-flask", daemon=True)
+    thread = threading.Thread(target=_run_server, name="capxApp-vdi-peer-runner-flask", daemon=True)
     thread.start()
     real_ip = _get_real_ip()
     print(f"[INFO] Web server started at http://{cfg.web_host}:{cfg.web_port}")
@@ -664,11 +664,11 @@ def _compile_label_patterns(labels: Iterable[str]) -> List[re.Pattern[str]]:
     return patterns
 
 
-def _is_webex_running() -> bool:
+def _is_capxApp_running() -> bool:
     if IS_WINDOWS:
         try:
             # Desktop app process name.
-            for image_name in ["CiscoCollabHost.exe"]:
+            for image_name in ["CapxCollabHost.exe"]:
                 result = subprocess.run(
                     ["tasklist", "/FI", f"IMAGENAME eq {image_name}"],
                     stdout=subprocess.PIPE,
@@ -677,75 +677,75 @@ def _is_webex_running() -> bool:
                     check=False,
                 )
                 if image_name.lower() in (result.stdout or "").lower():
-                    _update_state(webex_running=True, last_webex_check=time.time())
+                    _update_state(capxApp_running=True, last_capxApp_check=time.time())
                     return True
-            _update_state(webex_running=False, last_webex_check=time.time())
+            _update_state(capxApp_running=False, last_capxApp_check=time.time())
             return False
         except Exception:
-            _update_state(webex_running=False, last_webex_check=time.time())
+            _update_state(capxApp_running=False, last_capxApp_check=time.time())
             return False
 
     if IS_LINUX:
         try:
             result = subprocess.run(
-                ["pgrep", "-f", "webex|CiscoCollabHost"],
+                ["pgrep", "-f", "capxApp|CapxCollabHost"],
                 stdout=subprocess.PIPE,
                 stderr=subprocess.DEVNULL,
                 text=True,
                 check=False,
             )
             running = result.returncode == 0 and bool((result.stdout or "").strip())
-            _update_state(webex_running=running, last_webex_check=time.time())
+            _update_state(capxApp_running=running, last_capxApp_check=time.time())
             return running
         except Exception:
-            _update_state(webex_running=False, last_webex_check=time.time())
+            _update_state(capxApp_running=False, last_capxApp_check=time.time())
             return False
 
-    _update_state(webex_running=False, last_webex_check=time.time())
+    _update_state(capxApp_running=False, last_capxApp_check=time.time())
     return False
 
 
-def _default_webex_command() -> str:
+def _default_capxApp_command() -> str:
     if IS_WINDOWS:
         collabhost_launcher = os.path.join(
             os.environ.get("LOCALAPPDATA", ""),
-            "CiscoSparkLauncher",
-            "CiscoCollabHost.exe",
+            "CapxSparkLauncher",
+            "CapxCollabHost.exe",
         )
         collabhost_programs = os.path.join(
             os.environ.get("LOCALAPPDATA", ""),
             "Programs",
-            "Cisco Spark",
-            "CiscoCollabHost.exe",
+            "Capx Spark",
+            "CapxCollabHost.exe",
         )
         candidates = [
             collabhost_launcher,
             collabhost_programs,
-            os.path.join(os.environ.get("PROGRAMFILES", ""), "Cisco Spark", "CiscoCollabHost.exe"),
-            "CiscoCollabHost.exe",
+            os.path.join(os.environ.get("PROGRAMFILES", ""), "Capx Spark", "CapxCollabHost.exe"),
+            "CapxCollabHost.exe",
         ]
         for candidate in candidates:
             if candidate and os.path.isfile(candidate):
                 return candidate
-        # Prefer CiscoCollabHost fallback.
+        # Prefer CapxCollabHost fallback.
         if collabhost_launcher:
             return collabhost_launcher
-        return "CiscoCollabHost.exe"
+        return "CapxCollabHost.exe"
 
     if IS_LINUX:
-        if shutil.which("webex"):
-            return "webex"
-        if os.path.isfile("/opt/Webex/bin/CiscoCollabHost"):
-            return "/opt/Webex/bin/CiscoCollabHost"
-        return "webex"
+        if shutil.which("capxApp"):
+            return "capxApp"
+        if os.path.isfile("/opt/CapxApp/bin/CapxCollabHost"):
+            return "/opt/CapxApp/bin/CapxCollabHost"
+        return "capxApp"
 
     return ""
 
 
-def _start_webex(cfg: Config) -> bool:
-    command = (cfg.webex_command or "").strip()
+def _start_capxApp(cfg: Config) -> bool:
+    command = (cfg.capxApp_command or "").strip()
     if not command:
-        print("[ERROR] Webex start command is empty.")
+        print("[ERROR] CapxApp start command is empty.")
         return False
 
     def _strip_matching_quotes(value: str) -> str:
@@ -754,7 +754,7 @@ def _start_webex(cfg: Config) -> bool:
             return value[1:-1].strip()
         return value
 
-    def _windows_webex_candidates(raw_command: str):
+    def _windows_capxApp_candidates(raw_command: str):
         normalized = _strip_matching_quotes(raw_command)
         candidates = []
 
@@ -764,10 +764,10 @@ def _start_webex(cfg: Config) -> bool:
         localappdata = os.environ.get("LOCALAPPDATA", "")
         programfiles = os.environ.get("PROGRAMFILES", "")
         for known in [
-            os.path.join(localappdata, "CiscoSparkLauncher", "CiscoCollabHost.exe"),
-            os.path.join(localappdata, "Programs", "Cisco Spark", "CiscoCollabHost.exe"),
-            os.path.join(programfiles, "Cisco Spark", "CiscoCollabHost.exe"),
-            "CiscoCollabHost.exe",
+            os.path.join(localappdata, "CapxSparkLauncher", "CapxCollabHost.exe"),
+            os.path.join(localappdata, "Programs", "Capx Spark", "CapxCollabHost.exe"),
+            os.path.join(programfiles, "Capx Spark", "CapxCollabHost.exe"),
+            "CapxCollabHost.exe",
         ]:
             if known and known not in candidates:
                 candidates.append(known)
@@ -780,7 +780,7 @@ def _start_webex(cfg: Config) -> bool:
             started_with = None
             last_error = None
 
-            for candidate in _windows_webex_candidates(command):
+            for candidate in _windows_capxApp_candidates(command):
                 try:
                     is_probably_path = ("\\" in candidate) or ("/" in candidate) or candidate.lower().endswith(".exe")
                     if is_probably_path and os.path.isfile(candidate):
@@ -798,45 +798,45 @@ def _start_webex(cfg: Config) -> bool:
                 if last_error is not None:
                     raise last_error
                 raise RuntimeError(
-                    "No valid Webex executable found. Tried: "
-                    + ", ".join(_windows_webex_candidates(command))
+                    "No valid CapxApp executable found. Tried: "
+                    + ", ".join(_windows_capxApp_candidates(command))
                 )
 
             command = started_with
         elif IS_LINUX:
             subprocess.Popen(command, shell=True)
         else:
-            print("[ERROR] Unsupported platform for Webex auto-start.")
+            print("[ERROR] Unsupported platform for CapxApp auto-start.")
             return False
     except Exception as exc:
-        print(f"[ERROR] Failed to start Webex with '{command}': {exc}")
+        print(f"[ERROR] Failed to start CapxApp with '{command}': {exc}")
         return False
 
     _update_state(last_start_success=True)
-    print(f"[INFO] Webex start command executed: {command}")
+    print(f"[INFO] CapxApp start command executed: {command}")
     return True
 
 
-def _ensure_webex_running(cfg: Config) -> None:
-    if _is_webex_running():
+def _ensure_capxApp_running(cfg: Config) -> None:
+    if _is_capxApp_running():
         return
 
-    if not cfg.auto_start_webex:
-        print("[WARN] Webex is not running and auto-start is disabled.")
+    if not cfg.auto_start_capxApp:
+        print("[WARN] CapxApp is not running and auto-start is disabled.")
         return
 
-    print("[INFO] Webex is not running; attempting to start it.")
-    if not _start_webex(cfg):
+    print("[INFO] CapxApp is not running; attempting to start it.")
+    if not _start_capxApp(cfg):
         return
 
     deadline = time.time() + 20
     while time.time() < deadline:
-        if _is_webex_running():
-            print("[OK] Webex is running.")
+        if _is_capxApp_running():
+            print("[OK] CapxApp is running.")
             return
         time.sleep(1)
 
-    print("[WARN] Webex start command was sent, but process not detected yet.")
+    print("[WARN] CapxApp start command was sent, but process not detected yet.")
 
 
 def _iter_candidate_windows(title_regex: str):
@@ -899,7 +899,7 @@ def _get_process_image_name_windows(pid: int) -> str:
         return ""
 
 
-def _is_webex_window_windows(window) -> bool:
+def _is_capxApp_window_windows(window) -> bool:
     if not IS_WINDOWS:
         return False
 
@@ -909,14 +909,14 @@ def _is_webex_window_windows(window) -> bool:
         pid = 0
 
     image_name = _get_process_image_name_windows(pid)
-    if image_name in {"ciscocollabhost.exe", "webex.exe"}:
+    if image_name in {"capxcollabhost.exe", "capxApp.exe"}:
         return True
 
     # Fallback if process lookup fails: aggressively skip obvious non-target apps.
     title = _safe_control_text(window).lower()
     if re.search(r"visual studio code|mozilla firefox|snipping tool|command prompt|powershell", title):
         return False
-    return "webex" in title
+    return "capxApp" in title
 
 
 def _find_answer_button(window, label_patterns: List[re.Pattern[str]]):
@@ -932,12 +932,12 @@ def _find_answer_button(window, label_patterns: List[re.Pattern[str]]):
     return None
 
 
-def _focus_webex_window_windows(title_regex: str = r"webex|meeting|call", exclude_exact_title: str = ""):
+def _focus_capxApp_window_windows(title_regex: str = r"capxApp|meeting|call", exclude_exact_title: str = ""):
     if not IS_WINDOWS:
         return None
 
     for window in _iter_candidate_windows(title_regex):
-        if not _is_webex_window_windows(window):
+        if not _is_capxApp_window_windows(window):
             continue
 
         title = _safe_control_text(window)
@@ -961,10 +961,10 @@ def _focus_webex_window_windows(title_regex: str = r"webex|meeting|call", exclud
 def _find_button_in_windows(
     title_regex: str,
     label_patterns: List[re.Pattern[str]],
-    webex_only: bool = False,
+    capxApp_only: bool = False,
 ):
     for window in _iter_candidate_windows(title_regex):
-        if webex_only and IS_WINDOWS and not _is_webex_window_windows(window):
+        if capxApp_only and IS_WINDOWS and not _is_capxApp_window_windows(window):
             continue
         title = _safe_control_text(window)
         button = _find_answer_button(window, label_patterns)
@@ -980,14 +980,14 @@ def _find_button_in_windows(
 def _find_button_in_window_title(
     window_title: str,
     label_patterns: List[re.Pattern[str]],
-    webex_only: bool = True,
+    capxApp_only: bool = True,
     title_contains: bool = False,
 ):
     if not window_title:
         return None
 
     for window in _iter_candidate_windows(r".*"):
-        if webex_only and IS_WINDOWS and not _is_webex_window_windows(window):
+        if capxApp_only and IS_WINDOWS and not _is_capxApp_window_windows(window):
             continue
         title = _safe_control_text(window)
         title_norm = title.strip().lower()
@@ -1011,11 +1011,11 @@ def _find_button_in_window_title(
 def _find_clickable_control_in_windows(
     title_regex: str,
     label_patterns: List[re.Pattern[str]],
-    webex_only: bool = False,
+    capxApp_only: bool = False,
 ):
     control_types = ["Button", "ListItem", "Text", "Pane", "Custom"]
     for window in _iter_candidate_windows(title_regex):
-        if webex_only and IS_WINDOWS and not _is_webex_window_windows(window):
+        if capxApp_only and IS_WINDOWS and not _is_capxApp_window_windows(window):
             continue
         title = window.window_text() or ""
         for control_type in control_types:
@@ -1035,7 +1035,7 @@ def _find_clickable_control_in_windows(
 def _find_best_share_confirm_button_windows(label_patterns: List[re.Pattern[str]]):
     candidates = []
     for window in _iter_candidate_windows(r".*"):
-        if IS_WINDOWS and not _is_webex_window_windows(window):
+        if IS_WINDOWS and not _is_capxApp_window_windows(window):
             continue
         title = window.window_text() or ""
         try:
@@ -1077,7 +1077,7 @@ def _find_best_share_confirm_button_windows(label_patterns: List[re.Pattern[str]
 def _find_share_dialog_window_title_windows() -> str:
     marker_patterns = _compile_label_patterns(["Screen 1", "Screen 2", "Application", "Sharing options"])
     for window in _iter_candidate_windows(r".*"):
-        if IS_WINDOWS and not _is_webex_window_windows(window):
+        if IS_WINDOWS and not _is_capxApp_window_windows(window):
             continue
         title = window.window_text() or ""
         try:
@@ -1098,7 +1098,7 @@ def _find_share_dialog_window_title_windows() -> str:
 def _find_show_me_in_front_target_windows(dialog_title: str = ""):
     label_patterns = _compile_label_patterns(["Show me in front"])
     for window in _iter_candidate_windows(r".*"):
-        if IS_WINDOWS and not _is_webex_window_windows(window):
+        if IS_WINDOWS and not _is_capxApp_window_windows(window):
             continue
 
         title = _safe_control_text(window)
@@ -1217,7 +1217,7 @@ def _is_windows_checkbox_checked(control) -> bool | None:
 def _click_windows_checkbox_glyph(control) -> bool:
     """Click near the left checkbox glyph area instead of the wrapper center.
 
-    Some custom Webex controls expose TogglePattern state but repaint only when
+    Some custom CapxApp controls expose TogglePattern state but repaint only when
     the actual checkbox glyph hit area is clicked.
     """
     try:
@@ -1252,7 +1252,7 @@ def _set_windows_checkbox_checked(control, desired_checked: bool = True) -> bool
         return True
 
     # Renderer-first strategy: prefer real input events before UIA toggle pattern.
-    # This helps custom Webex controls that update UIA state but do not repaint reliably.
+    # This helps custom CapxApp controls that update UIA state but do not repaint reliably.
     for action in ("glyph_click", "click", "space", "invoke", "toggle"):
         for attempt in range(2):
             try:
@@ -1562,9 +1562,9 @@ def _debug_share_controls() -> dict:
         print(f"[DEBUG] Share controls endpoint: {result}")
         return result
 
-    print("[DEBUG] Dumping ALL Webex window controls (no filter)...")
+    print("[DEBUG] Dumping ALL CapxApp window controls (no filter)...")
     for window in _iter_candidate_windows(r".*"):
-        if IS_WINDOWS and not _is_webex_window_windows(window):
+        if IS_WINDOWS and not _is_capxApp_window_windows(window):
             continue
         title = window.window_text() or ""
 
@@ -1683,7 +1683,7 @@ def _find_incoming_call_target_linux(cfg: Config, label_patterns: List[re.Patter
 
     for app in desktop:
         app_name = (getattr(app, "name", "") or "").strip()
-        if not re.search(r"webex", app_name, re.IGNORECASE):
+        if not re.search(r"capxApp", app_name, re.IGNORECASE):
             continue
 
         for node in _iter_accessible_nodes(app):
@@ -1731,7 +1731,7 @@ def _find_button_target_linux(label_patterns: List[re.Pattern[str]], title_regex
 
     for app in desktop:
         app_name = (getattr(app, "name", "") or "").strip()
-        if not re.search(r"webex", app_name, re.IGNORECASE):
+        if not re.search(r"capxApp", app_name, re.IGNORECASE):
             continue
 
         for node in _iter_accessible_nodes(app):
@@ -1788,7 +1788,7 @@ def _find_clickable_target_linux(label_patterns: List[re.Pattern[str]], title_re
 
     for app in desktop:
         app_name = (getattr(app, "name", "") or "").strip()
-        if not re.search(r"webex", app_name, re.IGNORECASE):
+        if not re.search(r"capxApp", app_name, re.IGNORECASE):
             continue
 
         for node in _iter_accessible_nodes(app):
@@ -1850,10 +1850,10 @@ def _find_clickable_target(label_patterns: List[re.Pattern[str]], title_regex: s
 
 
 def _find_share_button_target_windows(label_patterns: List[re.Pattern[str]], title_regex: str):
-    target = _find_button_in_windows(title_regex, label_patterns, webex_only=True)
+    target = _find_button_in_windows(title_regex, label_patterns, capxApp_only=True)
     if target:
         return target
-    return _find_clickable_control_in_windows(title_regex, label_patterns, webex_only=True)
+    return _find_clickable_control_in_windows(title_regex, label_patterns, capxApp_only=True)
 
 
 # Substrings that identify the leave-meeting confirmation dialog window title.
@@ -1873,13 +1873,13 @@ def _find_leave_meeting_target_windows(
     label_patterns: List[re.Pattern[str]],
     exclude_window_title: str = "",
 ):
-    # Search all Webex top-level windows for a "Leave meeting" button,
+    # Search all CapxApp top-level windows for a "Leave meeting" button,
     # but skip the meeting-room window (identified by exclude_window_title)
     # because it has a toolbar button with the same label that we do NOT want.
-    # The confirmation dialog may be titled "Webex" (simple leave) or contain
+    # The confirmation dialog may be titled "CapxApp" (simple leave) or contain
     # the dialog text (host-reassignment leave) -- both are handled here.
     for window in _iter_candidate_windows(r".*"):
-        if not _is_webex_window_windows(window):
+        if not _is_capxApp_window_windows(window):
             continue
         title = _safe_control_text(window)
         if exclude_window_title and title.strip().lower() == exclude_window_title.strip().lower():
@@ -1961,13 +1961,13 @@ def _start_screen_share(cfg: Config, immersive: bool = False) -> dict:
     ])
 
     if IS_WINDOWS:
-        target = _find_share_button_target_windows(primary_share_labels, title_regex=r"webex|meeting|call")
+        target = _find_share_button_target_windows(primary_share_labels, title_regex=r"capxApp|meeting|call")
         if not target:
             target = _find_share_button_target_windows(primary_share_labels, title_regex=r".*")
     else:
-        target = _find_button_target(primary_share_labels, title_regex=r"webex|meeting|call")
+        target = _find_button_target(primary_share_labels, title_regex=r"capxApp|meeting|call")
         if not target:
-            target = _find_clickable_target(primary_share_labels, title_regex=r"webex|meeting|call")
+            target = _find_clickable_target(primary_share_labels, title_regex=r"capxApp|meeting|call")
         if not target:
             target = _find_button_target(primary_share_labels, title_regex=r".*")
         if not target:
@@ -2003,7 +2003,7 @@ def _start_screen_share(cfg: Config, immersive: bool = False) -> dict:
             }
         time.sleep(0.5)
     else:
-        # In many Webex layouts Screen 1 is preselected already.
+        # In many CapxApp layouts Screen 1 is preselected already.
         if cfg.verbose:
             print("[WARN] Screen option not found explicitly; trying final Share button directly.")
         if IS_WINDOWS:
@@ -2247,7 +2247,7 @@ def _set_open_dialog_file_name_windows(file_path: str, cfg: Config) -> dict:
     }
 
 
-def _start_file_share(cfg: Config, file_path: str = r"C:\WebexVDI-VC-Status.pdf") -> dict:
+def _start_file_share(cfg: Config, file_path: str = r"C:\CapxAppVDI-VC-Status.pdf") -> dict:
     if not IS_WINDOWS:
         return {
             "started": False,
@@ -2255,9 +2255,9 @@ def _start_file_share(cfg: Config, file_path: str = r"C:\WebexVDI-VC-Status.pdf"
             "file": file_path,
         }
 
-    focused_title = _focus_webex_window_windows(r"meeting|room|personal|call")
+    focused_title = _focus_capxApp_window_windows(r"meeting|room|personal|call")
     if not focused_title:
-        focused_title = _focus_webex_window_windows(exclude_exact_title="Webex")
+        focused_title = _focus_capxApp_window_windows(exclude_exact_title="CapxApp")
 
     try:
         send_keys("^%o")
@@ -2280,7 +2280,7 @@ def _start_file_share(cfg: Config, file_path: str = r"C:\WebexVDI-VC-Status.pdf"
             next_target = _find_button_in_window_title(
                 focused_title,
                 next_patterns,
-                webex_only=True,
+                capxApp_only=True,
                 title_contains=True,
             )
         if not next_target:
@@ -2426,12 +2426,12 @@ def _is_screen_share_active() -> bool:
     - "Shared file view" control text is present
     - Fallback: "Viewing X's screen/application/file" text is present
 
-    In your current Webex build, "Shared content view" is the reliable UIA-exposed
+    In your current CapxApp build, "Shared content view" is the reliable UIA-exposed
     marker for receiving a share.
     """
     if IS_WINDOWS:
         for window in _iter_candidate_windows(r".*"):
-            if not _is_webex_window_windows(window):
+            if not _is_capxApp_window_windows(window):
                 continue
 
             # Search all controls in the window for share-receive markers.
@@ -2470,7 +2470,7 @@ def _is_screen_share_active() -> bool:
         
         for app in desktop:
             app_name = (getattr(app, "name", "") or "").strip()
-            if not re.search(r"webex", app_name, re.IGNORECASE):
+            if not re.search(r"capxApp", app_name, re.IGNORECASE):
                 continue
             
             # Search all nodes for share-receive markers.
@@ -2549,10 +2549,10 @@ def _stop_screen_share() -> dict:
 
 
 def _dump_windows_and_controls() -> dict:
-    """Debug: enumerate all Webex windows and their controls."""
+    """Debug: enumerate all CapxApp windows and their controls."""
     window_info = []
     for window in _iter_candidate_windows(r".*"):
-        if not _is_webex_window_windows(window):
+        if not _is_capxApp_window_windows(window):
             continue
         title = _safe_control_text(window)
         controls = []
@@ -2579,17 +2579,17 @@ def _leave_meeting(cfg: Config) -> dict:
                 "button": "Leave meeting",
             }
 
-        # Prefer the actual meeting room window over background Webex processes.
-        # Windows exactly titled "Webex" are typically the main Webex hub, not the
+        # Prefer the actual meeting room window over background CapxApp processes.
+        # Windows exactly titled "CapxApp" are typically the main CapxApp hub, not the
         # meeting room window where Ctrl+L opens the leave-meeting dialog.
-        focused_title = _focus_webex_window_windows(r"meeting|room|personal|call")
+        focused_title = _focus_capxApp_window_windows(r"meeting|room|personal|call")
         if not focused_title:
-            # Broad fallback, but still skip exact "Webex" title (main hub/tray).
-            focused_title = _focus_webex_window_windows(exclude_exact_title="Webex")
+            # Broad fallback, but still skip exact "CapxApp" title (main hub/tray).
+            focused_title = _focus_capxApp_window_windows(exclude_exact_title="CapxApp")
         if cfg.verbose and focused_title:
-            print(f"[DEBUG] Focused Webex window before Ctrl+L: {focused_title}")
+            print(f"[DEBUG] Focused CapxApp window before Ctrl+L: {focused_title}")
         elif cfg.verbose:
-            print("[DEBUG] No Webex window focused before Ctrl+L; sending shortcut anyway.")
+            print("[DEBUG] No CapxApp window focused before Ctrl+L; sending shortcut anyway.")
 
         try:
             send_keys("^l")
@@ -2615,22 +2615,22 @@ def _leave_meeting(cfg: Config) -> dict:
 
         if not target:
             # Fallback: look for the confirmation dialog by title markers and
-            # send Enter (works for both "Webex"-titled and long-titled dialogs).
+            # send Enter (works for both "CapxApp"-titled and long-titled dialogs).
             dialog_target = None
             for w in _iter_candidate_windows(r".*"):
                 t = _safe_control_text(w)
                 t_low = t.strip().lower()
-                if not _is_webex_window_windows(w):
+                if not _is_capxApp_window_windows(w):
                     continue
                 # Match longer dialog title (contains explicit dialog text)
                 if _is_leave_dialog_title(t_low):
                     dialog_target = (t, w)
                     break
-                # Match simple dialog: "Webex" window that is NOT the focused meeting room.
-                # Many Webex dialogs have no UIA-exposed controls, so we can't rely on
-                # finding a button. Instead, after Ctrl+L and waiting, a "Webex" window
+                # Match simple dialog: "CapxApp" window that is NOT the focused meeting room.
+                # Many CapxApp dialogs have no UIA-exposed controls, so we can't rely on
+                # finding a button. Instead, after Ctrl+L and waiting, a "CapxApp" window
                 # different from the meeting room is almost certainly the leave dialog.
-                if t_low == "webex" and (not focused_title or t != focused_title):
+                if t_low == "capxApp" and (not focused_title or t != focused_title):
                     dialog_target = (t, w)
                     break
             if dialog_target and not cfg.dry_run:
@@ -2665,9 +2665,9 @@ def _leave_meeting(cfg: Config) -> dict:
                 "left": False,
                 "shortcut": "Ctrl+L",
                 "focused_window": focused_title or "",
-                "reason": "'Leave meeting' button not found in Webex window",
+                "reason": "'Leave meeting' button not found in CapxApp window",
                 "diagnostics": {
-                    "webex_windows": diagnostics,
+                    "capxApp_windows": diagnostics,
                 },
             }
 
@@ -2712,12 +2712,12 @@ def _leave_meeting(cfg: Config) -> dict:
             }
 
         leave_patterns = _compile_label_patterns(["Leave meeting"])
-        target = _find_button_target(leave_patterns, title_regex=r"webex")
+        target = _find_button_target(leave_patterns, title_regex=r"capxApp")
         if not target:
             return {
                 "left": False,
                 "shortcut": "Ctrl+L",
-                "reason": "'Leave meeting' button not found in Webex window",
+                "reason": "'Leave meeting' button not found in CapxApp window",
             }
 
         title, button, label = target
@@ -2742,8 +2742,8 @@ def _is_windows_button_present(label: str) -> bool:
 
     patterns = _compile_label_patterns([label])
     return (
-        _find_button_in_windows(r"webex|meeting|call", patterns, webex_only=True) is not None
-        or _find_button_in_windows(r".*", patterns, webex_only=True) is not None
+        _find_button_in_windows(r"capxApp|meeting|call", patterns, capxApp_only=True) is not None
+        or _find_button_in_windows(r".*", patterns, capxApp_only=True) is not None
     )
 
 
@@ -2791,11 +2791,11 @@ def _should_emit_join_flow_debug(debug_key: str, min_interval_seconds: float = 3
 
 def _find_join_toast_target_windows(cfg: Config):
     join_patterns = _compile_label_patterns([cfg.join_toast_button_label])
-    # Toast can be hosted by non-Webex shell windows, so don't require Webex process filtering.
+    # Toast can be hosted by non-CapxApp shell windows, so don't require CapxApp process filtering.
     return _find_button_in_window_title(
         cfg.join_toast_title,
         join_patterns,
-        webex_only=False,
+        capxApp_only=False,
         title_contains=True,
     )
 
@@ -2815,7 +2815,7 @@ def try_join_meeting_toast_once(cfg: Config) -> bool:
     handled = False
     debug_lines = []
 
-    # Step 1: Click Join in the compact toast window titled "Webex meeting".
+    # Step 1: Click Join in the compact toast window titled "CapxApp meeting".
     if IS_WINDOWS:
         toast_target = _find_join_toast_target_windows(cfg)
         if toast_target:
@@ -2899,7 +2899,7 @@ def try_answer_once(cfg: Config, label_patterns: List[re.Pattern[str]], state: R
 
 def parse_args() -> Config:
     parser = argparse.ArgumentParser(
-        description="Auto-answer incoming Webex calls (Windows/Linux)",
+        description="Auto-answer incoming CapxApp calls (Windows/Linux)",
         epilog=(
             "Requirements:\n"
             "  Windows: pip install pywinauto flask\n"
@@ -2907,7 +2907,7 @@ def parse_args() -> Config:
             "Optional web server dependency:\n"
             "  pip install flask\n\n"
             "Optional pre-check:\n"
-            "  python -m py_compile WebexVDIPeerRunner.py"
+            "  python -m py_compile CapxAppVDIPeerRunner.py"
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
@@ -2967,24 +2967,24 @@ def parse_args() -> Config:
     )
     parser.add_argument(
         "--window-title-regex",
-        default=r"webex|incoming|call",
+        default=r"capxApp|incoming|call",
         help="Regex used to filter candidate windows by title.",
     )
     parser.add_argument(
-        "--no-auto-start-webex",
+        "--no-auto-start-capxApp",
         action="store_true",
-        help="Do not start Webex automatically if it is not running.",
+        help="Do not start CapxApp automatically if it is not running.",
     )
     parser.add_argument(
-        "--webex-command",
+        "--capxApp-command",
         default="",
-        help="Custom command to start Webex when not running.",
+        help="Custom command to start CapxApp when not running.",
     )
     parser.add_argument(
-        "--webex-monitor-interval",
+        "--capxApp-monitor-interval",
         type=float,
         default=20.0,
-        help="Seconds between Webex running checks/restart attempts.",
+        help="Seconds between CapxApp running checks/restart attempts.",
     )
     parser.add_argument(
         "--web-server",
@@ -3015,7 +3015,7 @@ def parse_args() -> Config:
     )
     parser.add_argument(
         "--join-toast-title",
-        default="Webex meeting",
+        default="CapxApp meeting",
         help="Window title for the compact join meeting toast.",
     )
     parser.add_argument(
@@ -3051,8 +3051,8 @@ def parse_args() -> Config:
         parser.error("--answer-after-rings must be >= 0")
     if args.ring_interval <= 0:
         parser.error("--ring-interval must be > 0")
-    if args.webex_monitor_interval <= 0:
-        parser.error("--webex-monitor-interval must be > 0")
+    if args.capxApp_monitor_interval <= 0:
+        parser.error("--capxApp-monitor-interval must be > 0")
     if args.share_cooldown < 0:
         parser.error("--share-cooldown must be >= 0")
     if args.web_port <= 0 or args.web_port > 65535:
@@ -3071,15 +3071,15 @@ def parse_args() -> Config:
         verbose=args.verbose,
         answer_labels=args.answer_label,
         window_title_regex=args.window_title_regex,
-        auto_start_webex=not args.no_auto_start_webex,
-        webex_command=args.webex_command.strip() or _default_webex_command(),
-        webex_monitor_interval=args.webex_monitor_interval,
+        auto_start_capxApp=not args.no_auto_start_capxApp,
+        capxApp_command=args.capxApp_command.strip() or _default_capxApp_command(),
+        capxApp_monitor_interval=args.capxApp_monitor_interval,
         enable_web_server=args.web_server,
         enable_share_debug_endpoint=args.enable_share_debug_endpoint,
         share_cooldown=args.share_cooldown,
         web_host=args.web_host,
         web_port=args.web_port,
-        join_toast_title=args.join_toast_title.strip() or "Webex meeting",
+        join_toast_title=args.join_toast_title.strip() or "CapxApp meeting",
         join_toast_button_label=args.join_toast_button_label.strip() or "Join",
         prejoin_window_title=args.prejoin_window_title.strip() or "Get ready to join",
         prejoin_button_label=args.prejoin_button_label.strip() or "Join meeting",
@@ -3093,7 +3093,7 @@ def main() -> int:
     CHECKBOX_DEBUG_VERBOSE = bool(cfg.verbose)
     label_patterns = _compile_label_patterns(cfg.answer_labels)
 
-    print("[INFO] Webex VDI peer runner (auto-answer watcher) started.")
+    print("[INFO] CapxApp VDI peer runner (auto-answer watcher) started.")
     print(
         "[INFO] Labels="
         + ", ".join(cfg.answer_labels)
@@ -3105,9 +3105,9 @@ def main() -> int:
         + f"ring_interval={cfg.ring_interval}s"
     )
     print(
-        "[INFO] Webex startup: "
-        + f"auto_start={cfg.auto_start_webex}; command={cfg.webex_command}; "
-        + f"monitor_interval={cfg.webex_monitor_interval}s"
+        "[INFO] CapxApp startup: "
+        + f"auto_start={cfg.auto_start_capxApp}; command={cfg.capxApp_command}; "
+        + f"monitor_interval={cfg.capxApp_monitor_interval}s"
     )
     if cfg.enable_web_server:
         print(f"[INFO] Web server requested on http://{cfg.web_host}:{cfg.web_port}")
@@ -3118,15 +3118,15 @@ def main() -> int:
     _start_web_server(cfg)
     atexit.register(_stop_reaction_sender)
     _init_calling_info_and_upload(cfg)
-    _ensure_webex_running(cfg)
-    next_webex_check_at = time.time() + cfg.webex_monitor_interval
+    _ensure_capxApp_running(cfg)
+    next_capxApp_check_at = time.time() + cfg.capxApp_monitor_interval
 
     try:
         while True:
             now = time.time()
-            if now >= next_webex_check_at:
-                _ensure_webex_running(cfg)
-                next_webex_check_at = now + cfg.webex_monitor_interval
+            if now >= next_capxApp_check_at:
+                _ensure_capxApp_running(cfg)
+                next_capxApp_check_at = now + cfg.capxApp_monitor_interval
 
             try_join_meeting_toast_once(cfg)
             matched = try_answer_once(cfg, label_patterns, state)

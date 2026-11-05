@@ -15,9 +15,9 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: https://appletestci.webex.com/meet/fullmode15
+        value: https://appletestci.capxApp.com/meet/fullmode15
       expect_state: ""
-    # - name: "Next-Join a meeting - Webex"
+    # - name: "Next-Join a meeting - CapxApp"
     - name: "Next"
       action:
         type: key

@@ -73,7 +73,7 @@ test_case:
     - name: "Focus on Calling dock window"
       action:
         type: function
-        value: connect_webex_window
+        value: connect_capxApp_window
         parameters:
           ctrl_id: "PhoneWidgetView"
         wait_time: 2

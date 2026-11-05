@@ -4,7 +4,7 @@ Guide for running a test suite from the WRS test platform and handling common ru
 
 ## Access the Platform
 
-1. Open: <https://wrs.qa.webex.com/>
+1. Open: <https://wrs.qa.capxApp.com/>
 2. Enter your email address.
 3. Click **Sign In**.
 
@@ -42,7 +42,7 @@ Guide for running a test suite from the WRS test platform and handling common ru
 If clicking **Run** shows an MCP error such as:
 
 ```text
-No MCP client found for VM wrs-agent-gt01.qa.webex.com
+No MCP client found for VM wrs-agent-gt01.qa.capxApp.com
 ```
 
 perform the following on that VM:
@@ -58,7 +58,7 @@ git pull origin main
 Windows example:
 
 ```bat
-cd C:\dev\webex-regress-shield
+cd C:\dev\capxApp-regress-shield
 python src\functions\mcp\mcp_client_manager.py
 ```
 

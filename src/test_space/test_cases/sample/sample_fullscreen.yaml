@@ -16,9 +16,9 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: cisco.webex.com/meet/yanfzhen
+        value: capx.capxApp.com/meet/yanfzhen
       expect_state: ""
-    - name: "Next-Join a meeting - Webex"
+    - name: "Next-Join a meeting - CapxApp"
       action:
         type: key
         value: default

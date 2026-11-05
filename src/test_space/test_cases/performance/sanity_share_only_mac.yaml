@@ -11,7 +11,7 @@ test_case:
     
   steps: 
   # setup pmr
-    - name: "More options for starting a Webex meeting"
+    - name: "More options for starting a CapxApp meeting"
       action:
         type: key
         value: default
@@ -72,7 +72,7 @@ test_case:
       wait_time: 2
 
 #Start meeting
-    - name: "More options for starting a Webex meeting"
+    - name: "More options for starting a CapxApp meeting"
       action:
         type: key
         value: default
@@ -119,9 +119,9 @@ test_case:
     - name: "add bot to meeting"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> join bts13@converged-bts.webex.com audio=off video=off sharing=desktop with 1 ucf_api duration 15"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> join bts13@converged-bts.capxApp.com audio=off video=off sharing=desktop with 1 ucf_api duration 15"
           duration: 120
       expect_state: ""
 
@@ -144,10 +144,10 @@ test_case:
         save_to: terminal_session_id
       expect_state: ""
 
-    # - name: "connect_webex_meeting_main_window"
+    # - name: "connect_capxApp_meeting_main_window"
     #   action:
     #     type: function
-    #     value: connect_webex_meeting_main_window
+    #     value: connect_capxApp_meeting_main_window
     #     parameters:
     #       ctrl_id: "CallWindowDialog"
 

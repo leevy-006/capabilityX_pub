@@ -1,6 +1,6 @@
 test_case:
   name: start_meeting
-  custom_dataset: control_datasets_webex_app_web
+  custom_dataset: control_datasets_capxApp_app_web
   description: Verify that after signing in, the user can navigate to the Meetings tab, start a personal room meeting successfully and become the host of the meeting.
   expect_result: The user is able to start a personal room meeting and receives a notification indicating they are now the host.
   steps:

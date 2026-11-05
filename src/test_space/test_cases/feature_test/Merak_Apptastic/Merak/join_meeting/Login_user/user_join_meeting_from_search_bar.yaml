@@ -26,7 +26,7 @@ test_case:
     - name: "Search, meet and call"
       action:
         type: input
-        value: "co.webex.com/meets/thzhu"
+        value: "co.capxApp.com/meets/thzhu"
       expect_state: ""
 
     # Step 3: Press Enter to navigate to the meeting

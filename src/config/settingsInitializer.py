@@ -4,7 +4,7 @@ from pathlib import Path
 from common.handler.settingsHandler import DynamicConfig
 from config.paths import SETTINGS_PATH, FEATURE_TOGGLE_CONFIG_PATH, APP_VERSION_PATH
 from common.handler import fileHandler
-from tools.webexApp import appHandler
+from tools.capxAppApp import appHandler
 
 class SettingsManager:
     def __init__(self, settings_path):
@@ -21,7 +21,7 @@ class SettingsManager:
         return kwargs
 
     def _parse_arguments(self):
-        parser = argparse.ArgumentParser(description='Install Webex with specified options.')
+        parser = argparse.ArgumentParser(description='Install CapxApp with specified options.')
         def _str2bool(v):
             if isinstance(v, bool):
                 return v
@@ -40,15 +40,15 @@ class SettingsManager:
         parser.add_argument('--path', default='',
                             help='Download path.')
         # parser.add_argument('--uninstall', '-u', action='store_true', default=True,
-        #                     help='Uninstall Webex.')
+        #                     help='Uninstall CapxApp.')
         parser.add_argument('--uninstall', '-u', type=_str2bool, nargs='?', const=True, default=True,
-                    help='Uninstall Webex (true/false).')
+                    help='Uninstall CapxApp (true/false).')
         # parser.add_argument('--keepAPP', '-k', action='store_false', dest='uninstall',
-        #                     help='Do not uninstall Webex')
+        #                     help='Do not uninstall CapxApp')
         parser.add_argument('--keepApp', '-k', action='store_true', default=False,
                     help='Skip app insetallation.')
         parser.add_argument('--source', '-s', default='shanghai',
-                            help='Webex builds source, can be shanghai, galway and sym.')
+                            help='CapxApp builds source, can be shanghai, galway and sym.')
         import platform as _platform
         parser.add_argument('--qtversion', '-qt', default='' if _platform.system().lower().startswith('darwin') else '6.8',
                             help='Qt version, 5/6/6.x')
@@ -59,7 +59,7 @@ class SettingsManager:
         parser.add_argument('--http2', action='store_true', default=True,
                             help='install http2 builds')
         parser.add_argument('--notResetDB', action='store_true', default=False,
-                            help='do not reset Webex database')
+                            help='do not reset CapxApp database')
         parser.add_argument('--downloadonly', action='store_true', default=False,
                             help='download only, do not install')
         parser.add_argument('--cleanupAllVersions', action='store_true', default=False,
@@ -111,8 +111,8 @@ class SettingsManager:
         parser.add_argument('--platform', '-p', choices=['windows', 'mac', 'linux', 'default'], default='default',
                             help='Specify the platform to run the tests on.')
 
-        parser.add_argument('--bundleID', '-bid', type=str, default='Cisco-Systems.Spark',
-                            help='Specify the application bundle ID, e.g., "Cisco-Systems.Spark", "com.google.Chrome".')
+        parser.add_argument('--bundleID', '-bid', type=str, default='Capx-Systems.Spark',
+                            help='Specify the application bundle ID, e.g., "Capx-Systems.Spark", "com.google.Chrome".')
                            
         return parser.parse_args()
 

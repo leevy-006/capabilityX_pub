@@ -5,7 +5,7 @@
     {
       "skill_id": "start_meeting",
       "name": "Start a Meeting",
-      "description": "Start a new Webex meeting",
+      "description": "Start a new CapxApp meeting",
       "target_control": "Start meeting",
       "priority": 11,
       "enabled": true,
@@ -39,7 +39,7 @@
     {
       "skill_id": "schedule_meeting",
       "name": "Schedule a Meeting",
-      "description": "Schedule a new Webex meeting for later",
+      "description": "Schedule a new CapxApp meeting for later",
       "target_control": " Schedule a meeting",
       "priority": 10,
       "enabled": true,
@@ -101,8 +101,8 @@
         "invite tony wang",
         "invite alice@example.com",
         "I need to add John Smith",
-        "search for bob@cisco.com",
-        "find sarah.jones@webex.com",
+        "search for bob@capx.com",
+        "find sarah.jones@capxApp.com",
         "please help invite david lee"
       ]
     },
@@ -645,7 +645,7 @@
     {
       "skill_id": "end_meeting",
       "name": "End Meeting",
-      "description": "End or leave the current Webex meeting",
+      "description": "End or leave the current CapxApp meeting",
       "target_control": "End meeting",
       "priority": 12,
       "enabled": true,

@@ -1,6 +1,6 @@
 test_case:
   name: sign_out
-  custom_dataset: control_datasets_webex_app_web
+  custom_dataset: control_datasets_capxApp_app_web
   description: Verify that the user can successfully sign out from the application via the "Profile and preferences" menu and sign in again using a shortcut. The test covers navigating to the profile menu, performing the sign out operation, and confirming that the user can return to the main interface after signing in again.
   expect_result: The user is signed out successfully and can sign in again.
   steps:

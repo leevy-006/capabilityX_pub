@@ -17,7 +17,7 @@ import time
 from tests.rs_sdk.utils.event_listener_sample import FocusListener
 from tests.rs_sdk.utils.control_sample import Control
 
-def test_webex_app():
+def test_capxApp_app():
     """Test and log the focused control's name and type."""
     listener = FocusListener()
     listener.start()
@@ -138,4 +138,4 @@ def test_webex_app():
     finally:
         listener.stop()
 
-test_webex_app()
+test_capxApp_app()

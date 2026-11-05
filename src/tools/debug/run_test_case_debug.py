@@ -7,7 +7,7 @@ Simple Debug Test Case Runner
 This file executes a single test case for debugging purposes with minimal setup:
 - Only one parameter: --case (optional, defaults to stress/test_stress)
 - No suite mode
-- No Webex upgrade
+- No CapxApp upgrade
 - No report upload
 - Local reports only
 
@@ -46,7 +46,7 @@ def parse_debug_args():
                        #default='meetings/video_setting/test_pre_meeting_video_settings',
                        #default='meetings/layout/test_layout_comprehensive',
                        #default='meetings/chat/test_chat_in_pmr_meeting',
-                       #default='meetings/chat/test_chat_in_webex_meeting',
+                       #default='meetings/chat/test_chat_in_capxApp_meeting',
                        #default='meetings/chat/test_chat_with_popout_and_popin',
                        #default='meetings/chat/test_chat_and_layout_workflow',
                        #default='performance/test_share_only',
@@ -116,7 +116,7 @@ class SimpleDebugRunner:
     def _apply_debug_settings(self):
         """Apply debug-friendly settings"""
         # Disable features not needed for debugging
-        FeatureToggle.features['installer'] = False      # No Webex install
+        FeatureToggle.features['installer'] = False      # No CapxApp install
         FeatureToggle.features['upload_output'] = False  # No upload
         
         # Set basic settings
@@ -124,7 +124,7 @@ class SimpleDebugRunner:
         settings.set('jira', False)    # Disable JIRA
         
         LOGGER_INFO(f"  DEBUG MODE: Running test case '{self.case_name}'", "CYAN")
-        LOGGER_INFO("   ✅ Webex installation: DISABLED", "GREEN")
+        LOGGER_INFO("   ✅ CapxApp installation: DISABLED", "GREEN")
         LOGGER_INFO("   ✅ Report upload: DISABLED", "GREEN")
         LOGGER_INFO("   ✅ Reports saved locally only", "GREEN")
     

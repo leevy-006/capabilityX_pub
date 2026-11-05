@@ -2,16 +2,16 @@ test_case:
   name: sample06
   team: RegressShield
   owner: binbiwan
-  description: Test UI control function connect_webex_app_main_window using dynamic loading system.
+  description: Test UI control function connect_capxApp_app_main_window using dynamic loading system.
   expect_result: The window connection function executes successfully using the new dynamic loading approach.
   pre_conditions:
     - navigations/basic/sign_in
     - meetings/actions/start_meeting
   steps:
-    - name: "connect_webex_app_main_window"
+    - name: "connect_capxApp_app_main_window"
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
         parameters:
           ctrl_id: "MainWindow"
       expect_state: ""
@@ -39,10 +39,10 @@ test_case:
         type: key
         value: default
       expect_state: "Video options"
-    - name: "connect_webex_meeting_main_window"
+    - name: "connect_capxApp_meeting_main_window"
       action:
         type: function
-        value: connect_webex_meeting_main_window
+        value: connect_capxApp_meeting_main_window
         parameters:
           ctrl_id: "CallWindowDialog"
       expect_state: ""

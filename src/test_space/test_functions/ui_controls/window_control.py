@@ -127,9 +127,9 @@ def _find_browser_window(
     deadline = time.time() + max(timeout, 1)
     allowed_process_names = _get_allowed_process_names(browser_hint)
     preferred_tokens = {
-        "msedge.exe": ["microsoft edge", "edge", "webex"],
-        "chrome.exe": ["google chrome", "chrome", "webex"],
-        "firefox.exe": ["mozilla firefox", "firefox", "webex"],
+        "msedge.exe": ["microsoft edge", "edge", "capxApp"],
+        "chrome.exe": ["google chrome", "chrome", "capxApp"],
+        "firefox.exe": ["mozilla firefox", "firefox", "capxApp"],
     }
     preferred_name_tokens = []
     for process_name in allowed_process_names:
@@ -277,12 +277,12 @@ def _click_found_control(control, button_name: str):
         LOGGER_ERROR(f"[WindowControlUtils] Error clicking resolved control '{button_name}': {e}")
         return False
 
-def connect_webex_window(webex_main_pid: int, ctrl_id: str, prefix_to_remove: str = "SparkApp.", **kwargs):
+def connect_capxApp_window(capxApp_main_pid: int, ctrl_id: str, prefix_to_remove: str = "SparkApp.", **kwargs):
     """
-    Connect to and focus on Webex application window by PID and AutoID
+    Connect to and focus on CapxApp application window by PID and AutoID
     
     Args:
-        webex_main_pid (int): Webex main process PID
+        capxApp_main_pid (int): CapxApp main process PID
         ctrl_id (str): Control ID to focus on
         prefix_to_remove (str): Optional prefix to remove from ctrl_id before using it
         **kwargs: Additional parameters (ignored for compatibility)
@@ -291,28 +291,28 @@ def connect_webex_window(webex_main_pid: int, ctrl_id: str, prefix_to_remove: st
         if prefix_to_remove and ctrl_id.startswith(prefix_to_remove):
             ctrl_id = ctrl_id[len(prefix_to_remove):]
             ctrl_id = ctrl_id.split('.')[0]
-        LOGGER_INFO(f"[WindowControlUtils] Connecting to Webex window with PID: {webex_main_pid}, Control ID: {ctrl_id}")
+        LOGGER_INFO(f"[WindowControlUtils] Connecting to CapxApp window with PID: {capxApp_main_pid}, Control ID: {ctrl_id}")
         
         # Create control handler instance
         control_handler = ControlHandler()
         
         # Execute the window connection/focus operation
-        control_handler.focus_on_window_by_pid_autoid_contains(webex_main_pid, ctrl_id)
+        control_handler.focus_on_window_by_pid_autoid_contains(capxApp_main_pid, ctrl_id)
         
-        LOGGER_INFO(f"[WindowControlUtils] Successfully connected to Webex window with PID {webex_main_pid} and control ID {ctrl_id}")
+        LOGGER_INFO(f"[WindowControlUtils] Successfully connected to CapxApp window with PID {capxApp_main_pid} and control ID {ctrl_id}")
         
-        return "connect_webex_window"
+        return "connect_capxApp_window"
         
     except Exception as e:
-        LOGGER_ERROR(f"[WindowControlUtils] Error connecting to Webex window: {e}")
+        LOGGER_ERROR(f"[WindowControlUtils] Error connecting to CapxApp window: {e}")
         raise
 
-def connect_webex_app_main_window(webex_main_pid: int, ctrl_id: str = "MainWindow", prefix_to_remove: str = "SparkApp.", **kwargs):
+def connect_capxApp_app_main_window(capxApp_main_pid: int, ctrl_id: str = "MainWindow", prefix_to_remove: str = "SparkApp.", **kwargs):
     """
-    Connect to and focus on Webex application main window by PID and AutoID
+    Connect to and focus on CapxApp application main window by PID and AutoID
     
     Args:
-        webex_main_pid (int): Webex main process PID
+        capxApp_main_pid (int): CapxApp main process PID
         ctrl_id (str): Control ID to focus on, defaults to "MainWindow"
         prefix_to_remove (str): Optional prefix to remove from ctrl_id before using it
         **kwargs: Additional parameters (ignored for compatibility)
@@ -324,28 +324,28 @@ def connect_webex_app_main_window(webex_main_pid: int, ctrl_id: str = "MainWindo
         if prefix_to_remove and ctrl_id.startswith(prefix_to_remove):
             ctrl_id = ctrl_id[len(prefix_to_remove):]
             ctrl_id = ctrl_id.split('.')[0]
-        LOGGER_INFO(f"[WindowControlUtils] Connecting to Webex main window with PID: {webex_main_pid}, Control ID: {ctrl_id}")
+        LOGGER_INFO(f"[WindowControlUtils] Connecting to CapxApp main window with PID: {capxApp_main_pid}, Control ID: {ctrl_id}")
         
         # Create control handler instance
         control_handler = ControlHandler()
         
         # Execute the window connection/focus operation
-        control_handler.focus_on_window_by_pid_autoid_contains(webex_main_pid, ctrl_id)
+        control_handler.focus_on_window_by_pid_autoid_contains(capxApp_main_pid, ctrl_id)
         
-        LOGGER_INFO(f"[WindowControlUtils] Successfully connected to Webex main window with PID {webex_main_pid} and control ID {ctrl_id}")
+        LOGGER_INFO(f"[WindowControlUtils] Successfully connected to CapxApp main window with PID {capxApp_main_pid} and control ID {ctrl_id}")
         
-        return "connect_webex_app_main_window"
+        return "connect_capxApp_app_main_window"
         
     except Exception as e:
-        LOGGER_ERROR(f"[WindowControlUtils] Error connecting to Webex main window: {e}")
+        LOGGER_ERROR(f"[WindowControlUtils] Error connecting to CapxApp main window: {e}")
         raise
 
-def connect_webex_meeting_main_window(webex_main_pid: int, ctrl_id: str = "CallWindowDialog", prefix_to_remove: str = "SparkApp.", **kwargs):
+def connect_capxApp_meeting_main_window(capxApp_main_pid: int, ctrl_id: str = "CallWindowDialog", prefix_to_remove: str = "SparkApp.", **kwargs):
     """
-    Connect to and focus on Webex application meeting main window by PID and AutoID
+    Connect to and focus on CapxApp application meeting main window by PID and AutoID
 
     Args:
-        webex_main_pid (int): Webex main process PID
+        capxApp_main_pid (int): CapxApp main process PID
         ctrl_id (str): Control ID to focus on, defaults to "CallWindowDialog"
         prefix_to_remove (str): Optional prefix to remove from ctrl_id before using it
         **kwargs: Additional parameters (ignored for compatibility)
@@ -358,20 +358,20 @@ def connect_webex_meeting_main_window(webex_main_pid: int, ctrl_id: str = "CallW
             ctrl_id = ctrl_id[len(prefix_to_remove):]
             ctrl_id = ctrl_id.split('.')[0]
         
-        LOGGER_INFO(f"[WindowControlUtils] Connecting to Webex meeting window with PID: {webex_main_pid}, Control ID: {ctrl_id}")
+        LOGGER_INFO(f"[WindowControlUtils] Connecting to CapxApp meeting window with PID: {capxApp_main_pid}, Control ID: {ctrl_id}")
 
         # Create control handler instance
         control_handler = ControlHandler()
         
         # Execute the window connection/focus operation
-        control_handler.focus_on_window_by_pid_autoid_contains(webex_main_pid, ctrl_id)
+        control_handler.focus_on_window_by_pid_autoid_contains(capxApp_main_pid, ctrl_id)
 
-        LOGGER_INFO(f"[WindowControlUtils] Successfully connected to Webex meeting window with PID {webex_main_pid} and control ID {ctrl_id}")
+        LOGGER_INFO(f"[WindowControlUtils] Successfully connected to CapxApp meeting window with PID {capxApp_main_pid} and control ID {ctrl_id}")
 
-        return "connect_webex_meeting_main_window"
+        return "connect_capxApp_meeting_main_window"
         
     except Exception as e:
-        LOGGER_ERROR(f"[WindowControlUtils] Error connecting to Webex meeting window: {e}")
+        LOGGER_ERROR(f"[WindowControlUtils] Error connecting to CapxApp meeting window: {e}")
         raise
 
 def close_window_by_pid(pid: int, **kwargs):
@@ -521,7 +521,7 @@ def get_available_ui_control_functions():
         dict: Dictionary of function names and descriptions
     """
     return {
-        "connect_webex_app_main_window": "Connect to and focus on Webex application main window",
+        "connect_capxApp_app_main_window": "Connect to and focus on CapxApp application main window",
         "close_window_by_pid": "Close window by process ID (placeholder)",
         "click_button_by_name": "Click button by name",
         "click_browser_button_by_name": "Click browser button or link by visible name",

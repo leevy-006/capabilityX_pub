@@ -16,7 +16,7 @@ if pythonpath:
     if full_path not in sys.path:
         sys.path.insert(0, full_path)
         
-from tools.webexApp import appHandler
+from tools.capxAppApp import appHandler
 
 
 def test_get_latest_master_version():
@@ -44,7 +44,7 @@ def test_get_local_app_version():
     Test for the get_local_app_version function.
     """
     app_version = appHandler.get_local_app_version()
-    print(f"Local Webex app version: {app_version}")
+    print(f"Local CapxApp app version: {app_version}")
     return app_version
 
 def test_is_app_version_same_as_latest():
@@ -59,8 +59,8 @@ def test_app_installed():
     """
     Test for the is_app_installed function.
     """
-    is_installed = appHandler.installWebex()
-    print(f"Is Webex app installed: {is_installed}")
+    is_installed = appHandler.installCapxApp()
+    print(f"Is CapxApp app installed: {is_installed}")
     return is_installed
 
 if __name__ == "__main__":

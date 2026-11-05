@@ -38,7 +38,7 @@
     },
     "calling_agent_08": {
       "name": "Calling Agent 08",
-      "base_url": "http://wrs-agent-gt01.cisco.com:9909",
+      "base_url": "http://wrs-agent-gt01.capx.com:9909",
       "description": "Dedicated agent for calling test functions",
       "environment": "testing",
       "health_check_endpoint": "/health",
@@ -56,7 +56,7 @@
     },
     "staging": {
       "name": "Staging Environment",
-      "base_url": "http://staging-api.webex.com:9909",
+      "base_url": "http://staging-api.capxApp.com:9909",
       "description": "Staging environment for pre-production testing",
       "environment": "staging",
       "health_check_endpoint": "/health",
@@ -65,7 +65,7 @@
     },
     "production": {
       "name": "Production Environment",
-      "base_url": "https://api.webex.com",
+      "base_url": "https://api.capxApp.com",
       "description": "Production environment - use with caution",
       "environment": "production",
       "health_check_endpoint": "/health",

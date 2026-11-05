@@ -1,6 +1,6 @@
 test_case:
   name: vbg_home_office
-  team: WebexRegressSheild
+  team: CapxAppRegressSheild
   owner: raey
   description: user start meeting, open video options, change vbg to 'Home office'.
   expect_result: The vbg is changed to 'Home office' and the focus is returned to the video options button.

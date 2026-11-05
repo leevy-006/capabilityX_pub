@@ -1,5 +1,5 @@
 ﻿# Make sure those python modules are installed on Windows: pyinstaller pywin32 (python -m pip install pyinstaller pywin32)
-# Can generate installer with command: pyinstaller -F --console installwebex.py
+# Can generate installer with command: pyinstaller -F --console installcapxApp.py
 
 import os
 import locale
@@ -45,10 +45,10 @@ from config.config import WAIT_WINDOW_ACTION_TIME, WAIT_SHORT_TIME
 1. -v is required. -v should be full verison, eg:42.4.0.21560, or -v latest, to install latest master build
 2. if current running version is the latest one, keep it!
 3. script will download build to ~/Downloads on mac or %Downloads% on windows
-4. after download, script will uninstall older webex(windows only)
-5. after uninstall, it will install downloaded webex client
-run command in terminal: python3 installwebex.py -v 42.5.0.xxxx (default is latest)
-any issue you hit please contact with meixiang@cisco.com
+4. after download, script will uninstall older capxApp(windows only)
+5. after uninstall, it will install downloaded capxApp client
+run command in terminal: python3 installcapxApp.py -v 42.5.0.xxxx (default is latest)
+any issue you hit please contact with meixiang@capx.com
 """
 
 LOCAL_APP_PATH = ''
@@ -67,26 +67,26 @@ PLATFORM_UBUNTU_1804 = 'ubuntu1804'
 PLATFORM_UBUNTU_2004 = 'ubuntu2004'
 PLATFORM_CENTOS = 'centos'
 
-def get_windows_webex_exe_path():
+def get_windows_capxApp_exe_path():
     per_user_path = os.path.join(os.path.expanduser('~'), 
-                                 'AppData\\Local\\Programs\\Cisco Spark\\CiscoCollabHost.exe')
+                                 'AppData\\Local\\Programs\\Capx Spark\\CapxCollabHost.exe')
     if os.path.exists(per_user_path):
         return per_user_path
     
-    per_system_path = os.path.join('C:\\Program Files', 'Cisco Spark', 'CiscoCollabHost.exe')
+    per_system_path = os.path.join('C:\\Program Files', 'Capx Spark', 'CapxCollabHost.exe')
     if os.path.exists(per_system_path):
         return per_system_path
     
     return per_user_path
 
 
-def get_windows_webex_dll_path():
+def get_windows_capxApp_dll_path():
     per_user_dll = os.path.join(os.path.expanduser('~'), 
-                                'AppData\\Local\\Programs\\Cisco Spark\\dependencies\\spark-windows-desktop-ui.dll')
+                                'AppData\\Local\\Programs\\Capx Spark\\dependencies\\spark-windows-desktop-ui.dll')
     if os.path.exists(per_user_dll):
         return per_user_dll
     
-    per_system_dll = os.path.join('C:\\Program Files', 'Cisco Spark', 
+    per_system_dll = os.path.join('C:\\Program Files', 'Capx Spark', 
                                   'dependencies', 'spark-windows-desktop-ui.dll')
     if os.path.exists(per_system_dll):
         return per_system_dll
@@ -163,18 +163,18 @@ def app_name(platform, version, qtversion, arch, is_http2, chip_info):
     if platform == PLATFORM_MAC:
         mac_arch = 'arm64' if chip_info == 'apple' else 'x64'
         if is_http2:
-            return 'Webex-{arch}-{version}.dmg'.format(arch=mac_arch, version=version)
+            return 'CapxApp-{arch}-{version}.dmg'.format(arch=mac_arch, version=version)
         else:
-            return 'Webex-nonhttp2-{arch}-{version}.dmg'.format(arch=mac_arch, version=version)
+            return 'CapxApp-nonhttp2-{arch}-{version}.dmg'.format(arch=mac_arch, version=version)
     elif platform == PLATFORM_WIN:
         if qtversion == '5':
-            return 'Webex-qt5-{arch}-{version}.msi'.format(arch=arch, version=version)
+            return 'CapxApp-qt5-{arch}-{version}.msi'.format(arch=arch, version=version)
         else:
-            return 'Webex-{arch}-{version}.msi'.format(arch=arch, version=version)
+            return 'CapxApp-{arch}-{version}.msi'.format(arch=arch, version=version)
     elif platform == PLATFORM_UBUNTU_1804 or platform == PLATFORM_UBUNTU_2004:
-        return 'Webex-{version}.deb'.format(version=version)
+        return 'CapxApp-{version}.deb'.format(version=version)
     elif platform == PLATFORM_CENTOS:
-        return 'Webex-{version}.rpm'.format(version=version)
+        return 'CapxApp-{version}.rpm'.format(version=version)
     else:
         return ''
 
@@ -190,9 +190,9 @@ def get_local_downloads_folder(path=''):
 
 def add_internal_auth(request, url):
     """
-    Add Basic Auth header for internal servers (dlwebex.jabberqa.cisco.com or sym.jabberqa.cisco.com)
+    Add Basic Auth header for internal servers (dlcapxApp.jabberqa.capx.com or sym.jabberqa.capx.com)
     """
-    if 'dlwebex.jabberqa.cisco.com' in url or 'sym.jabberqa.cisco.com' in url:
+    if 'dlcapxApp.jabberqa.capx.com' in url or 'sym.jabberqa.capx.com' in url:
         import base64
         credentials = f'{INTERNAL_SERVER_USERNAME}:{INTERNAL_SERVER_PASSWORD}'
         b64_credentials = base64.b64encode(credentials.encode('utf-8')).decode('utf-8')
@@ -283,7 +283,7 @@ def download_with_curl(url, download_to, cdn_token='', max_retries=3, resume=Tru
         cmd.extend(['--fail'])      # Fail fast on HTTP errors
         
         # Add Basic Auth for internal server
-        if 'dlwebex.jabberqa.cisco.com' in url or 'sym.jabberqa.cisco.com' in url:
+        if 'dlcapxApp.jabberqa.capx.com' in url or 'sym.jabberqa.capx.com' in url:
             cmd.extend(['-u', f'{INTERNAL_SERVER_USERNAME}:{INTERNAL_SERVER_PASSWORD}'])
         # Add headers if CDN token provided
         elif cdn_token:
@@ -388,7 +388,7 @@ def download_file(url, download_to, cdn_token='', max_retries=3, resume=True):
     """
     LOGGER_INFO(f'Starting download to: {download_to}')
     
-    # Check file size first (for Webex specific validation)
+    # Check file size first (for CapxApp specific validation)
     try:
         req = urllib.Request(url)
         req.get_method = lambda: 'HEAD'
@@ -400,8 +400,8 @@ def download_file(url, download_to, cdn_token='', max_retries=3, resume=True):
                 filesize_MB = total_size / 1024 / 1024
                 LOGGER_DEBUG(f'File size: {filesize_MB:.2f} MB')
                 
-                # Webex specific size check
-                if "-Webex" in url and filesize_MB < 150:
+                # CapxApp specific size check
+                if "-CapxApp" in url and filesize_MB < 150:
                     LOGGER_ERROR("Installation package size is incorrect, please specify another version")
                     return False
     except Exception as e:
@@ -572,13 +572,13 @@ def prepare_test_build(platform):
         kill process then to install new build
     """
     if platform == PLATFORM_WIN:
-        kill_process_cmd = r'taskkill /im "CiscoCollabHost.exe" /f >nul 2>&1'
+        kill_process_cmd = r'taskkill /im "CapxCollabHost.exe" /f >nul 2>&1'
         try:
-            LOGGER_DEBUG(f"[killing Webex App processes to prepare for new build] {kill_process_cmd}")
+            LOGGER_DEBUG(f"[killing CapxApp App processes to prepare for new build] {kill_process_cmd}")
             subprocess.check_call(kill_process_cmd, shell=True)
-            LOGGER_DEBUG("Successfully killed CiscoCollabHost.exe process for new build")
+            LOGGER_DEBUG("Successfully killed CapxCollabHost.exe process for new build")
         except subprocess.CalledProcessError as e:
-            LOGGER_DEBUG(f"CiscoCollabHost.exe process not found or already closed for new build (exit code: {e.returncode})")
+            LOGGER_DEBUG(f"CapxCollabHost.exe process not found or already closed for new build (exit code: {e.returncode})")
         except Exception as e:
             LOGGER_DEBUG(f"Error killing process for new build: {e}")
     else:
@@ -592,9 +592,9 @@ def get_uninstall_string():
     for i in range(1024):
         try:
             subkey = winreg.EnumKey(uninstall_key, i)
-            if subkey == 'CiscoWebex':
-                ciscowebex_key = winreg.OpenKey(uninstall_key, subkey)
-                uninstall_string = winreg.QueryValueEx(ciscowebex_key, "UninstallString")[0]
+            if subkey == 'CapxCapxApp':
+                capxcapxApp_key = winreg.OpenKey(uninstall_key, subkey)
+                uninstall_string = winreg.QueryValueEx(capxcapxApp_key, "UninstallString")[0]
                 break
         except EnvironmentError:
             break
@@ -627,7 +627,7 @@ def uninstall_app_with_powershell(app):
     run_powershell_command(cmd)
 
 
-def _run_with_spinner(cmd, description="Uninstalling Webex", shell=True, timeout=300):
+def _run_with_spinner(cmd, description="Uninstalling CapxApp", shell=True, timeout=300):
     """
     Run a subprocess command while showing an animated spinner with elapsed time.
     Raises subprocess.CalledProcessError if the command returns a non-zero exit code.
@@ -668,7 +668,7 @@ def win_uninstall_app():
     """
         uninstall app for windows platform if eft build or lower version is requested
     """
-    kill_process_cmd = r'taskkill /im "CiscoCollabHost.exe" /f'
+    kill_process_cmd = r'taskkill /im "CapxCollabHost.exe" /f'
     try:
         subprocess.check_call(kill_process_cmd, shell=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except:
@@ -678,17 +678,17 @@ def win_uninstall_app():
     if uninstall_string:
         cmd = uninstall_string
         LOGGER_DEBUG(f"uninstall cmd: {cmd}")
-        _run_with_spinner(cmd, description="Uninstalling Webex (silent installer)")
+        _run_with_spinner(cmd, description="Uninstalling CapxApp (silent installer)")
     elif has_program('wmic'):
-        cmd = r'wmic product where name="Webex" call uninstall'
+        cmd = r'wmic product where name="CapxApp" call uninstall'
         LOGGER_DEBUG(f"uninstall cmd: {cmd}")
-        _run_with_spinner(cmd, description="Uninstalling Webex (wmic)")
+        _run_with_spinner(cmd, description="Uninstalling CapxApp (wmic)")
     elif has_program('powershell'):
-        cmd = 'powershell -Command "$MyApp = Get-WmiObject -Class Win32_Product | Where-Object{$_.Name -eq \'Webex\'}; if ($MyApp) { $MyApp.Uninstall() } else { Write-Host \'Webex not found\' }"'
+        cmd = 'powershell -Command "$MyApp = Get-WmiObject -Class Win32_Product | Where-Object{$_.Name -eq \'CapxApp\'}; if ($MyApp) { $MyApp.Uninstall() } else { Write-Host \'CapxApp not found\' }"'
         LOGGER_DEBUG(f"uninstall cmd: {cmd}")
-        _run_with_spinner(cmd, description="Uninstalling Webex (powershell)")
+        _run_with_spinner(cmd, description="Uninstalling CapxApp (powershell)")
     else:
-        LOGGER_ERROR("failed to uninstall Webex")
+        LOGGER_ERROR("failed to uninstall CapxApp")
 
 def delete_downloaded_file(local_file):
     """
@@ -716,19 +716,19 @@ def cleanup_older_versions(download_folder, current_version, platform, qtversion
         # Get the file pattern based on platform
         if platform == PLATFORM_WIN:
             if qtversion == '5':
-                pattern = 'Webex-qt5-{arch}-*.msi'.format(arch=arch)
-                version_regex = r'Webex-qt5-{arch}-(.+?)\.msi'.format(arch=re.escape(arch))
+                pattern = 'CapxApp-qt5-{arch}-*.msi'.format(arch=arch)
+                version_regex = r'CapxApp-qt5-{arch}-(.+?)\.msi'.format(arch=re.escape(arch))
             else:
-                pattern = 'Webex-{arch}-*.msi'.format(arch=arch)
-                version_regex = r'Webex-{arch}-(.+?)\.msi'.format(arch=re.escape(arch))
+                pattern = 'CapxApp-{arch}-*.msi'.format(arch=arch)
+                version_regex = r'CapxApp-{arch}-(.+?)\.msi'.format(arch=re.escape(arch))
         elif platform == PLATFORM_MAC:
             mac_arch = 'arm64' if chip_info == 'apple' else 'x64'
             if http2:
-                pattern = 'Webex-{arch}-*.dmg'.format(arch=mac_arch)
-                version_regex = r'Webex-{arch}-(.+?)\.dmg'.format(arch=re.escape(mac_arch))
+                pattern = 'CapxApp-{arch}-*.dmg'.format(arch=mac_arch)
+                version_regex = r'CapxApp-{arch}-(.+?)\.dmg'.format(arch=re.escape(mac_arch))
             else:
-                pattern = 'Webex-nonhttp2-{arch}-*.dmg'.format(arch=mac_arch)
-                version_regex = r'Webex-nonhttp2-{arch}-(.+?)\.dmg'.format(arch=re.escape(mac_arch))
+                pattern = 'CapxApp-nonhttp2-{arch}-*.dmg'.format(arch=mac_arch)
+                version_regex = r'CapxApp-nonhttp2-{arch}-(.+?)\.dmg'.format(arch=re.escape(mac_arch))
         else:
             # For Linux platforms, implement if needed
             return
@@ -738,7 +738,7 @@ def cleanup_older_versions(download_folder, current_version, platform, qtversion
         found_files = glob.glob(search_pattern)
         
         if not found_files:
-            LOGGER_INFO("No existing Webex installation packages found for cleanup")
+            LOGGER_INFO("No existing CapxApp installation packages found for cleanup")
             return
         
         # Extract versions and compare
@@ -797,7 +797,7 @@ def cleanup_older_versions(download_folder, current_version, platform, qtversion
 def cleanup_all_versions(download_folder, platform, qtversion, arch, http2, chip_info):
     """
     Clean up all version installation packages in the download folder.
-    Remove all Webex installation packages regardless of version.
+    Remove all CapxApp installation packages regardless of version.
     
     Args:
         download_folder (str): Path to the download folder
@@ -809,15 +809,15 @@ def cleanup_all_versions(download_folder, platform, qtversion, arch, http2, chip
         # Get the file pattern based on platform
         if platform == PLATFORM_WIN:
             if qtversion == '5':
-                pattern = 'Webex-qt5-{arch}-*.msi'.format(arch=arch)
+                pattern = 'CapxApp-qt5-{arch}-*.msi'.format(arch=arch)
             else:
-                pattern = 'Webex-{arch}-*.msi'.format(arch=arch)
+                pattern = 'CapxApp-{arch}-*.msi'.format(arch=arch)
         elif platform == PLATFORM_MAC:
             mac_arch = 'arm64' if chip_info == 'apple' else 'x64'
             if http2:
-                pattern = 'Webex-{arch}-*.dmg'.format(arch=mac_arch)
+                pattern = 'CapxApp-{arch}-*.dmg'.format(arch=mac_arch)
             else:
-                pattern = 'Webex-nonhttp2-{arch}-*.dmg'.format(arch=mac_arch)
+                pattern = 'CapxApp-nonhttp2-{arch}-*.dmg'.format(arch=mac_arch)
         else:
             # For Linux platforms, implement if needed
             return
@@ -827,7 +827,7 @@ def cleanup_all_versions(download_folder, platform, qtversion, arch, http2, chip
         found_files = glob.glob(search_pattern)
         
         if not found_files:
-            LOGGER_INFO("No Webex installation packages found for cleanup")
+            LOGGER_INFO("No CapxApp installation packages found for cleanup")
             return
         
         # Delete all files
@@ -856,35 +856,35 @@ def cleanup_all_versions(download_folder, platform, qtversion, arch, http2, chip
 
 def install_app(platform):
     """
-        install webex app based on platform
+        install capxApp app based on platform
     """
     if platform == 'mac':
-        LOGGER_INFO("installing Webex...")
-        # attach webex app
+        LOGGER_INFO("installing CapxApp...")
+        # attach capxApp app
         cmd = 'hdiutil attach  {build} -nobrowse | grep Volumes'.format(
             build=LOCAL_APP_PATH)
         try:
             Volumesinfo = subprocess.check_output(cmd, shell=True)
-            Webexapp_path = Volumesinfo.decode(
+            CapxAppapp_path = Volumesinfo.decode(
                 "utf-8").split("\t")[-1].split("\n")[0]
         except:
             LOGGER_ERROR(
-                "Webex installation package corrupted, please download again")
+                "CapxApp installation package corrupted, please download again")
             exit(1)
 
         # delete previous app
         try:
-            subprocess.check_call('rm -rf /Applications/Webex.app', shell=True)
+            subprocess.check_call('rm -rf /Applications/CapxApp.app', shell=True)
         except subprocess.CalledProcessError:
             LOGGER_INFO(f'Please enter your password and press the Enter key to continue.')
-            subprocess.check_call('sudo rm -rf /Applications/Webex.app', shell=True)
+            subprocess.check_call('sudo rm -rf /Applications/CapxApp.app', shell=True)
 
-        # copy webex app to applications
-        cpcmd = r'cp -R "{apath}/Webex.app" /Applications'.format(
-            apath=Webexapp_path)
+        # copy capxApp app to applications
+        cpcmd = r'cp -R "{apath}/CapxApp.app" /Applications'.format(
+            apath=CapxAppapp_path)
         subprocess.check_call(cpcmd, shell=True)
         # eject disk
-        ejectcmd = r'hdiutil unmount "{path}"'.format(path=Webexapp_path)
+        ejectcmd = r'hdiutil unmount "{path}"'.format(path=CapxAppapp_path)
         subprocess.check_call(ejectcmd, shell=True)
     elif platform == PLATFORM_WIN:
         cmd = 'msiexec /i "{build}" /qr'.format(build=LOCAL_APP_PATH)
@@ -900,57 +900,57 @@ def install_app(platform):
 
 def launch_app(platform, language="en_US"):
     """
-        launch webex app
+        launch capxApp app
     """
     if platform == PLATFORM_MAC:
-        # cmd = 'open -a webex.app '
-        cmd = 'open -a "Webex.app" --args --lang={lang}'.format(lang=language)
-        LOGGER_INFO("please wait, launching webex app")
+        # cmd = 'open -a capxApp.app '
+        cmd = 'open -a "CapxApp.app" --args --lang={lang}'.format(lang=language)
+        LOGGER_INFO("please wait, launching capxApp app")
         subprocess.run(cmd, check=True,shell=True,timeout=15)
         time.sleep(5)
     elif platform == PLATFORM_WIN:
-        exe_path = get_windows_webex_exe_path()
+        exe_path = get_windows_capxApp_exe_path()
         system_language, _ = locale.getdefaultlocale()
         if language == 'en_US':
             language = system_language
         cmd = f'"{exe_path}" /Language={language}'
-        LOGGER_INFO(f"[launching webex app] {cmd}")
+        LOGGER_INFO(f"[launching capxApp app] {cmd}")
         subprocess.check_call(cmd, shell=True)
     elif platform == PLATFORM_UBUNTU_2004 or platform == PLATFORM_UBUNTU_1804 or platform == PLATFORM_CENTOS:
-        cmd = '/opt/Webex/bin/CiscoCollabHost'
-        LOGGER_INFO("please wait, launching webex app")
+        cmd = '/opt/CapxApp/bin/CapxCollabHost'
+        LOGGER_INFO("please wait, launching capxApp app")
         subprocess.check_call(cmd, shell=True)
 
 def launch_app_to_top(platform):
     """
-        launch webex app
+        launch capxApp app
     """
     if platform == 'mac':
-        # cmd = 'open -a webex.app '
-        cmd = 'open -a "Webex.app"'
-        LOGGER_INFO("please wait, launching webex app")
+        # cmd = 'open -a capxApp.app '
+        cmd = 'open -a "CapxApp.app"'
+        LOGGER_INFO("please wait, launching capxApp app")
         subprocess.check_call(cmd, shell=True)
     elif platform == 'windows':
-        exe_path = get_windows_webex_exe_path()
+        exe_path = get_windows_capxApp_exe_path()
         subprocess.Popen(exe_path, shell=True, creationflags=subprocess.CREATE_NEW_CONSOLE)
 
 def get_process(platform):
     """
-        get webex process info, return related pid
+        get capxApp process info, return related pid
     """
-    # LOGGER_INFO("finding webex processes")
+    # LOGGER_INFO("finding capxApp processes")
     res = []
     if platform == PLATFORM_WIN:
         for p in psutil.process_iter(attrs=['name', 'username']):
-            if p.info['name'] == 'CiscoCollabHost.exe':
+            if p.info['name'] == 'CapxCollabHost.exe':
                 res.append(p)
     elif platform == PLATFORM_MAC:
-        cmd = 'ps ax | grep "{}" | grep -v grep'.format('Webex')
+        cmd = 'ps ax | grep "{}" | grep -v grep'.format('CapxApp')
         for p in os.popen(cmd):
-            if 'Webex Teams' in p or 'Webex.app' in p:
+            if 'CapxApp Teams' in p or 'CapxApp.app' in p:
                 res.append(p.split()[0])
     elif platform == PLATFORM_UBUNTU_2004 or platform == PLATFORM_UBUNTU_1804 or platform == PLATFORM_CENTOS:
-        cmd = 'ps ax | grep "{}" | grep -v grep'.format('CiscoCollabHost')
+        cmd = 'ps ax | grep "{}" | grep -v grep'.format('CapxCollabHost')
         for p in os.popen(cmd):
             res.append(p.split()[0])
     # LOGGER_INFO(res)
@@ -975,27 +975,27 @@ def get_pids():
 
 def kill_process(platform):
     """
-        kill all webex processes
+        kill all capxApp processes
     """
     if platform == PLATFORM_WIN:
         proc = get_process(platform)
         if len(proc) != 0:
-            # LOGGER_INFO('Try to kill existing {}'.format('CiscoCollabHost.exe'))
+            # LOGGER_INFO('Try to kill existing {}'.format('CapxCollabHost.exe'))
             for pid in proc:
                 try:
                     pid.kill()
                     time.sleep(2)
                 except:
-                    # LOGGER_INFO('Process {} killed'.format('CiscoCollabHost.exe'))
+                    # LOGGER_INFO('Process {} killed'.format('CapxCollabHost.exe'))
                     break
-            LOGGER_INFO('Webex App is killed')
+            LOGGER_INFO('CapxApp App is killed')
             time.sleep(1)
         else:
-            LOGGER_WARNING('Webex App is not running')
+            LOGGER_WARNING('CapxApp App is not running')
     elif platform == PLATFORM_MAC:
         proc = get_process(platform)
         if len(proc) != 0:
-            # LOGGER_INFO('Try to kill existing {}'.format('Webex'))
+            # LOGGER_INFO('Try to kill existing {}'.format('CapxApp'))
             for pid in proc:
                 try:
                     cmd = r'kill -9 ' + pid
@@ -1003,19 +1003,19 @@ def kill_process(platform):
                     subprocess.check_call(cmd, shell=True)
                     time.sleep(2)
                 except:
-                    # LOGGER_INFO('Process {} killed'.format('Webex'))
+                    # LOGGER_INFO('Process {} killed'.format('CapxApp'))
                     break
-            LOGGER_INFO('Webex App is killed')
+            LOGGER_INFO('CapxApp App is killed')
             time.sleep(1)
         else:
-            LOGGER_WARNING('Webex App is not running')
+            LOGGER_WARNING('CapxApp App is not running')
     else:
         try:
-            cmd = r'killall -9 CiscoCollabHost'
+            cmd = r'killall -9 CapxCollabHost'
             # logging.info(cmd)
             subprocess.check_call(cmd, shell=True)
         except:
-            # logging.info('failed to kill webex')
+            # logging.info('failed to kill capxApp')
             pass
 
 
@@ -1029,7 +1029,7 @@ def get_branch(version):
 
 
 class ShanghaiBuildsSource:
-    SOURCE_URL = r'https://dlwebex.jabberqa.cisco.com/'
+    SOURCE_URL = r'https://dlcapxApp.jabberqa.capx.com/'
 
     def __init__(self, qtversion, arch, http2):
         self.qtversion = qtversion
@@ -1104,7 +1104,7 @@ class ShanghaiBuildsSource:
                 line = str(line)
             except:
                 pass
-            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-Webex.msi">42.12.0.24167-Webex.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
+            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-CapxApp.msi">42.12.0.24167-CapxApp.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
             match_obj = re.search(r'>\d+\.\d+\.\d+\.\d+', line)
             if match_obj:
                 if (version == '') or (versiontuple(version) < versiontuple(match_obj.group()[1:])):
@@ -1176,7 +1176,7 @@ class ShanghaiBuildsSource:
                 line = str(line)
             except:
                 pass
-            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-Webex.msi">42.12.0.24167-Webex.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
+            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-CapxApp.msi">42.12.0.24167-CapxApp.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
             match_obj = re.search(r'>\d+\.\d+\.\d+\.\d+', line)
             if match_obj:
                 found_version = match_obj.group()[1:]
@@ -1217,17 +1217,17 @@ class ShanghaiBuildsSource:
         master_build_download_url = ''
         eft_build_download_url = ''
         if platform == PLATFORM_WIN:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.msi"
-            eft_build_download_url = eft_builds_url + version + "-Webex.msi"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.msi"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.msi"
         elif platform == PLATFORM_MAC:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.dmg"
-            eft_build_download_url = eft_builds_url + version + "-Webex.dmg"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.dmg"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.dmg"
         elif platform == PLATFORM_UBUNTU_2004 or platform == PLATFORM_UBUNTU_1804:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.deb"
-            eft_build_download_url = eft_builds_url + version + "-Webex.deb"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.deb"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.deb"
         elif platform == PLATFORM_CENTOS:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.rpm"
-            eft_build_download_url = eft_builds_url + version + "-Webex.rpm"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.rpm"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.rpm"
 
         LOGGER_DEBUG(f'[main build download url]: {master_build_download_url}')
         LOGGER_DEBUG(f'[eft build download url]: {eft_build_download_url}')
@@ -1252,7 +1252,7 @@ def add_headers(request, cdn_token):
 
 
 class GalwayBuildsSource:
-    SOURCE_URL = r'https://engci-maven-master.cisco.com/artifactory/webex-client-builds-cdn/webex-apps/'
+    SOURCE_URL = r'https://engci-maven-master.capx.com/artifactory/capxApp-client-builds-cdn/capxApp-apps/'
 
     def __init__(self, qtversion, arch, cdn_token, http2):
         self.qtversion = qtversion
@@ -1291,7 +1291,7 @@ class GalwayBuildsSource:
                     else:
                         new_version_fund = True
 
-                    # if new_version_fund and (get_content_length(url + version + '/' + webex_app_name) > 0):
+                    # if new_version_fund and (get_content_length(url + version + '/' + capxApp_app_name) > 0):
                     if new_version_fund:
                         versions[branch] = version
 
@@ -1345,24 +1345,24 @@ class GalwayBuildsSource:
         builds_url = self.get_builds_url(platform, chip_info)
         if platform == PLATFORM_WIN:
             if self.qtversion == '6':
-                download_url = builds_url + version + "/Webex.msi"
+                download_url = builds_url + version + "/CapxApp.msi"
             else:
-                download_url = builds_url + version + "/qt5/Webex.msi"
+                download_url = builds_url + version + "/qt5/CapxApp.msi"
                 if versiontuple(version) < versiontuple("45.2.0.0"):
                     if not uri_exists(download_url, self.cdn_token):
-                        download_url = builds_url + version + "/Webex.msi"
+                        download_url = builds_url + version + "/CapxApp.msi"
         elif platform == PLATFORM_MAC:
             if self.http2:
-                download_url = builds_url + version + "/Webex.dmg"
+                download_url = builds_url + version + "/CapxApp.dmg"
             else:
-                download_url = builds_url + version + "/cpprest/Webex.dmg"
+                download_url = builds_url + version + "/cpprest/CapxApp.dmg"
                 if versiontuple(version) < versiontuple("45.2.0.0"):
                     if not uri_exists(download_url, self.cdn_token):
-                        download_url = builds_url + version + "/Webex.dmg"
+                        download_url = builds_url + version + "/CapxApp.dmg"
         elif platform == PLATFORM_UBUNTU_2004 or platform == PLATFORM_UBUNTU_1804:
-            download_url = builds_url + version + "/Webex.deb"
+            download_url = builds_url + version + "/CapxApp.deb"
         elif platform == PLATFORM_CENTOS:
-            download_url = builds_url + version + "/Webex.rpm"
+            download_url = builds_url + version + "/CapxApp.rpm"
 
         if get_content_length(download_url, self.cdn_token) > 0:
             return download_url
@@ -1371,7 +1371,7 @@ class GalwayBuildsSource:
             return ""
 
 class SymBuildsSource:
-    SOURCE_URL = r'http://sym.jabberqa.cisco.com/'
+    SOURCE_URL = r'http://sym.jabberqa.capx.com/'
 
     def __init__(self, qtversion, arch, http2):
         self.qtversion = qtversion
@@ -1432,7 +1432,7 @@ class SymBuildsSource:
                 line = line.decode('utf-8')
             except:
                 pass
-            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-Webex.msi">42.12.0.24167-Webex.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
+            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-CapxApp.msi">42.12.0.24167-CapxApp.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
             match_obj = re.search(r'>\d+\.\d+\.\d+\.\d+', line)
             if match_obj:
                 if (version == '') or (versiontuple(version) < versiontuple(match_obj.group()[1:])):
@@ -1495,7 +1495,7 @@ class SymBuildsSource:
                 line = line.decode('utf-8')
             except:
                 pass
-            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-Webex.msi">42.12.0.24167-Webex.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
+            # <tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="42.12.0.24167-CapxApp.msi">42.12.0.24167-CapxApp.msi</a></td><td align="right">2022-11-02 20:46  </td><td align="right">184M</td><td>&nbsp;</td></tr>
             match_obj = re.search(r'>\d+\.\d+\.\d+\.\d+', line)
             if match_obj:
                 if (version == '') or (versiontuple(version) < versiontuple(match_obj.group()[1:])):
@@ -1511,17 +1511,17 @@ class SymBuildsSource:
         master_build_download_url = ''
         eft_build_download_url = ''
         if platform == PLATFORM_WIN:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.msi"
-            eft_build_download_url = eft_builds_url + version + "-Webex.msi"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.msi"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.msi"
         elif platform == PLATFORM_MAC:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.dmg"
-            eft_build_download_url = eft_builds_url + version + "-Webex.dmg"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.dmg"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.dmg"
         elif platform == PLATFORM_UBUNTU_2004 or platform == PLATFORM_UBUNTU_1804:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.deb"
-            eft_build_download_url = eft_builds_url + version + "-Webex.deb"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.deb"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.deb"
         elif platform == PLATFORM_CENTOS:
-            master_build_download_url = mainbranch_builds_url + version + "-Webex.rpm"
-            eft_build_download_url = eft_builds_url + version + "-Webex.rpm"
+            master_build_download_url = mainbranch_builds_url + version + "-CapxApp.rpm"
+            eft_build_download_url = eft_builds_url + version + "-CapxApp.rpm"
 
         LOGGER_INFO(f'master build download url: {master_build_download_url}')
         LOGGER_INFO(f'eft build download url: {eft_build_download_url}')
@@ -1580,60 +1580,60 @@ def uri_exists(uri, cdn_token):
 
 def get_mac_autoupgrade_path(chip_info):
     path = os.path.join(os.path.expanduser(
-        '~'), 'Library/Application Support/Cisco Spark')
+        '~'), 'Library/Application Support/Capx Spark')
     if chip_info == "apple":
-        auto_upgrade_path = os.path.join(path, 'Webexteams_upgrades_arm')
+        auto_upgrade_path = os.path.join(path, 'CapxAppteams_upgrades_arm')
     else:
-        auto_upgrade_path = os.path.join(path, 'Webexteams_upgrades')
+        auto_upgrade_path = os.path.join(path, 'CapxAppteams_upgrades')
     return auto_upgrade_path
 
 
 def get_linux_autoupgrade_path():
     path = os.path.join(os.path.expanduser(
-        '~'), '.local/share/WebexLauncher')
+        '~'), '.local/share/CapxAppLauncher')
     return path
 
 
 def get_mac_autoupgrade_version(chip_info):
-    webex_curver = "0"
+    capxApp_curver = "0"
     auto_upgrade_path = get_mac_autoupgrade_path(chip_info)
     if os.path.exists(auto_upgrade_path):
         files = os.listdir(auto_upgrade_path)
         for line in files:
             match_obj = re.search(r'\d+\.\d+\.\d+\.\d+', line)
             if match_obj:
-                if (webex_curver == '0') or (versiontuple(webex_curver) < versiontuple(match_obj.group())):
-                    webex_curver = match_obj.group()
-    return webex_curver
+                if (capxApp_curver == '0') or (versiontuple(capxApp_curver) < versiontuple(match_obj.group())):
+                    capxApp_curver = match_obj.group()
+    return capxApp_curver
 
 
 def get_linux_autoupgrade_version():
-    webex_curver = "0"
+    capxApp_curver = "0"
     auto_upgrade_path = get_linux_autoupgrade_path()
     if os.path.exists(auto_upgrade_path):
         files = os.listdir(auto_upgrade_path)
         for line in files:
             match_obj = re.search(r'\d+\.\d+\.\d+\.\d+', line)
             if match_obj:
-                if (webex_curver == '0') or (versiontuple(webex_curver) < versiontuple(match_obj.group())):
-                    webex_curver = match_obj.group()
-    return webex_curver
+                if (capxApp_curver == '0') or (versiontuple(capxApp_curver) < versiontuple(match_obj.group())):
+                    capxApp_curver = match_obj.group()
+    return capxApp_curver
 
 def get_win_autoupgrade_version():
     path = os.path.join(os.path.expanduser(
-        '~'), 'AppData\\Local\\CiscoSparkLauncher')
-    webex_curver = "0"
+        '~'), 'AppData\\Local\\CapxSparkLauncher')
+    capxApp_curver = "0"
     if os.path.exists(path):
         try:
             files = os.listdir(path)
         except:
-            return webex_curver
+            return capxApp_curver
         for line in files:
             match_obj = re.search(r'\d+\.\d+\.\d+\.\d+', line)
             if match_obj:
-                if (webex_curver == '0') or (versiontuple(webex_curver) < versiontuple(match_obj.group())):
-                    webex_curver = match_obj.group()
-    return webex_curver
+                if (capxApp_curver == '0') or (versiontuple(capxApp_curver) < versiontuple(match_obj.group())):
+                    capxApp_curver = match_obj.group()
+    return capxApp_curver
 
 
 def get_win_version_number(filename):
@@ -1644,51 +1644,51 @@ def get_win_version_number(filename):
     return HIWORD(ms), LOWORD(ms), HIWORD(ls), LOWORD(ls)
 
 
-def get_webex_localversion(platform, chip_info):
+def get_capxApp_localversion(platform, chip_info):
     """
-        get installed webex app version on local machine
+        get installed capxApp app version on local machine
     """
     upgrade_version = '0'
-    webex_curver = "0"
+    capxApp_curver = "0"
     if platform == PLATFORM_WIN:
-        dll_file = get_windows_webex_dll_path()
+        dll_file = get_windows_capxApp_dll_path()
         if os.path.exists(dll_file):
-            webex_curver = ".".join([str(i)
+            capxApp_curver = ".".join([str(i)
                                     for i in get_win_version_number(dll_file)])
             upgrade_version = get_win_autoupgrade_version()
         else:
-            webex_curver = "0"
+            capxApp_curver = "0"
     elif platform == PLATFORM_MAC:
-        cmd = r'/usr/libexec/PlistBuddy -c "print CFBundleShortVersionString" /Applications/Webex.app/Contents/Info.plist'
+        cmd = r'/usr/libexec/PlistBuddy -c "print CFBundleShortVersionString" /Applications/CapxApp.app/Contents/Info.plist'
         for line in os.popen(cmd):
             if "File Doesn't Exist" in line:
-                webex_curver = "0"
-                return webex_curver
+                capxApp_curver = "0"
+                return capxApp_curver
             else:
-                webex_curver = line.rstrip('\n')
+                capxApp_curver = line.rstrip('\n')
                 upgrade_version = get_mac_autoupgrade_version(chip_info)
     elif platform == PLATFORM_UBUNTU_1804 or platform == PLATFORM_UBUNTU_2004 or platform == PLATFORM_CENTOS:
-        cmd = r"awk -F= '/^Version=/ {print $2}' /usr/share/applications/webex.desktop"
+        cmd = r"awk -F= '/^Version=/ {print $2}' /usr/share/applications/capxApp.desktop"
         for line in os.popen(cmd):
             if not line:
-                webex_curver = "0"
-                return webex_curver
+                capxApp_curver = "0"
+                return capxApp_curver
             else:
-                webex_curver = line
+                capxApp_curver = line
                 upgrade_version = get_linux_autoupgrade_version()
 
     if upgrade_version != "0":
-        if int(webex_curver.split('.')[0]) < int(upgrade_version.split('.')[0]):
-            webex_curver = upgrade_version
-        elif int(webex_curver.split('.')[0]) == int(upgrade_version.split('.')[0]):
-            if int(webex_curver.replace(".", "")) < int(upgrade_version.replace(".", "")):
-                webex_curver = upgrade_version
-    if webex_curver == "0":
-        LOGGER_WARNING("Webex app was not installed")
+        if int(capxApp_curver.split('.')[0]) < int(upgrade_version.split('.')[0]):
+            capxApp_curver = upgrade_version
+        elif int(capxApp_curver.split('.')[0]) == int(upgrade_version.split('.')[0]):
+            if int(capxApp_curver.replace(".", "")) < int(upgrade_version.replace(".", "")):
+                capxApp_curver = upgrade_version
+    if capxApp_curver == "0":
+        LOGGER_WARNING("CapxApp app was not installed")
     else:
-        LOGGER_INFO(f'the current Webex version is {webex_curver}')
+        LOGGER_INFO(f'the current CapxApp version is {capxApp_curver}')
 
-    return webex_curver
+    return capxApp_curver
 
 
 def get_file_size(file):
@@ -1710,7 +1710,7 @@ def write_file_size_to_txt_file(txt_file, size):
         f.write(str(size))
 
 
-def prepare_webex_downgrades(platform, chip_info):
+def prepare_capxApp_downgrades(platform, chip_info):
     """
          prepare for downgrade
     """
@@ -1733,20 +1733,20 @@ def prepare_webex_downgrades(platform, chip_info):
 
 def isActiveProcessSame(platform):
     """
-    Check if the currently active application is in the Webex process list.
+    Check if the currently active application is in the CapxApp process list.
     """
-    webex_processes = get_process(platform)
+    capxApp_processes = get_process(platform)
     if platform == PLATFORM_WIN:
         import win32process
         import win32gui
         hwnd = win32gui.GetForegroundWindow()
         _, active_pid = win32process.GetWindowThreadProcessId(hwnd)
-        for p in webex_processes:
+        for p in capxApp_processes:
             if p.pid == active_pid:
                 return True
     elif platform == PLATFORM_MAC:
         active_window_process = os.popen("osascript -e 'tell application \"System Events\" to get unix id of first application process whose frontmost is true'").read().strip()
-        for p in webex_processes:
+        for p in capxApp_processes:
             if active_window_process in p:
                 return True
     return False
@@ -1767,75 +1767,75 @@ def findWindowByPid(pid: int):
 
 def makeAppToFrontmost():
     """
-        Ensure Webex app is frontmost if it's not already.
+        Ensure CapxApp app is frontmost if it's not already.
     """
     platform = current_platform()
-    webex_processes = get_process(platform)
-    if webex_processes:
-        for p in webex_processes:
+    capxApp_processes = get_process(platform)
+    if capxApp_processes:
+        for p in capxApp_processes:
             pid = p.pid
             if platform == PLATFORM_MAC:
-                if webex_processes:
+                if capxApp_processes:
                     os.system(f"osascript -e 'tell application \"System Events\" to set frontmost of (first process whose unix id is {pid}) to true'")
             elif platform == PLATFORM_WIN:
                 hwnds = findWindowByPid(pid)
                 for hwnd in hwnds:
                     user32.SetForegroundWindow(hwnd)
                     # user32.BringWindowToTop(hwnd)
-def uninstallWebex():
+def uninstallCapxApp():
     platform = current_platform()
     settings = DynamicConfig(SETTINGS_PATH)
     install_option = settings.get('installOptions')
     
-    LOGGER_INFO(f"Uninstalling Webex...")
+    LOGGER_INFO(f"Uninstalling CapxApp...")
     if platform == PLATFORM_WIN:
         try:
             win_uninstall_app()
         except subprocess.CalledProcessError:
-            LOGGER_INFO("Webex uninstall returned non-zero exit code (app may not be installed). Continuing...")
+            LOGGER_INFO("CapxApp uninstall returned non-zero exit code (app may not be installed). Continuing...")
     elif platform == PLATFORM_MAC:
         kill_process(platform)
-        LOGGER_INFO(f"Removing /Applications/Webex.app")
+        LOGGER_INFO(f"Removing /Applications/CapxApp.app")
 
         try:
-            subprocess.check_call('rm -rf /Applications/Webex.app', shell=True)
+            subprocess.check_call('rm -rf /Applications/CapxApp.app', shell=True)
         except subprocess.CalledProcessError:
             LOGGER_INFO("Please enter your password and press the Enter key to continue.")
-            subprocess.check_call('sudo rm -rf /Applications/Webex.app', shell=True)
+            subprocess.check_call('sudo rm -rf /Applications/CapxApp.app', shell=True)
 
         resetDB = install_option['notResetDB']
         if resetDB == False:
             db_path = os.path.join(os.path.expanduser(
-                '~'), 'Library/Application Support/Cisco Spark')
-            LOGGER_INFO("removing Webex database and upgrade packages")
+                '~'), 'Library/Application Support/Capx Spark')
+            LOGGER_INFO("removing CapxApp database and upgrade packages")
             subprocess.check_call('rm -rf "' + db_path + '"', shell=True)
 
     elif platform == PLATFORM_UBUNTU_1804 or platform == PLATFORM_UBUNTU_2004 or platform == PLATFORM_CENTOS:
         kill_process(platform)
 
-        LOGGER_INFO("removing /opt/Webex")
+        LOGGER_INFO("removing /opt/CapxApp")
 
         LOGGER_INFO("Please enter your password and press the Enter key to continue.")
         if platform == PLATFORM_CENTOS:
-            subprocess.check_call('sudo dnf remove webex', shell=True)
+            subprocess.check_call('sudo dnf remove capxApp', shell=True)
         else:
-            subprocess.check_call('sudo apt remove webex', shell=True)
+            subprocess.check_call('sudo apt remove capxApp', shell=True)
 
-        # logging.info("removing Webex database")
+        # logging.info("removing CapxApp database")
         # db_path = os.path.join(os.path.expanduser(
-        #     '~'), '.local/share/Webex')
+        #     '~'), '.local/share/CapxApp')
         # subprocess.check_call('rm -rf "' + db_path + '"', shell=True)
 
-        # logging.info("removing Webex upgrade packages")
+        # logging.info("removing CapxApp upgrade packages")
         # upgrade_path = os.path.join(os.path.expanduser(
-        #     '~'), '.local/share/WebexLauncher/')
+        #     '~'), '.local/share/CapxAppLauncher/')
         # subprocess.check_call('rm -rf "' + upgrade_path + '"', shell=True)
 
-    LOGGER_INFO(f"Webex app uninstalled.")
-def installWebex(GT = False):
+    LOGGER_INFO(f"CapxApp app uninstalled.")
+def installCapxApp(GT = False):
     """
-    Kill current Webex app process, uninstall it.
-    Download the Webex app, install and launch it.
+    Kill current CapxApp app process, uninstall it.
+    Download the CapxApp app, install and launch it.
     """
     global LOCAL_APP_PATH, _cleanup_all_performed
     settings = DynamicConfig(SETTINGS_PATH)
@@ -1861,14 +1861,14 @@ def installWebex(GT = False):
 
     platform = current_platform()
     chip_info = get_chip_info(platform)
-    LOGGER_DEBUG(f'Starting install_webex with version:{version}')
+    LOGGER_DEBUG(f'Starting install_capxApp with version:{version}')
 
     if uninstall and not GT:
-        uninstallWebex()
+        uninstallCapxApp()
 
     # get local download folder
     download_to_folder = get_local_downloads_folder(path)
-    webex_curver = get_webex_localversion(platform, chip_info)
+    capxApp_curver = get_capxApp_localversion(platform, chip_info)
 
     if source == 'galway':
         builds_source = GalwayBuildsSource(qtversion = qtversion, arch=arch, cdn_token=cdntoken, http2=http2)
@@ -1889,11 +1889,11 @@ def installWebex(GT = False):
         LOGGER_INFO("version is empty")
         sys.exit(0)
 
-    # if platform != PLATFORM_WIN and version == webex_curver:
+    # if platform != PLATFORM_WIN and version == capxApp_curver:
     #     logging.info(
-    #         "Your request version is same as current webex version: {}".format(webex_curver))
-    #     webexstatus = get_process(platform)
-    #     if len(webexstatus) == 0:
+    #         "Your request version is same as current capxApp version: {}".format(capxApp_curver))
+    #     capxAppstatus = get_process(platform)
+    #     if len(capxAppstatus) == 0:
     #         launch_app(platform)
     #     sys.exit(0)
 
@@ -1922,7 +1922,7 @@ def installWebex(GT = False):
         cleanup_older_versions(download_to_folder, version, platform, qtversion, arch, http2, chip_info)
 
     if get_file_size(LOCAL_APP_PATH) > 0 and get_file_size(LOCAL_APP_PATH) == read_file_size_from_txt_file(size_txt_file):
-        LOGGER_WARNING(f"don't download webex as it already exists: {LOCAL_APP_PATH}")
+        LOGGER_WARNING(f"don't download capxApp as it already exists: {LOCAL_APP_PATH}")
         dl_status = True
         delete_after_installation = False
     else:
@@ -1940,10 +1940,10 @@ def installWebex(GT = False):
             sys.exit(0)
 
         # prepare install downloaded installation package
-        if versiontuple(version) < versiontuple(webex_curver):
+        if versiontuple(version) < versiontuple(capxApp_curver):
             LOGGER_INFO(
                 "lower version is requested, uninstalling current app")
-            prepare_webex_downgrades(platform, chip_info)
+            prepare_capxApp_downgrades(platform, chip_info)
         prepare_test_build(platform)
         install_app(platform)
         time.sleep(WAIT_SHORT_TIME)
@@ -1955,17 +1955,17 @@ def installWebex(GT = False):
             os.remove(size_txt_file)
 
         DynamicConfig(SETTINGS_PATH).set('appVersion', version)
-        LOGGER_INFO("Webex {} installed successfully".format(version))
+        LOGGER_INFO("CapxApp {} installed successfully".format(version))
         # logging.info(
-        #     "Webex {} launched, enjoy your journey!".format(version))
+        #     "CapxApp {} launched, enjoy your journey!".format(version))
 
-def initWebex():
+def initCapxApp():
     """
-    Kill current Webex app process, and launch it again.
+    Kill current CapxApp app process, and launch it again.
     """
     kill_process(current_platform())
     launch_app_to_top(current_platform())
-    LOGGER_INFO(f'Webex launched, enjoy your journey!', color='GREEN')
+    LOGGER_INFO(f'CapxApp launched, enjoy your journey!', color='GREEN')
     time.sleep(WAIT_WINDOW_ACTION_TIME)
 
 def get_app_version(version=None):
@@ -2032,7 +2032,7 @@ def get_latest_version():
 
 def get_local_app_version():
     """
-    Get the local Webex app version from the settings file.
+    Get the local CapxApp app version from the settings file.
     """
     app_version = fileHandler.readFile(APP_VERSION_PATH)
     return app_version
@@ -2170,21 +2170,21 @@ def launch_edge_browser(url="", platform=None, user_profile=None):
         return False
 
 
-def launch_edge_with_webex_url(meeting_id="", platform=None):
+def launch_edge_with_capxApp_url(meeting_id="", platform=None):
     """
-    Launch Edge browser with Webex meeting URL
+    Launch Edge browser with CapxApp meeting URL
     Args:
-        meeting_id (str): Webex meeting ID (optional)
+        meeting_id (str): CapxApp meeting ID (optional)
         platform (str): Platform type (auto-detected if None)
     """
     if meeting_id:
-        webex_url = f"https://web.webex.com/join/{meeting_id}"
-        LOGGER_INFO(f"Launching Edge browser with Webex meeting URL: {webex_url}")
-        return launch_edge_browser(url=webex_url, platform=platform)
+        capxApp_url = f"https://web.capxApp.com/join/{meeting_id}"
+        LOGGER_INFO(f"Launching Edge browser with CapxApp meeting URL: {capxApp_url}")
+        return launch_edge_browser(url=capxApp_url, platform=platform)
     else:
-        webex_url = "https://web.webex.com"
-        LOGGER_INFO(f"Launching Edge browser with Webex homepage: {webex_url}")
-        return launch_edge_browser(url=webex_url, platform=platform)
+        capxApp_url = "https://web.capxApp.com"
+        LOGGER_INFO(f"Launching Edge browser with CapxApp homepage: {capxApp_url}")
+        return launch_edge_browser(url=capxApp_url, platform=platform)
 
 
 def get_edge_process(platform=None):

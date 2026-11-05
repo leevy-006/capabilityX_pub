@@ -4,7 +4,7 @@ test_case_batch:
   owner: minl5
   language: [en]
   test_cases:
-    - feature_test/Merak_Apptastic/Apptastic/check_webex_app_health
+    - feature_test/Merak_Apptastic/Apptastic/check_capxApp_app_health
   
 
     

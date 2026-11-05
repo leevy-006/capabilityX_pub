@@ -68,7 +68,7 @@ def call_stress_api_with_params(
     duration_minutes = stress_duration // 60
     
     print(f"\n🚀 Expected Bot Message:")
-    print(f"   <@personEmail:awebexbot@webex.bot> join fullmode18@appletestci.webex.com")
+    print(f"   <@personEmail:acapxAppbot@capxApp.bot> join fullmode18@appletestci.capxApp.com")
     print(f"   audio={audio_setting} video={video_setting} send_reactions=on send_chat={chat_setting} with {participant_count} ucf_api duration {duration_minutes}")
     
     try:

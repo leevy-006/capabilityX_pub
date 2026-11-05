@@ -39,7 +39,7 @@ def run_datasets_generator(mode="incremental", platform=None, project=None, skip
     Args:
         mode (str): Generation mode - 'incremental' or 'reset'. Default is 'incremental'
         platform (str): Platform filter - 'windows', 'mac', or 'web'. If None, generates for all platforms
-        project (str): Project name - 'webex_app', 'control_hub', etc. If None, uses default
+        project (str): Project name - 'capxApp_app', 'control_hub', etc. If None, uses default
         skip_main_db (bool): If True, skip main DB (DATASETS_PATH) and only use DATASETS_SPECIFIC_PATH. Default is False
         skip_custom_metadata (bool): If True, skip custom_control_metadata.json. Default is False
     
@@ -110,5 +110,5 @@ def run_datasets_generator(mode="incremental", platform=None, project=None, skip
 # Test the function
 if __name__ == "__main__":
     # Example usage
-    result = run_datasets_generator(mode="reset", platform="windows", project="webex_app")
+    result = run_datasets_generator(mode="reset", platform="windows", project="capxApp_app")
     print(f"Generation result: {result}")

@@ -69,7 +69,7 @@ class FTPHandler:
 
 # Example usage
 if __name__ == "__main__":
-    ftp_handler = FTPHandler('wrs.qa.webex.com', 'ftpuser', 'P@ss1234')
+    ftp_handler = FTPHandler('wrs.qa.capxApp.com', 'ftpuser', 'P@ss1234')
     ftp_handler.connect()
     ftp_handler.upload_file(r'src\report\navigation\acc-navigation-report-44.11.0.30797.md', 'navigation/acc-navigation-report-44.11.0.30797.md')
     # ftp_handler.delete_file('navigation/acc-navigation-report-44.11.0.30797.md')

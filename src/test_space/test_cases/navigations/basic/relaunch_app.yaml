@@ -1,11 +1,11 @@
 test_case:
-  name: relaunch Webex app
+  name: relaunch CapxApp app
   owner: weiqli
-  description: User relaunches the Webex application on their system.
-  expect_result: The Webex application is relaunched successfully.
+  description: User relaunches the CapxApp application on their system.
+  expect_result: The CapxApp application is relaunched successfully.
   pre_conditions: null
   steps:
-    - name: "Relaunch Webex application"
+    - name: "Relaunch CapxApp application"
       platforms: ["windows", "mac"]
       action:
         type: function

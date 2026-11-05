@@ -30,7 +30,7 @@ Today, **no industry solution** can:
 - **Multi-Platform Support**  
   Unified validation for **Windows, Mac, and Web** applications.  
 
-- **Webex Suite Integration**  
+- **CapxApp Suite Integration**  
   Seamlessly covers **Meeting, Messaging, Calling**, and more.  
 
 ---
@@ -49,7 +49,7 @@ Today, **no industry solution** can:
 - One-click, end-to-end workflow validation  
 - Automatic bug lifecycle management (detect → file → re-validate)  
 - Reduced costs, improved quality, accelerated time-to-market  
-- Scalable to **any application** beyond Webex  
+- Scalable to **any application** beyond CapxApp  
 
 ---
 
@@ -119,7 +119,7 @@ capabilityX can be installed using the Universal Visualizer (UV) tool. Ensure yo
 pip install uv
 ```
 
-### **For `Webex native desktop application` on Windows OS**
+### **For `CapxApp native desktop application` on Windows OS**
 
 #### Test Suite Mode
 
@@ -158,11 +158,11 @@ uv run python src/run_test_case_job.py --test_batch "video_vbg_batch"
 ```
 
 
-### **For `Webex web application` on Windows OS**
+### **For `CapxApp web application` on Windows OS**
 
 **Prerequisites:**
 
-1. Allow microphone and camera permissions for Webex web application in Microsoft Edge browser.
+1. Allow microphone and camera permissions for CapxApp web application in Microsoft Edge browser.
 2. If the current test user is logged in, please sign out the test user first.
 
 **Running:**
@@ -173,7 +173,7 @@ uv run python src/run_test_case_job.py --test_batch "video_vbg_batch"
 uv run python src/run_test_case_job.py --test_suite "web_video_vbg"
 ```
 
-### **For `Webex native desktop application` on Linux OS**
+### **For `CapxApp native desktop application` on Linux OS**
 
 Linux keeps the repository default Python behavior unchanged for other platforms and uses a Linux-only wrapper script to run with system Python 3.12.
 
@@ -214,7 +214,7 @@ Linux keeps the repository default Python behavior unchanged for other platforms
 PYTHON_BIN=/path/to/python3.12 ./scripts/run_linux_test_job.sh --test_suite "video_vbg"
 ```
 
-### **For `Webex native desktop application` on macOS**
+### **For `CapxApp native desktop application` on macOS**
 
 macOS uses a separate `mac_env/pyproject.toml` with Python 3.9.6, because the compiled Mac accessibility modules (`.so` files) require Python 3.9. The main `pyproject.toml` remains unchanged for Windows (Python 3.10.11).
 
@@ -358,23 +358,23 @@ The user provides a task to the LLM (e.g., GPT), which then analyzes the task an
 #### User Input Example
 
 ```bash
-Ask capabilityX: please help me to anaylze webex meetings controls accessibility
+Ask capabilityX: please help me to anaylze capxApp meetings controls accessibility
 ```
 
 #### AI Output Example
 
 ```json
 {
-  "task": "please help me to analyze Webex meetings controls accessibility",
+  "task": "please help me to analyze CapxApp meetings controls accessibility",
   "Reasoning": {
-      "1": "Navigate Webex Meetings interface and identify controls.",
+      "1": "Navigate CapxApp Meetings interface and identify controls.",
       "2": "Generate Control Dataset.",
       "3": "GPT Analysis of Accessibility Compliance.",
       "4": "Generate Accessibility Report.",
       "5": "Fire Jira Bug for Non-Compliant Controls."
   },
   "actions": {
-    "step1": "navigate Webex Meetings interface",
+    "step1": "navigate CapxApp Meetings interface",
     "step2": "generate control dataset",
     "step3": "analyze control accessibility based on WCAG",
     "step4": "generate accessibility report",
@@ -409,7 +409,7 @@ capabilityX includes a comprehensive dataset designed to support accessibility v
 
 ### Dataset Overview
 
-- **Scope**: Currently focused on **Webex Meeting**
+- **Scope**: Currently focused on **CapxApp Meeting**
 - **Total Controls**: 2,600+ individual UI elements collected and annotated
 - **Captured Properties**:
   - `description`

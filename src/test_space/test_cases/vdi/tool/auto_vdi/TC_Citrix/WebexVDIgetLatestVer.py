@@ -11,8 +11,8 @@ import urllib.error
 from html.parser import HTMLParser
 
 
-DEFAULT_URL = "http://dlwebex.jabberqa.cisco.com/Master_windows_qt6.html"
-EFTBRANCH_URL = "https://engci-maven-master.cisco.com/artifactory/webex-vdi-builds-generic/webex-vdi/windows/x64/"
+DEFAULT_URL = "http://dlcapxApp.jabberqa.capx.com/Master_windows_qt6.html"
+EFTBRANCH_URL = "https://engci-maven-master.capx.com/artifactory/capxApp-vdi-builds-generic/capxApp-vdi/windows/x64/"
 ARTIFACTORY_TOKEN_ENV = "WEBEX_VDI_ARTIFACTORY_TOKEN"
 
 

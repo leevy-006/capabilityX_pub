@@ -29,10 +29,10 @@
             }
         }
     },
-    "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser": {
+    "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
+                "control_name": "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.footerLabel",
                 "control_type": 50025,
                 "control_type_name": "custom"
@@ -49,10 +49,10 @@
             }
         }
     },
-    "Select Webex system mode": {
+    "Select CapxApp system mode": {
         "metadata": {
             "windows": {
-                "control_name": " Select Webex system mode",
+                "control_name": " Select CapxApp system mode",
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.header.changeAppConfigurationButton",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -149,10 +149,10 @@
             }
         }
     },
-    "about Webex opens in a new tab": {
+    "about CapxApp opens in a new tab": {
         "metadata": {
             "windows": {
-                "control_name": "about Webex opens in a new tab",
+                "control_name": "about CapxApp opens in a new tab",
                 "control_id": null,
                 "control_type": 50005,
                 "control_type_name": "link"
@@ -289,10 +289,10 @@
             }
         }
     },
-    "Open Cisco AI Assistant panel (Alt + I)": {
+    "Open Capx AI Assistant panel (Alt + I)": {
         "metadata": {
             "windows": {
-                "control_name": " Open Cisco AI Assistant panel (Alt + I)",
+                "control_name": " Open Capx AI Assistant panel (Alt + I)",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.rightWidget.aiAssistantButton",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -439,20 +439,20 @@
             }
         }
     },
-    "Start a Webex meeting": {
+    "Start a CapxApp meeting": {
         "metadata": {
             "windows": {
-                "control_name": " Start a Webex meeting",
+                "control_name": " Start a CapxApp meeting",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button"
             }
         }
     },
-    "More options for starting a Webex meeting": {
+    "More options for starting a CapxApp meeting": {
         "metadata": {
             "windows": {
-                "control_name": " More options for starting a Webex meeting",
+                "control_name": " More options for starting a CapxApp meeting",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingSubActionButton",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -1409,10 +1409,10 @@
             }
         }
     },
-    "Webex uses artificial intelligence to enhance audio. Learn more  Link Open in your default browser": {
+    "CapxApp uses artificial intelligence to enhance audio. Learn more  Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "Webex uses artificial intelligence to enhance audio. Learn more  Link Open in your default browser",
+                "control_name": "CapxApp uses artificial intelligence to enhance audio. Learn more  Link Open in your default browser",
                 "control_id": "SmartAudioTabWidget.contentWidget.titleDescriptionLabel",
                 "control_type": 50025,
                 "control_type_name": "custom"
@@ -1929,21 +1929,21 @@
             }
         }
     },
-    "Show my Webex app": {
+    "Show my CapxApp app": {
         "metadata": {
             "windows": {
-                "control_name": "Show my Webex app",
-                "control_id": "showWebexButton",
+                "control_name": "Show my CapxApp app",
+                "control_id": "showCapxAppButton",
                 "control_type": 50002,
                 "control_type_name": "check box"
             }
         }
     },
-    "More information for Show my Webex app": {
+    "More information for Show my CapxApp app": {
         "metadata": {
             "windows": {
-                "control_name": "More information for Show my Webex app",
-                "control_id": "MoreInfo_Show my Webex app",
+                "control_name": "More information for Show my CapxApp app",
+                "control_id": "MoreInfo_Show my CapxApp app",
                 "control_type": 50000,
                 "control_type_name": "button"
             }
@@ -2009,10 +2009,10 @@
             }
         }
     },
-    "Taskbar notifications. Don’t show when Webex is closed.": {
+    "Taskbar notifications. Don’t show when CapxApp is closed.": {
         "metadata": {
             "windows": {
-                "control_name": "Taskbar notifications. Don’t show when Webex is closed. ",
+                "control_name": "Taskbar notifications. Don’t show when CapxApp is closed. ",
                 "control_id": null,
                 "control_type": 50002,
                 "control_type_name": "check box"
@@ -2479,10 +2479,10 @@
             }
         }
     },
-    "Themes. Choose how you want webex to look. Default Dark theme": {
+    "Themes. Choose how you want capxApp to look. Default Dark theme": {
         "metadata": {
             "windows": {
-                "control_name": "Themes. Choose how you want webex to look. Default Dark theme",
+                "control_name": "Themes. Choose how you want capxApp to look. Default Dark theme",
                 "control_id": "OptionsDialog.contentsContainer.AppearanceTabWidget.ThemeSelectorWidget.scrollArea.qt_scrollarea_viewport.scrollThemesWidget.ThemeButtonRoot.radio",
                 "control_type": 50013,
                 "control_type_name": "radio button"
@@ -2699,10 +2699,10 @@
             }
         }
     },
-    "Themes. Choose how you want webex to look. Rose Light theme": {
+    "Themes. Choose how you want capxApp to look. Rose Light theme": {
         "metadata": {
             "windows": {
-                "control_name": "Themes. Choose how you want webex to look. Rose Light theme",
+                "control_name": "Themes. Choose how you want capxApp to look. Rose Light theme",
                 "control_id": "OptionsDialog.contentsContainer.AppearanceTabWidget.ThemeSelectorWidget.scrollArea.qt_scrollarea_viewport.scrollThemesWidget.ThemeButtonRoot.radio",
                 "control_type": 50013,
                 "control_type_name": "radio button"
@@ -2959,30 +2959,30 @@
             }
         }
     },
-    "Go to Webex Help Center, tree item, Level 2, 11 of 23,This shortcut can't be made global, Use Tab for more options": {
+    "Go to CapxApp Help Center, tree item, Level 2, 11 of 23,This shortcut can't be made global, Use Tab for more options": {
         "metadata": {
             "windows": {
-                "control_name": "Go to Webex Help Center, tree item, Level 2, 11 of 23,This shortcut can't be made global, Use Tab for more options",
+                "control_name": "Go to CapxApp Help Center, tree item, Level 2, 11 of 23,This shortcut can't be made global, Use Tab for more options",
                 "control_id": "focusAnchorItem",
                 "control_type": 50025,
                 "control_type_name": "custom"
             }
         }
     },
-    "Open Webex Settings, tree item, Level 2, 12 of 23,This shortcut can't be made global, Use Tab for more options": {
+    "Open CapxApp Settings, tree item, Level 2, 12 of 23,This shortcut can't be made global, Use Tab for more options": {
         "metadata": {
             "windows": {
-                "control_name": "Open Webex Settings, tree item, Level 2, 12 of 23,This shortcut can't be made global, Use Tab for more options",
+                "control_name": "Open CapxApp Settings, tree item, Level 2, 12 of 23,This shortcut can't be made global, Use Tab for more options",
                 "control_id": "focusAnchorItem",
                 "control_type": 50025,
                 "control_type_name": "custom"
             }
         }
     },
-    "Open or close Cisco AI Assistant, tree item, Level 2, 13 of 23,This shortcut can't be made global, Use Tab for more options": {
+    "Open or close Capx AI Assistant, tree item, Level 2, 13 of 23,This shortcut can't be made global, Use Tab for more options": {
         "metadata": {
             "windows": {
-                "control_name": "Open or close Cisco AI Assistant, tree item, Level 2, 13 of 23,This shortcut can't be made global, Use Tab for more options",
+                "control_name": "Open or close Capx AI Assistant, tree item, Level 2, 13 of 23,This shortcut can't be made global, Use Tab for more options",
                 "control_id": "focusAnchorItem",
                 "control_type": 50025,
                 "control_type_name": "custom"
@@ -3039,10 +3039,10 @@
             }
         }
     },
-    "Quit Webex, tree item, Level 2, 19 of 23,Ctrl + Q shortcut, cannot edit, This shortcut can't be made global, use Up or Down Arrow for more options": {
+    "Quit CapxApp, tree item, Level 2, 19 of 23,Ctrl + Q shortcut, cannot edit, This shortcut can't be made global, use Up or Down Arrow for more options": {
         "metadata": {
             "windows": {
-                "control_name": "Quit Webex, tree item, Level 2, 19 of 23,Ctrl + Q shortcut, cannot edit, This shortcut can't be made global, use Up or Down Arrow for more options",
+                "control_name": "Quit CapxApp, tree item, Level 2, 19 of 23,Ctrl + Q shortcut, cannot edit, This shortcut can't be made global, use Up or Down Arrow for more options",
                 "control_id": "focusAnchorItem",
                 "control_type": 50025,
                 "control_type_name": "custom"
@@ -3729,10 +3729,10 @@
             }
         }
     },
-    "Hide or show Webex controls and panels while sharing content, tree item, Level 2, 17 of 47,Use Tab for more options": {
+    "Hide or show CapxApp controls and panels while sharing content, tree item, Level 2, 17 of 47,Use Tab for more options": {
         "metadata": {
             "windows": {
-                "control_name": "Hide or show Webex controls and panels while sharing content, tree item, Level 2, 17 of 47,Use Tab for more options",
+                "control_name": "Hide or show CapxApp controls and panels while sharing content, tree item, Level 2, 17 of 47,Use Tab for more options",
                 "control_id": "focusAnchorItem",
                 "control_type": 50025,
                 "control_type_name": "custom"
@@ -4589,20 +4589,20 @@
             }
         }
     },
-    "Webex, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar": {
+    "CapxApp, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar": {
         "metadata": {
             "windows": {
-                "control_name": " Webex, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar",
+                "control_name": " CapxApp, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.connectToCalendar.chooseCalendarWidget.chooseCalendar",
                 "control_type": 50000,
                 "control_type_name": "button"
             }
         }
     },
-    "Webex": {
+    "CapxApp": {
         "metadata": {
             "windows": {
-                "control_name": "Webex",
+                "control_name": "CapxApp",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.scheduleMeetingCalendarFrame.scheduleMeetingCalendarGroupBox.scheduleMeetingGroup.radioButtonOption0.radioButton0",
                 "control_type": 50013,
                 "control_type_name": "radio button"
@@ -4639,20 +4639,20 @@
             }
         }
     },
-    "More information for Default Webex site URL": {
+    "More information for Default CapxApp site URL": {
         "metadata": {
             "windows": {
-                "control_name": " More information for Default Webex site URL",
+                "control_name": " More information for Default CapxApp site URL",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.siteUrlFrame.siteUrlLabelWidget.siteUrlInfoButton",
                 "control_type": 50000,
                 "control_type_name": "button"
             }
         }
     },
-    "converged-bts.webex.com Edit": {
+    "converged-bts.capxApp.com Edit": {
         "metadata": {
             "windows": {
-                "control_name": " converged-bts.webex.com Edit",
+                "control_name": " converged-bts.capxApp.com Edit",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.siteUrlFrame.siteUrlContentWidget.Widget.editDefaultSiteUrlButton",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -4679,10 +4679,10 @@
             }
         }
     },
-    "https://converged-bts.webex.com/meet/bts_tony2, Copy": {
+    "https://converged-bts.capxApp.com/meet/bts_tony2, Copy": {
         "metadata": {
             "windows": {
-                "control_name": " https://converged-bts.webex.com/meet/bts_tony2, Copy",
+                "control_name": " https://converged-bts.capxApp.com/meet/bts_tony2, Copy",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.personalRoomFrame.currentPersonalRoomWidget.personalRoomLinkContentWidget.copyPersonalRoomLinklButton",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -4699,20 +4699,20 @@
             }
         }
     },
-    "Video address, bts_tony2.converged-bts@webex.com ,More information for Host PIN": {
+    "Video address, bts_tony2.converged-bts@capxApp.com ,More information for Host PIN": {
         "metadata": {
             "windows": {
-                "control_name": " Video address, bts_tony2.converged-bts@webex.com ,More information for Host PIN",
+                "control_name": " Video address, bts_tony2.converged-bts@capxApp.com ,More information for Host PIN",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.personalRoomFrame.currentPersonalRoomWidget.hostPinWidget.hostPinInfoButton",
                 "control_type": 50000,
                 "control_type_name": "button"
             }
         }
     },
-    "Edit my Personal Room on the Webex site": {
+    "Edit my Personal Room on the CapxApp site": {
         "metadata": {
             "windows": {
-                "control_name": "Edit my Personal Room on the Webex site",
+                "control_name": "Edit my Personal Room on the CapxApp site",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.personalRoomFrame.webEditPmrWidget.webEditPushButton",
                 "control_type": 50005,
                 "control_type_name": "link"
@@ -5179,10 +5179,10 @@
             }
         }
     },
-    "converged-bts.webex.com": {
+    "converged-bts.capxApp.com": {
         "metadata": {
             "windows": {
-                "control_name": "converged-bts.webex.com",
+                "control_name": "converged-bts.capxApp.com",
                 "control_id": "SiteUrlSettingDialog.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.siteUrlButtonGroup.radioButtonOption0.radioButton0",
                 "control_type": 50013,
                 "control_type_name": "radio button"
@@ -5309,20 +5309,20 @@
             }
         }
     },
-    "Sign in. Start Webex when my computer starts": {
+    "Sign in. Start CapxApp when my computer starts": {
         "metadata": {
             "windows": {
-                "control_name": "Sign in. Start Webex when my computer starts",
+                "control_name": "Sign in. Start CapxApp when my computer starts",
                 "control_id": "OptionsDialog.contentsContainer.GeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.signInFrame.autoStartCheckbox",
                 "control_type": 50002,
                 "control_type_name": "check box"
             }
         }
     },
-    "Landing screen. Choose what you'd like to see first every time Webex opens.": {
+    "Landing screen. Choose what you'd like to see first every time CapxApp opens.": {
         "metadata": {
             "windows": {
-                "control_name": "Landing screen. Choose what you'd like to see first every time Webex opens.",
+                "control_name": "Landing screen. Choose what you'd like to see first every time CapxApp opens.",
                 "control_id": "OptionsDialog.contentsContainer.GeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.defaultTabFrame.selectedTabComboBox",
                 "control_type": 50003,
                 "control_type_name": "combo box"
@@ -8149,10 +8149,10 @@
             }
         }
     },
-    "Webex and meeting window (3)": {
+    "CapxApp and meeting window (3)": {
         "metadata": {
             "windows": {
-                "control_name": "Webex and meeting window (3)",
+                "control_name": "CapxApp and meeting window (3)",
                 "control_id": "SourceButton_2_0",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -8309,10 +8309,10 @@
             }
         }
     },
-    "Hide Webex controls and panels": {
+    "Hide CapxApp controls and panels": {
         "metadata": {
             "windows": {
-                "control_name": "Hide Webex controls and panels",
+                "control_name": "Hide CapxApp controls and panels",
                 "control_id": "cleanModeButton",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -8769,10 +8769,10 @@
             }
         }
     },
-    "Cisco video system, Move meeting to a video device, Menu item, 1 of 1": {
+    "Capx video system, Move meeting to a video device, Menu item, 1 of 1": {
         "metadata": {
             "windows": {
-                "control_name": "Cisco video system, Move meeting to a video device, Menu item, 1 of 1",
+                "control_name": "Capx video system, Move meeting to a video device, Menu item, 1 of 1",
                 "control_id": "MoreMenu.MoveCallOut",
                 "control_type": 50011,
                 "control_type_name": "menu item"
@@ -8793,7 +8793,7 @@
         "metadata": {
             "windows": {
                 "control_name": "Invite and remind, Menu item, 2 of 10",
-                "control_id": "MoreMenu.AddGuestToWebexMeeting",
+                "control_id": "MoreMenu.AddGuestToCapxAppMeeting",
                 "control_type": 50011,
                 "control_type_name": "menu item"
             }
@@ -8899,10 +8899,10 @@
             }
         }
     },
-    "Enter the 9-character code shown on the Webex device. first 3 characters of the code, input box": {
+    "Enter the 9-character code shown on the CapxApp device. first 3 characters of the code, input box": {
         "metadata": {
             "windows": {
-                "control_name": "Enter the 9-character code shown on the Webex device. first 3 characters of the code, input box",
+                "control_name": "Enter the 9-character code shown on the CapxApp device. first 3 characters of the code, input box",
                 "control_id": "PopupDiscoveryCodePair.pinPlacholder.pairCode1.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit"
@@ -9449,10 +9449,10 @@
             }
         }
     },
-    "Your report and log files will be sent to Cisco to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Cisco Online Privacy Statement  Link Open in your default browser": {
+    "Your report and log files will be sent to Capx to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Capx Online Privacy Statement  Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "Your report and log files will be sent to Cisco to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Cisco Online Privacy Statement  Link Open in your default browser",
+                "control_name": "Your report and log files will be sent to Capx to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Capx Online Privacy Statement  Link Open in your default browser",
                 "control_id": "ReportAnIssueNativeDialog.reportAnIssue.stackedWidget.ReportAnIssueDetailsWidget.dataStackedWidget.dataWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_2.basicSettingWidget_2.disclaimer",
                 "control_type": 50025,
                 "control_type_name": "custom"
@@ -9589,10 +9589,10 @@
             }
         }
     },
-    "Suggestions for you, Slido, Polling and Q&A in Webex, 1 of 10, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options": {
+    "Suggestions for you, Slido, Polling and Q&A in CapxApp, 1 of 10, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options": {
         "metadata": {
             "windows": {
-                "control_name": "Suggestions for you, Slido, Polling and Q&A in Webex, 1 of 10, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options",
+                "control_name": "Suggestions for you, Slido, Polling and Q&A in CapxApp, 1 of 10, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options",
                 "control_id": null,
                 "control_type": 50007,
                 "control_type_name": "list item"
@@ -10319,10 +10319,10 @@
             }
         }
     },
-    "List of markdown formatting options organized by category. Style Section header 1 of 5.**Bold** List item 1 of 3._Italic_ List item 2 of 3.> Blockquote List item 3 of 3.Lists Section header 2 of 5.1. First item List item 1 of 5.2. Second Item List item 2 of 5.3. Third Item List item 3 of 5.* Bullet point 1 List item 4 of 5.* Bullet point 2 List item 5 of 5.Headings Section header 3 of 5.# Heading 1 List item 1 of 4.## Heading 2 List item 2 of 4.### Heading 3 List item 3 of 4.--- Horizontal line List item 4 of 4.Links Section header 4 of 5.[Link Text](link) List item 1 of 3.Example List item 2 of 3.[Cisco](www.cisco.com) List item 3 of 3.Code Section header 5 of 5.``` language (optional)\nCODE BLOCK\n``` List item 1 of 4.Example List item 2 of 4.``` html\n<h1>Hello World! </h1>\n``` List item 3 of 4.`Unformatted text` List item 4 of 4.": {
+    "List of markdown formatting options organized by category. Style Section header 1 of 5.**Bold** List item 1 of 3._Italic_ List item 2 of 3.> Blockquote List item 3 of 3.Lists Section header 2 of 5.1. First item List item 1 of 5.2. Second Item List item 2 of 5.3. Third Item List item 3 of 5.* Bullet point 1 List item 4 of 5.* Bullet point 2 List item 5 of 5.Headings Section header 3 of 5.# Heading 1 List item 1 of 4.## Heading 2 List item 2 of 4.### Heading 3 List item 3 of 4.--- Horizontal line List item 4 of 4.Links Section header 4 of 5.[Link Text](link) List item 1 of 3.Example List item 2 of 3.[Capx](www.capx.com) List item 3 of 3.Code Section header 5 of 5.``` language (optional)\nCODE BLOCK\n``` List item 1 of 4.Example List item 2 of 4.``` html\n<h1>Hello World! </h1>\n``` List item 3 of 4.`Unformatted text` List item 4 of 4.": {
         "metadata": {
             "windows": {
-                "control_name": "List of markdown formatting options organized by category. Style Section header 1 of 5.**Bold** List item 1 of 3._Italic_ List item 2 of 3.> Blockquote List item 3 of 3.Lists Section header 2 of 5.1. First item List item 1 of 5.2. Second Item List item 2 of 5.3. Third Item List item 3 of 5.* Bullet point 1 List item 4 of 5.* Bullet point 2 List item 5 of 5.Headings Section header 3 of 5.# Heading 1 List item 1 of 4.## Heading 2 List item 2 of 4.### Heading 3 List item 3 of 4.--- Horizontal line List item 4 of 4.Links Section header 4 of 5.[Link Text](link) List item 1 of 3.Example List item 2 of 3.[Cisco](www.cisco.com) List item 3 of 3.Code Section header 5 of 5.``` language (optional)\nCODE BLOCK\n``` List item 1 of 4.Example List item 2 of 4.``` html\n<h1>Hello World! </h1>\n``` List item 3 of 4.`Unformatted text` List item 4 of 4.",
+                "control_name": "List of markdown formatting options organized by category. Style Section header 1 of 5.**Bold** List item 1 of 3._Italic_ List item 2 of 3.> Blockquote List item 3 of 3.Lists Section header 2 of 5.1. First item List item 1 of 5.2. Second Item List item 2 of 5.3. Third Item List item 3 of 5.* Bullet point 1 List item 4 of 5.* Bullet point 2 List item 5 of 5.Headings Section header 3 of 5.# Heading 1 List item 1 of 4.## Heading 2 List item 2 of 4.### Heading 3 List item 3 of 4.--- Horizontal line List item 4 of 4.Links Section header 4 of 5.[Link Text](link) List item 1 of 3.Example List item 2 of 3.[Capx](www.capx.com) List item 3 of 3.Code Section header 5 of 5.``` language (optional)\nCODE BLOCK\n``` List item 1 of 4.Example List item 2 of 4.``` html\n<h1>Hello World! </h1>\n``` List item 3 of 4.`Unformatted text` List item 4 of 4.",
                 "control_id": "CallWindowDialog.callStackedWidget.callWindowWidget.callDisplayWidget.sideStackedWidget.PopUpPanel.Frame.hostStackedWidget.MeetingChatContentWidget.mainStackedWidget.chatContainerWidget.ContainerContentWidget.conversationRenderer.inputBoxWidget.meetingRichTextEditorActionWidget.PopupWidget.CentralWidget.MarkdownLegend.tagListWidget",
                 "control_type": 50014,
                 "control_type_name": "scroll bar"
@@ -11029,10 +11029,10 @@
             }
         }
     },
-    "Meeting link https://converged-bts.webex.com/converged-bts/j.php?MTID=m40ce66855b258e262f08e82e5d1fcdb7 Copy meeting link": {
+    "Meeting link https://converged-bts.capxApp.com/converged-bts/j.php?MTID=m40ce66855b258e262f08e82e5d1fcdb7 Copy meeting link": {
         "metadata": {
             "windows": {
-                "control_name": "Meeting link https://converged-bts.webex.com/converged-bts/j.php?MTID=m40ce66855b258e262f08e82e5d1fcdb7 Copy meeting link",
+                "control_name": "Meeting link https://converged-bts.capxApp.com/converged-bts/j.php?MTID=m40ce66855b258e262f08e82e5d1fcdb7 Copy meeting link",
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "button"

@@ -6,7 +6,7 @@
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.dataStackedWidget.dataWidget.joinMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Join a meeting"
@@ -25,7 +25,7 @@
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.dataStackedWidget.dataWidget.nextButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in"
@@ -67,14 +67,14 @@
             }
         }
     },
-    "Join a meeting-Webex": {
+    "Join a meeting-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Join a meeting",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.joinMeetingLayoutWidget.joinMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -97,7 +97,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.scheduleLayoutWidget.scheduleButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -120,7 +120,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.scheduleLayoutWidget.scheduleSubActionButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -143,7 +143,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.meetingViewControls.meetingsTabBar.tab_meetingsTabBar_1",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -166,7 +166,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.bannerButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -189,7 +189,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.leftWidget.userInfoWidget.avatarButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -212,7 +212,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.leftWidget.userInfoWidget.userStatusButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -235,7 +235,7 @@
                 "control_id": "InputBoxContainer.SearchWidget.searchInputWidget.searchModifierInputWidget",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -258,7 +258,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.rightWidget.rightMenuWidget.mainMenuActionsButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -281,7 +281,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.rightWidget.rightDevicesWidget.userDeviceButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -297,21 +297,21 @@
             }
         }
     },
-    "Open Cisco AI Assistant panel (Alt + I)": {
+    "Open Capx AI Assistant panel (Alt + I)": {
         "metadata": {
             "windows": {
-                "control_name": " Open Cisco AI Assistant panel (Alt + I)",
+                "control_name": " Open Capx AI Assistant panel (Alt + I)",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.rightWidget.aiAssistantButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Open Cisco AI Assistant panel (Alt + I)"
+                    " Open Capx AI Assistant panel (Alt + I)"
                 ],
                 "all_hierarchical_levels": [
                     "2.1.1.2.15"
@@ -327,7 +327,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.meetTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -350,7 +350,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.callsTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -373,7 +373,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.whiteboardHubTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -396,7 +396,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.contactTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -419,7 +419,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.UTBadgeTab_Vidcast",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -442,7 +442,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.teamsTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -465,7 +465,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.UTBadgeTab_More",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -488,7 +488,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.settingsButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
@@ -504,21 +504,21 @@
             }
         }
     },
-    "Start a Webex meeting": {
+    "Start a CapxApp meeting": {
         "metadata": {
             "windows": {
-                "control_name": " Start a Webex meeting",
+                "control_name": " Start a CapxApp meeting",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting"
+                    " Start a CapxApp meeting"
                 ],
                 "all_hierarchical_levels": [
                     "2.1.1.2.30"
@@ -541,7 +541,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting"
                 ],
@@ -566,7 +566,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Mute"
@@ -604,7 +604,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Audio options"
@@ -637,14 +637,14 @@
                 "control_id": "UTMenu.dropDownButton",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Audio options",
@@ -664,14 +664,14 @@
                 "control_id": "UTMenu.AudioSettings",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Audio options",
@@ -691,14 +691,14 @@
                 "control_id": "UTMenu.SwitchAudio",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Audio options",
@@ -725,7 +725,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Stop video"
@@ -762,7 +762,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Video options"
@@ -793,14 +793,14 @@
                 "control_id": "UTMenu.ChangeVirtualBackground",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Video options",
@@ -820,14 +820,14 @@
                 "control_id": "UTMenu.SelfViewLocation",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Video options",
@@ -847,14 +847,14 @@
                 "control_id": "UTMenu.VideoSettings",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Video options",
@@ -881,7 +881,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Share"
@@ -917,7 +917,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Share",
@@ -944,7 +944,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Open AI Assistant panel"
@@ -980,7 +980,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Record"
@@ -1017,7 +1017,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Raise"
@@ -1053,7 +1053,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Reactions"
@@ -1090,7 +1090,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "More options"
@@ -1121,14 +1121,14 @@
                 "control_id": "MoreMenu.AdvancedMeetingOptions",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "More options",
@@ -1155,7 +1155,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "End meeting"
@@ -1191,7 +1191,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Show Apps panel"
@@ -1228,7 +1228,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Open participants panel"
@@ -1262,7 +1262,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Open participants panel",
@@ -1291,7 +1291,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Open chat panel"
@@ -1326,7 +1326,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Open chat panel",
@@ -1354,7 +1354,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "More panels"
@@ -1390,7 +1390,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Closed captions"
@@ -1426,7 +1426,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Closed captions more options"
@@ -1462,7 +1462,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Step away from meeting"
@@ -1499,7 +1499,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Invite and remind"
@@ -1535,7 +1535,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Start meeting",
                     "Layout"
@@ -1571,7 +1571,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Audio options"
                 ],
@@ -1596,7 +1596,7 @@
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " Start a Webex meeting",
+                    " Start a CapxApp meeting",
                     " Accept",
                     "Video options"
                 ],
@@ -1607,21 +1607,21 @@
             }
         }
     },
-    "More options for starting a Webex meeting": {
+    "More options for starting a CapxApp meeting": {
         "metadata": {
             "windows": {
-                "control_name": " More options for starting a Webex meeting",
+                "control_name": " More options for starting a CapxApp meeting",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingSubActionButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign in",
                     "Email address",
                     " Next",
                     " Sign In ",
-                    " More options for starting a Webex meeting"
+                    " More options for starting a CapxApp meeting"
                 ],
                 "all_hierarchical_levels": [
                     "2.1.1.2.31"
@@ -1637,7 +1637,7 @@
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.dataStackedWidget.dataWidget.createAccountLink",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow",
                 "control_ui_path": [
                     " Sign up"

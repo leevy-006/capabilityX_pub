@@ -12,7 +12,7 @@ test_case:
         type: local_api
         value: "navigations/browser/open_browser"
         parameters:
-          site_url: "https://dev.webexbotbuilder.com/static/auth/login?email=ayeshreddy.k@imimobile.com&password=imibot@112233!&mode=standalone"
+          site_url: "https://dev.capxAppbotbuilder.com/static/auth/login?email=ayeshreddy.k@imimobile.com&password=imibot@112233!&mode=standalone"
         wait_time: 5
 
     - name: scan window

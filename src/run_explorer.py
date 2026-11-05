@@ -28,12 +28,12 @@ class ControlExplorerRunner:
     def run(self):
         
         if FeatureToggle.isEnabled('installer'):
-            from tools.webexApp import appHandler
-            appHandler.installWebex()
+            from tools.capxAppApp import appHandler
+            appHandler.installCapxApp()
             time.sleep(5)
 
         self.control_handler = ControlHandler()
-        self.control_handler.focus_on_webex_agreement_window()
+        self.control_handler.focus_on_capxApp_agreement_window()
 
         # for debugging meetings window
         # self.control_handler.focus_on_meeting_main_window()

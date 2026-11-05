@@ -1,21 +1,21 @@
 {
     "dbConfig": {
       "BTS": {
-        "host": "wrs-sm.qa.webex.com",
+        "host": "wrs-sm.qa.capxApp.com",
         "port": 3306,
         "user": "test",
         "password": "pass",
         "dbName": "RegressShield"
       },
       "ATS": {
-        "host": "wrs-sm.qa.webex.com",
+        "host": "wrs-sm.qa.capxApp.com",
         "port": 3306,
         "user": "test",
         "password": "pass",
         "dbName": "RegressShield_ATS"
       },
       "testcase_db": {
-        "host": "gc-hgh05-level2-lab-irc-5.cisco.com",
+        "host": "gc-hgh05-level2-lab-irc-5.capx.com",
         "port": 3306,
         "user": "test",
         "password": "pass",
@@ -23,21 +23,21 @@
         "charset": "utf8mb4"
     },
       "test_case_db": {
-        "host": "gc-hgh05-level2-lab-irc-5.cisco.com",
+        "host": "gc-hgh05-level2-lab-irc-5.capx.com",
         "port": 3306,
         "user": "test",
         "password": "pass",
         "dbName": "testcase_db"
     },    
       "issue_db": {
-        "host": "gc-hgh05-level2-lab-irc-5.cisco.com",
+        "host": "gc-hgh05-level2-lab-irc-5.capx.com",
         "port": 3306,
         "user": "test",
         "password": "pass",
         "dbName": "issue_db"
     },
       "control_db": {
-          "host": "gc-hgh05-level2-lab-irc-5.cisco.com",
+          "host": "gc-hgh05-level2-lab-irc-5.capx.com",
           "port": 3306,
           "user": "test",
           "password": "pass",
@@ -45,7 +45,7 @@
           "charset": "utf8mb4"
       },
       "jira_crawler_db": {
-          "host": "gc-hgh05-level2-lab-irc-5.cisco.com",
+          "host": "gc-hgh05-level2-lab-irc-5.capx.com",
           "port": 3306,
           "user": "test",
           "password": "pass",
@@ -53,11 +53,11 @@
           "charset": "utf8mb4"
       },
       "stress_test_db": {
-          "host": "gc-hgh05-level2-lab-irc-5.cisco.com",
+          "host": "gc-hgh05-level2-lab-irc-5.capx.com",
           "port": 3306,
           "user": "test",
           "password": "pass",
-          "database": "webex_stress_test",
+          "database": "capxApp_stress_test",
           "charset": "utf8mb4"
       }
     }

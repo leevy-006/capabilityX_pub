@@ -324,7 +324,7 @@ def click_button(button_key, timeout=5):
 def test_message_controls():
     """Test message control functionality"""
     print("=== Test Message Chat Controls ===")
-    print("Make sure you have a Webex chat window open!\n")
+    print("Make sure you have a CapxApp chat window open!\n")
     
     manager = MessageControlManager()
     

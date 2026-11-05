@@ -35,13 +35,13 @@ def clean_all_dynamic_patterns_from_key(text):
         (r"^.+?\s+(Canceled|Missed|Incoming|Outgoing)\s+call\s+\d{1,2}/\d{1,2}/\d{4}\s+Use\s+.+$", r"Call history item"),
         # Call history contact avatar (e.g., "juntong_FN juntong_LN's avatar" → "Call history contact avatar")
         (r"^.+'s avatar$", r"Call history contact avatar"),
-        # Audio call contact (e.g., "Audio call juntong_FN juntong_LN, Call on Webex" → "Audio call contact")
-        (r"^Audio call .+, Call on Webex$", r"Audio call contact"),
-        # Video call contact (e.g., "Video call juntong_FN juntong_LN, Call on Webex" → "Video call contact")
-        (r"^Video call .+, Call on Webex$", r"Video call contact"),
+        # Audio call contact (e.g., "Audio call juntong_FN juntong_LN, Call on CapxApp" → "Audio call contact")
+        (r"^Audio call .+, Call on CapxApp$", r"Audio call contact"),
+        # Video call contact (e.g., "Video call juntong_FN juntong_LN, Call on CapxApp" → "Video call contact")
+        (r"^Video call .+, Call on CapxApp$", r"Video call contact"),
         # Owner info (e.g., "pilan_FN pilan_LN, You, Owner, actions available" → "Owner info")
         (r"^.+, You, Owner, actions available$", r"Owner info"),
-        # Contact email (e.g., "Mailto: pilan@cisco.com" → "Contact email")
+        # Contact email (e.g., "Mailto: pilan@capx.com" → "Contact email")
         (r"^Mailto: .+$", r"Contact email"),
         # Voicemail list item with sender info and timestamp (e.g., "juntong_FN juntong_LN, received 11/17/2025, voice message, test duration: 6s" → "Voicemail list item")
         (r"^.+,\s*received\s+\d{1,2}/\d{1,2}/\d{4},\s*voice message,\s*test\s*duration:\s*\d+s$", r"Voicemail list item"),
@@ -308,7 +308,7 @@ def get_project_from_config(config_file=None):
                                    If None, searches for navigate.yaml in test_suites directory
         
     Returns:
-        str: Project name (e.g., 'webex_app', 'webex_web'), defaults to None if not found
+        str: Project name (e.g., 'capxApp_app', 'capxApp_web'), defaults to None if not found
     """
     # If no config file specified, try to find navigate.yaml
     if config_file is None:
@@ -1711,7 +1711,7 @@ def control_datasets_generator(incremental_mode=True, platform=None, project=Non
         incremental_mode (bool): If True, use incremental merge; if False, use reset mode
         platform (str): Platform for source file generation (windows, mac, web). 
                        Only affects newly generated source files, not the final merge.
-        project (str): Project name for dataset naming (e.g., 'webex_app', 'webex_web').
+        project (str): Project name for dataset naming (e.g., 'capxApp_app', 'capxApp_web').
                       If None, uses default naming 'control_datasets.json'
         skip_main_db (bool): If True, skip DATASETS_PATH (main DB) and only use DATASETS_SPECIFIC_PATH.
                             Default is False.
@@ -2644,7 +2644,7 @@ if __name__ == "__main__":
     parser.add_argument('--platform', type=str, default=None,
                       help='Override platform from config (windows, mac, web)')
     parser.add_argument('--project', type=str, default=None,
-                      help='Override project from config (e.g., webex_app, webex_web)')
+                      help='Override project from config (e.g., capxApp_app, capxApp_web)')
     parser.add_argument('--skip-main-db', action='store_true',
                       help='Skip main DB (DATASETS_PATH) and only use DATASETS_SPECIFIC_PATH')
     parser.add_argument('--skip-custom-metadata', action='store_true',

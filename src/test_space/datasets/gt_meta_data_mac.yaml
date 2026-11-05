@@ -19,10 +19,10 @@ GT_meta_data_mac:
       control_name_regex: ^[\s\S]*Password[\s\S]*$
   - Sign In, after entering your password:
       control_name: Sign In
-  - Start a Webex meeting:
-      control_name_regex: ^(Start a Webex meeting|Start)$
+  - Start a CapxApp meeting:
+      control_name_regex: ^(Start a CapxApp meeting|Start)$
   - Start a meeting:
-      control_name_regex: ^(Start a Webex meeting|Start)$
+      control_name_regex: ^(Start a CapxApp meeting|Start)$
   - Schedule a meeting:
       control_name: Schedule a meeting
   - Meetings menu item:
@@ -136,8 +136,8 @@ GT_meta_data_mac:
       control_name: None
   - Meetings tab:
       control_name_regex: ^Meetings,.*\d+ of \d+$
-  - More options for starting a Webex meeting:
-      control_name: More options for starting a Webex meeting
+  - More options for starting a CapxApp meeting:
+      control_name: More options for starting a CapxApp meeting
   - Stop video:
       control_name: Stop video
   - Start video:
@@ -150,7 +150,7 @@ GT_meta_data_mac:
       control_name: Stop sharing (⌃⇧Z)
   - OK in floating Dialog:
       control_name: OK
-  - Open Cisco AI Assistant panel (Alt + I):
+  - Open Capx AI Assistant panel (Alt + I):
       control_name: Open AI Assistant panel
   - Start:
       control_name: Start
@@ -162,13 +162,13 @@ GT_meta_data_mac:
       control_name_regex: ^Resume sharing[\s\S]*
   - Meeting number or link. Required.:
       control_name_regex: ^Meeting number or link[\s\S]*
-  - Next-Join a meeting - Webex:
+  - Next-Join a meeting - CapxApp:
       control_name: Next
   - Name. Required.:
       control_name_regex: ^Name[\s\S]*
   - Email address. Required.:
       control_name_regex: ^Email address[\s\S]*
-  - Next-Enter your information - Webex:
+  - Next-Enter your information - CapxApp:
       control_name: Next
   - Join meeting:
       control_name: Join meeting
@@ -230,14 +230,14 @@ GT_meta_data_mac:
       control_name_regex: ^\s*Calling(?:\s*,[\s\S]*)?$
   - Open:
       control_name_regex: ^Open$
-  - Open Webex:
-      control_name_regex: ^(Open Webex|Open Webex app|Launch Webex App|Open Webex App|Launch
+  - Open CapxApp:
+      control_name_regex: ^(Open CapxApp|Open CapxApp app|Launch CapxApp App|Open CapxApp App|Launch
         meeting)$
-  - Open Webex app:
-      control_name_regex: ^(Open Webex|Open Webex app|Launch Webex App|Open Webex App|Launch
+  - Open CapxApp app:
+      control_name_regex: ^(Open CapxApp|Open CapxApp app|Launch CapxApp App|Open CapxApp App|Launch
         meeting)$
   - Launch meeting:
-      control_name_regex: ^(Open Webex|Open Webex app|Launch Webex App|Open Webex App|Launch
+      control_name_regex: ^(Open CapxApp|Open CapxApp app|Launch CapxApp App|Open CapxApp App|Launch
         meeting)$
   - Always Allow:
       control_name: Always Allow
@@ -245,17 +245,17 @@ GT_meta_data_mac:
   - Join a meeting in meetings tab: {}
   - Join: {}
   - Sign up: {}
-  - ? By using Webex, you agree to the Terms of Service and Privacy Statement. Terms
+  - ? By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms
       of Service Link Open in your default browser
     : {}
-  - Select Webex system mode: {}
+  - Select CapxApp system mode: {}
   - Go back: {}
   - Notify host: {}
   - Forgot password?: {}
   - Need help signing in? opens in a new tab: {}
   - Terms of Service opens in a new tab: {}
   - Privacy Statement opens in a new tab: {}
-  - about Webex opens in a new tab: {}
+  - about CapxApp opens in a new tab: {}
   - Personal Room: {}
   - Copy your personal room information: {}
   - More options for scheduling a meeting: {}
@@ -342,7 +342,7 @@ GT_meta_data_mac:
   - Bypass: {}
   - Smart audio Tree item: {}
   - Lock meeting: {}
-  - Webex uses artificial intelligence to enhance audio. Learn more Link Open in your default browser: {}
+  - CapxApp uses artificial intelligence to enhance audio. Learn more Link Open in your default browser: {}
   - Background Tree item: {}
   - Rotate: {}
   - Camera: {}
@@ -366,14 +366,14 @@ GT_meta_data_mac:
   - Include computer sound: {}
   - Show me in front: {}
   - More information for Show me in front: {}
-  - Show my Webex app: {}
-  - More information for Show my Webex app: {}
+  - Show my CapxApp app: {}
+  - More information for Show my CapxApp app: {}
   - Share all windows from an application: {}
   - Show video view in a floating window: {}
   - Limit content sharing to 15 frames per second: {}
   - Messages Tree item: {}
   - Calls Tree item: {}
-  - Taskbar notifications. Don’t show when Webex is closed.: {}
+  - Taskbar notifications. Don’t show when CapxApp is closed.: {}
   - Quiet hours schedule: {}
   - Adjust notification sounds in Audio. Change: {}
   - All messages (default): {}
@@ -473,19 +473,19 @@ GT_meta_data_mac:
   - Join options Tree item: {}
   - Layout Tree item: {}
   - Lobby Tree item: {}
-  - ? Webex, bts_tony2@mailinator.com, You can connect other calendar accounts to see
+  - ? CapxApp, bts_tony2@mailinator.com, You can connect other calendar accounts to see
       and manage all of your meetings in one place., Connect a calendar
     : {}
-  - Webex: {}
+  - CapxApp: {}
   - More information about Microsoft Outlook: {}
   - More information about Google Calendar: {}
   - Automatically set status to stepped away.: {}
   - Learn more about stepping away from meetings: {}
-  - More information for Default Webex site URL: {}
-  - Edit converged-bts.webex.com: {}
+  - More information for Default CapxApp site URL: {}
+  - Edit converged-bts.capxApp.com: {}
   - Configure Advanced Settings: {}
   - Personal Room name, bts tony2's Personal Room,More information for Personal Room link: {}
-  - Edit my Personal Room on the Webex site: {}
+  - Edit my Personal Room on the CapxApp site: {}
   - More information for Join options: {}
   - Use my last join options: {}
   - Use my default join options: {}
@@ -518,16 +518,16 @@ GT_meta_data_mac:
   - Personalize your lobby for all the meetings you host. Edit my lobby: {}
   - Microsoft 365: {}
   - Google Calendar: {}
-  - converged-bts.webex.com: {}
+  - converged-bts.capxApp.com: {}
   - Incoming Calls, Answer calls with my video on: {}
   - Highlight to call, reviewnumber before calling: {}
   - My devices, refresh: {}
   - Activate a new device, Enter the code on your personal device when prompted to activate it. Generate activation code: {}
   - 'Enter the code into your device when prompted, and let the magic begin!, Code will expire at: 2025-11-26 19:10:06, OK': {}
   - Enable automatic updates: {}
-  - Sign in. Start Webex when my computer starts: {}
-  - More information for Show Webex availability in Microsoft Outlook: {}
-  - Landing screen. Choose what you'd like to see first every time Webex opens.: {}
+  - Sign in. Start CapxApp when my computer starts: {}
+  - More information for Show CapxApp availability in Microsoft Outlook: {}
+  - Landing screen. Choose what you'd like to see first every time CapxApp opens.: {}
   - Recent sessions See devices that are currently signed in or have been active recently. Show Details: {}
   - Default file location, C:\Users\test\Downloads\, Change: {}
   - Local time zone: {}
@@ -793,7 +793,7 @@ GT_meta_data_mac:
   - Screen 1: {}
   - Sort by: {}
   - Multi-select help banner, Holding Shift to select multiple applications. Close multi-select help banner: {}
-  - Webex and meeting window (3): {}
+  - CapxApp and meeting window (3): {}
   - Expand sharing options: {}
   - Resolution and frame rate: {}
   - More information for Application: {}
@@ -804,7 +804,7 @@ GT_meta_data_mac:
   - Expand my view of what I'm sharing: {}
   - Share something else: {}
   - Optimization options: {}
-  - Hide Webex controls and panels: {}
+  - Hide CapxApp controls and panels: {}
   - Annotate: {}
   - Annotation privileges: {}
   - Give remote control: {}
@@ -818,11 +818,11 @@ GT_meta_data_mac:
   - AI response, The meeting summary and transcript is on for everyone.: {}
   - Stop summary: {}
   - Ask me anything about this meeting: {}
-  - More information for Cisco AI Assistant: {}
+  - More information for Capx AI Assistant: {}
   - Meeting options: {}
   - Pop out panel: {}
   - Pop out chat panel: {}
-  - Close Cisco AI Assistant panel: {}
+  - Close Capx AI Assistant panel: {}
   - Collapse AI assistant panel: {}
   - ? AI response, Looks like not enough has happened in the meeting yet to get you
       a summary. Wait a while and then try again. To move to an item press the Arrow
@@ -853,7 +853,7 @@ GT_meta_data_mac:
   - Follow stage layout when synced: {}
   - More information for follow stage layout when synced: {}
   - bts tony2, Video on, raised hand: {}
-  - Cisco video system: {}
+  - Capx video system: {}
   - Copy meeting link: {}
   - Whiteboards: {}
   - Enable breakout sessions: {}
@@ -862,7 +862,7 @@ GT_meta_data_mac:
   - Statistics: {}
   - Search for a room or device: {}
   - Connect using 9-character code: {}
-  - Enter the 9-character code shown on the Webex device. first 3 characters of the code, input box: {}
+  - Enter the 9-character code shown on the CapxApp device. first 3 characters of the code, input box: {}
   - middle 3 characters of the code, input box: {}
   - last 3 characters of the code, input box: {}
   - Back: {}
@@ -892,9 +892,9 @@ GT_meta_data_mac:
   - Product area (required). Select product area from the list.: {}
   - Issue (required). Select Issue from the list.: {}
   - Tell us about this issue (recommended): {}
-  - ? Your report and log files will be sent to Cisco to resolve technical problems
+  - ? Your report and log files will be sent to Capx to resolve technical problems
       and may be shared with your administrator. By sending this report, you accept
-      the Cisco Online Privacy Statement Link Open in your default browser
+      the Capx Online Privacy Statement Link Open in your default browser
     : {}
   - More information about Log files: {}
   - Insights & integrations: {}
@@ -946,7 +946,7 @@ GT_meta_data_mac:
       item List item.2. Second Item List item.3. Third Item List item.* Bullet point
       1 List item.* Bullet point 2 List item.Headings Section header.# Heading 1 List
       item.## Heading 2 List item.### Heading 3 List item.--- Horizontal line List item.Links
-      Section header.[Link Text](link) List item.Example List item.[Cisco](www.cisco.com)
+      Section header.[Link Text](link) List item.Example List item.[Capx](www.capx.com)
       List item.Code Section header.``` language (optional) CODE BLOCK ``` List item.Example
       List item.``` html <h1>Hello World! </h1> ``` List item.`Unformatted text` List
       item.
@@ -980,9 +980,9 @@ GT_meta_data_mac:
   - Request to annotate (Alt + Shift + Z): {}
   - Maximize the shared content: {}
   - Minimize the shared content: {}
-  - Webex and meeting window (2): {}
-  - Webex - fullmode19_FN fullmode19_LN's Personal Room: {}
-  - Webex - rtuser030_FN rtuser030_LN's Personal Room: {}
+  - CapxApp and meeting window (2): {}
+  - CapxApp - fullmode19_FN fullmode19_LN's Personal Room: {}
+  - CapxApp - rtuser030_FN rtuser030_LN's Personal Room: {}
   - Share an individual window only: {}
   - Slido (polling and Q&A): {}
   - Captions: {}
@@ -1021,7 +1021,7 @@ GT_meta_data_mac:
   - 911 OK Button: {}
   - Answer: {}
   - Answer bwc: {}
-  - Connect Webex Main Window: {}
+  - Connect CapxApp Main Window: {}
   - Default file location, Change: {}
   - Audio options in is_page: {}
   - Stop video (Ctrl + Shift + V) in is_page: {}
@@ -1030,9 +1030,9 @@ GT_meta_data_mac:
   - Tuesday: {}
   - bts tony2's meeting: {}
   - Enter the meeting information: {}
-  - https://testprod.webex.com/meet/allianz32, to join press enter: {}
+  - https://testprod.capxApp.com/meet/allianz32, to join press enter: {}
   - Clear Input: {}
-  - 'More information for Meeting templates: Webex Meetings Default': {}
+  - 'More information for Meeting templates: CapxApp Meetings Default': {}
   - Change template: {}
   - Start date: {}
   - Start time: {}
@@ -1071,8 +1071,8 @@ GT_meta_data_mac:
   - auto lock, automatically lock my meeting after my meeting starts.: {}
   - join before host, attendees can join the meeting before the meeting starts.: {}
   - Can join minutes before meeting start: {}
-  - For more advanced options, schedule or edit the meeting using the Webex site instead.Schedule using Webex site: {}
-  - Webex Meetings Pro meeting: {}
+  - For more advanced options, schedule or edit the meeting using the CapxApp site instead.Schedule using CapxApp site: {}
+  - CapxApp Meetings Pro meeting: {}
   - '5': {}
   - '10': {}
   - '15': {}
@@ -1090,7 +1090,7 @@ GT_meta_data_mac:
   - Remember me: {}
   - Type the characters. Required.: {}
   - Refresh captcha&password: {}
-  - If you're the host or have a Webex account, sign in: {}
+  - If you're the host or have a CapxApp account, sign in: {}
   - Personal Room, lobby window: {}
   - Self view, Video on, bottom right corner: {}
   - Self view, Video on, bottom right corner, window: {}
@@ -1139,7 +1139,7 @@ GT_meta_data_mac:
   - End sign language interpretation: {}
   - Discard: {}
   - Keep writing: {}
-  - ? Suggestions for you, Slido, Polling and Q&A in Webex, use arrow keys to navigate
+  - ? Suggestions for you, Slido, Polling and Q&A in CapxApp, use arrow keys to navigate
       the apps, press enter key to open the app, use Shift + F10 for more options
     : {}
   - ? Suggestions for you, Lucidspark Whiteboard, Collaborative whiteboard, press enter
@@ -1195,18 +1195,18 @@ GT_meta_data_mac:
   - Invite and remind, Menu item: {}
   - Close Participants panel: {}
   - Elapsed time: {}
-  - More options-Webex: {}
-  - More options-Sign in - Webex: {}
-  - Join a meeting-Webex: {}
+  - More options-CapxApp: {}
+  - More options-Sign in - CapxApp: {}
+  - Join a meeting-CapxApp: {}
   - Copy your Personal Room information: {}
   - Mute-Get ready to join: {}
   - Stop video-Get ready to join: {}
   - Step away from meeting: {}
   - Waiting for others to join..., list item: {}
-  - Noise removal-Webex: {}
-  - Optimize for my voice-Webex: {}
-  - Optimize for all voices-Webex: {}
-  - Music mode-Webex: {}
+  - Noise removal-CapxApp: {}
+  - Optimize for my voice-CapxApp: {}
+  - Optimize for all voices-CapxApp: {}
+  - Music mode-CapxApp: {}
   - Stop: {}
   - Test-Settings: {}
   - Volume-Settings: {}
@@ -1224,11 +1224,11 @@ GT_meta_data_mac:
   - Lavender Light theme: {}
   - Indigo Light theme: {}
   - Rose Light theme: {}
-  - Themes. Choose how you want webex to look. Rose Light theme: {}
+  - Themes. Choose how you want capxApp to look. Rose Light theme: {}
   - Sort by, Date created: {}
-  - converged-bts.webex.com Edit: {}
+  - converged-bts.capxApp.com Edit: {}
   - Clear: {}
-  - Cancel-Default Webex site: {}
+  - Cancel-Default CapxApp site: {}
   - Default file location, C:\Users\clientqa\Downloads\, Change: {}
   - None-Settings: {}
   - Enter a valid phone number: {}
@@ -1237,11 +1237,11 @@ GT_meta_data_mac:
   - Include computer sound-Meeting window: {}
   - Show me in front-Meeting window: {}
   - More information for Show me in front-Meeting window: {}
-  - Show my Webex app-Meeting window: {}
-  - More information for Show my Webex app-Meeting window: {}
-  - Include computer sound-Webex sharing controls: {}
-  - Show me in front-Webex sharing controls: {}
-  - Show my Webex app-Webex sharing controls: {}
+  - Show my CapxApp app-Meeting window: {}
+  - More information for Show my CapxApp app-Meeting window: {}
+  - Include computer sound-CapxApp sharing controls: {}
+  - Show me in front-CapxApp sharing controls: {}
+  - Show my CapxApp app-CapxApp sharing controls: {}
   - Share-Meeting window: {}
   - Hide sharing options: {}
   - Record-Record: {}
@@ -1286,7 +1286,7 @@ GT_meta_data_mac:
   - Start a meeting in app_core: {}
   - Meetings Tab list, Meeting recap tab: {}
   - Off-Settings: {}
-  - Themes. Choose how you want webex to look. Default Dark theme: {}
+  - Themes. Choose how you want capxApp to look. Default Dark theme: {}
   - ? Choose your skin tone for reactions Set your default skin tone for meeting reactions.
       Change anytime in Settings > Appearance. No skin tone
     : {}
@@ -1304,11 +1304,11 @@ GT_meta_data_mac:
   - Audio connection: {}
   - Host, presenter, me, speaking: {}
   - 😘 emoji: {}
-  - More options-Join a meeting - Webex: {}
-  - ? By using Webex, you agree to the Terms of Service and Privacy Statement. Terms
-      of Service Link Open in your default browser-Enter your information - Webex
+  - More options-Join a meeting - CapxApp: {}
+  - ? By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms
+      of Service Link Open in your default browser-Enter your information - CapxApp
     : {}
-  - More options-Enter your information - Webex: {}
+  - More options-Enter your information - CapxApp: {}
   - Start video-Get ready to join: {}
   - Leave meeting-Personal Room: {}
   - Welcome pilan@allianzci.com Password: {}
@@ -1333,7 +1333,7 @@ GT_meta_data_mac:
   - Pause voice message: {}
   - Voicemail details: {}
   - Continue editing: {}
-  - Discard-Webex: {}
+  - Discard-CapxApp: {}
   - Don’t ask again: {}
   - Voicemail sender name: {}
   - Voicemail sender phone: {}
@@ -1356,9 +1356,9 @@ GT_meta_data_mac:
   - Work phone number: {}
   - Audio Call: {}
   - Audio source settings: {}
-  - Meeting number or link. Required. -Webex: {}
-  - Meeting number or link. Required.-Webex: {}
-  - Next-Webex: {}
+  - Meeting number or link. Required. -CapxApp: {}
+  - Meeting number or link. Required.-CapxApp: {}
+  - Next-CapxApp: {}
   - ? Tony Wang Wang's Personal Room, lobby window, Thanks for waiting. We'll start
       the meeting when the host joins. 1 other person is waiting in the lobby., list
       item
@@ -1381,7 +1381,7 @@ GT_meta_data_mac:
   - Display name, Display name is required: {}
   - Phone number Type 1: {}
   - Phone number 1 input: {}
-  - Personal Room-Webex: {}
+  - Personal Room-CapxApp: {}
   - Job title: {}
   - Company name: {}
   - Country: {}
@@ -1389,7 +1389,7 @@ GT_meta_data_mac:
   - City: {}
   - Street: {}
   - Zip Code: {}
-  - Save-Webex: {}
+  - Save-CapxApp: {}
   - Work: {}
   - Mobile: {}
   - Home: {}
@@ -1400,10 +1400,10 @@ GT_meta_data_mac:
   - Top contacts: {}
   - Other contacts: {}
   - Group name characters: {}
-  - Cancel-Webex: {}
-  - Copy email address-Webex: {}
+  - Cancel-CapxApp: {}
+  - Copy email address-CapxApp: {}
   - Edit contact: {}
-  - 'Email address: pilan@cisco.com. Press enter to send an email to Walker Lan.': {}
+  - 'Email address: pilan@capx.com. Press enter to send an email to Walker Lan.': {}
   - First name: {}
   - Clear First name: {}
   - Last name: {}
@@ -1444,7 +1444,7 @@ GT_meta_data_mac:
   - Square in Shapes: {}
   - Close for all: {}
   - Close whiteboard: {}
-  - Switch to Webex App: {}
+  - Switch to CapxApp App: {}
   - File tab: {}
   - Next in File tab: {}
   - Shared file view: {}
@@ -1460,7 +1460,7 @@ GT_meta_data_mac:
   - New Whiteboard in hub: {}
   - Share the whiteboard with people: {}
   - Remember me-Get ready to join: {}
-  - By using Webex, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser: {}
+  - By using CapxApp, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser: {}
   - Audio options-Get ready to join: {}
   - Video options-Get ready to join: {}
   - Join meeting-Get ready to join: {}
@@ -1470,21 +1470,21 @@ GT_meta_data_mac:
   - Notify Host: {}
   - More options for bts tony1: {}
   - Welcome bts_tony3@mailinator.com Password: {}
-  - Schedule-Webex: {}
+  - Schedule-CapxApp: {}
   - Thursday, February 26, 2026, bts tony3's meeting to: {}
-  - Search, meet and call-Webex: {}
+  - Search, meet and call-CapxApp: {}
   - My personal room: {}
   - Copy your Personal Room link: {}
   - Topic-Meeting window: {}
   - Advanced settings-Meeting window: {}
   - bts tony3 Organizer: {}
   - Popup: {}
-  - For more advanced options, schedule or edit the meeting using the Webex site instead. Schedule using Webex site: {}
+  - For more advanced options, schedule or edit the meeting using the CapxApp site instead. Schedule using CapxApp site: {}
   - Wednesday, March 4, 2026, bts tony3's meeting to: {}
   - Personal meeting room information popup window: {}
-  - Meeting link https://converged-bts.webex.com/meet/bts_tony3 Copy: {}
+  - Meeting link https://converged-bts.capxApp.com/meet/bts_tony3 Copy: {}
   - Meeting number 2001 949 0653 read only edit: {}
-  - ? Join by Video system Dial bts_tony3.converged-bts@webex.com and enter your host
+  - ? Join by Video system Dial bts_tony3.converged-bts@capxApp.com and enter your host
       PIN. You can also dial 173.243.2.69 and enter your meeting number. read only edit
     : {}
   - 'Join by phone +1-415-655-0000 US Toll Access Code: 2001 949 0653 Host Pin: 2851 read only edit': {}
@@ -1513,11 +1513,11 @@ GT_meta_data_mac:
   - Medium-dark skin tone-Settings: {}
   - Dark skin tone-Settings: {}
   - General section use Left Arrow to collapse. use Up or Down Arrow for more options: {}
-  - ? Webex, bts_tony3@mailinator.com, You can connect other calendar accounts to see
+  - ? CapxApp, bts_tony3@mailinator.com, You can connect other calendar accounts to see
       and manage all of your meetings in one place., Connect a calendar
     : {}
   - Personal Room name, bts tony3's Personal Room,More information for Personal Room link: {}
-  - Close-Webex: {}
+  - Close-CapxApp: {}
   - More information for Device discovery and connection: {}
   - Banner, Some settings are managed by your administrator: {}
   - Use Wi-Fi network to discover nearby devices: {}
@@ -1537,15 +1537,15 @@ GT_meta_data_mac:
   - Screen 1-Share Dialog: {}
   - More information for Application-Share Dialog: {}
   - Sort by-Share Dialog: {}
-  - Webex and meeting window: {}
+  - CapxApp and meeting window: {}
   - Expand sharing options-Share Dialog: {}
   - Change sharing settings-Share Dialog: {}
   - Resolution and frame rate-Share Dialog: {}
   - Include computer sound-Share Dialog: {}
   - Show me in front-Share Dialog: {}
   - More information for Show me in front-Share Dialog: {}
-  - Show my Webex app-Share Dialog: {}
-  - More information for Show my Webex app-Share Dialog: {}
+  - Show my CapxApp app-Share Dialog: {}
+  - More information for Show my CapxApp app-Share Dialog: {}
   - Hide sharing options-Share Dialog: {}
   - Share-Share Dialog: {}
   - Cancel-Give remote control: {}
@@ -1560,13 +1560,13 @@ GT_meta_data_mac:
   - Summarize more, option, pop up button: {}
   - Hide AI Assistant panel: {}
   - English (English): {}
-  - Pop in panel-Cisco AI Assistant panel: {}
-  - Close Cisco AI Assistant panel-Cisco AI Assistant panel: {}
-  - Was my name mentioned?-Cisco AI Assistant panel: {}
-  - What are the action items?-Cisco AI Assistant panel: {}
-  - Ask me anything about this meeting-Cisco AI Assistant panel: {}
-  - More information for Cisco AI Assistant-Cisco AI Assistant panel: {}
-  - Meeting options-Cisco AI Assistant panel: {}
+  - Pop in panel-Capx AI Assistant panel: {}
+  - Close Capx AI Assistant panel-Capx AI Assistant panel: {}
+  - Was my name mentioned?-Capx AI Assistant panel: {}
+  - What are the action items?-Capx AI Assistant panel: {}
+  - Ask me anything about this meeting-Capx AI Assistant panel: {}
+  - More information for Capx AI Assistant-Capx AI Assistant panel: {}
+  - Meeting options-Capx AI Assistant panel: {}
   - Save to the cloud: {}
   - bts tony3, Video on, raised hand, list item: {}
   - Whiteboards, Menu item: {}
@@ -1612,9 +1612,9 @@ GT_meta_data_mac:
   - Shared camera view: {}
   - My Personal Room Information: {}
   - Monday, March 9, 2026, bts tony3's meeting to: {}
-  - Meeting link https://converged-bts.webex.com/meet/bts_tony3 Copy-Personal meeting room information popup window: {}
+  - Meeting link https://converged-bts.capxApp.com/meet/bts_tony3 Copy-Personal meeting room information popup window: {}
   - Expand: {}
-  - Start a Webex meeting, Menu Item: {}
+  - Start a CapxApp meeting, Menu Item: {}
   - OK: {}
   - Daily Not: {}
   - General section, tree item: {}
@@ -1647,7 +1647,7 @@ GT_meta_data_mac:
   - Pen: {}
   - 'Pen color: Red': {}
   - 'Pen width: small': {}
-  - Webex video view: {}
+  - CapxApp video view: {}
   - Video view: {}
   - Hide video view (Ctrl + Alt + P): {}
   - Show video view (Ctrl + Alt + P): {}
@@ -1671,8 +1671,8 @@ GT_meta_data_mac:
   - Best for video and motion in control bar: {}
   - Last 15 minutes Menu item: {}
   - Español (Spanish) Not: {}
-  - Summarize more, option, pop up button-Cisco AI Assistant panel: {}
-  - Stop summary-Cisco AI Assistant panel: {}
+  - Summarize more, option, pop up button-Capx AI Assistant panel: {}
+  - Stop summary-Capx AI Assistant panel: {}
   - Save to my computer Not: {}
   - ' Close-Meeting window': {}
   - Mute bts tony3: {}
@@ -1701,4 +1701,4 @@ GT_meta_data_mac:
   - Call Centers: {}
   - Add address: {}
   - cancel add address window: {}
-  - Sign in  Link If you're the host or have a Webex account, sign in.: {}
+  - Sign in  Link If you're the host or have a CapxApp account, sign in.: {}

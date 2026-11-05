@@ -16,7 +16,7 @@ from common.utils.logger import LOGGER_INFO
 def test_onfocus_status():
     image_path = Path("/Users/weiqli/test data/img/fr/currentControls")
     result_path = Path("/Users/weiqli/test data/cc")
-    prompt_file = "/Users/weiqli/workF/WebexRegressSheild/src/prompts/highContrastTemplate.md"
+    prompt_file = "/Users/weiqli/workF/CapxAppRegressSheild/src/prompts/highContrastTemplate.md"
     token_initializer.update_token()
     analyzer = VisualComplianceAnalyzer(prompt_file, image_path, result_path)
     analyzer.generate_visual_compliance_report()

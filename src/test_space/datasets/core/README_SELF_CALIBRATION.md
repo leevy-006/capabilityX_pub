@@ -236,7 +236,7 @@ python generate_navigation_test_cases.py --max-depth 5
     "control_name": "Settings Panel (Customized)",
     "control_id": "MainWindow.Settings.Button",
     "control_type": 50000,
-    "window_name": "Webex Main",
+    "window_name": "CapxApp Main",
     "window_id": "MainWindow",
     "reason": "Complete control tuning for consistency",
     "updated": "2025-12-13",
@@ -449,7 +449,7 @@ Organize overrides by feature or issue:
     "Email address": { ... },
     
     // Meeting controls
-    " Start a Webex meeting": { ... },
+    " Start a CapxApp meeting": { ... },
     " Schedule a meeting": { ... }
   }
 }
@@ -549,8 +549,8 @@ If multiple controls at depth 5 need Password step:
       "control_name": null,
       "reason": "Add Password step to parent path"
     },
-    " Start a Webex meeting": {
-      "control_ui_path": [" Sign in", "Email address", " Next", "Welcome bts_tony2@mailinator.com Password", " Sign In ", " Start a Webex meeting"],
+    " Start a CapxApp meeting": {
+      "control_ui_path": [" Sign in", "Email address", " Next", "Welcome bts_tony2@mailinator.com Password", " Sign In ", " Start a CapxApp meeting"],
       "control_name": null,
       "reason": "Add Password step to parent path"
     }
@@ -566,14 +566,14 @@ If multiple controls at depth 5 need Password step:
     " Settings": {
       "control_ui_path": null,
       "control_name": null,
-      "window_name": "Webex Main Window",
+      "window_name": "CapxApp Main Window",
       "window_id": "MainWindow",
       "reason": "Standardize window naming convention"
     },
     "Search, meet and call": {
       "control_ui_path": null,
       "control_name": null,
-      "window_name": "Webex Main Window",
+      "window_name": "CapxApp Main Window",
       "window_id": "MainWindow",
       "reason": "Standardize window naming convention"
     }

@@ -5,10 +5,10 @@ test_case:
   expect_result: The user successfully invites people to the meeting.
   pre_conditions: []
   steps:
-    - name: "connect_webex_windoww"
+    - name: "connect_capxApp_windoww"
       action:
         type: function
-        value: connect_webex_window
+        value: connect_capxApp_window
         parameters:
           ctrl_id: "CallWindowDialog" 
     - name: "Invite and remind"

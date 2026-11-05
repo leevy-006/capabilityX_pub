@@ -9,5 +9,5 @@ test_case_batch:
     # Chat Features
     - meetings/chat/test_chat_and_layout_workflow
     - meetings/chat/test_chat_in_pmr_meeting
-    - meetings/chat/test_chat_in_webex_meeting
+    - meetings/chat/test_chat_in_capxApp_meeting
     - meetings/chat/test_chat_with_popout_and_popin

@@ -12,8 +12,8 @@ if pythonpath:
 
 from tools.MessageBot import BotMessage
 
-def send_message_to_webex(message):
+def send_message_to_capxApp(message):
     BotMessage.sendMessageToTeams(message)
 
 # message = "send, message test!"
-# send_message_to_webex(message)
+# send_message_to_capxApp(message)

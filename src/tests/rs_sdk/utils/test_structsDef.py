@@ -16,7 +16,7 @@ from core.structsDef import TestCase, TestSuite,TestCaseBatch
 # case.from_yaml_file_Relative_path(file)
 # print(case.__dict__)
 
-# path = "/Volumes/Data/Code/WebexRegressSheild/src/test_space/test_cases"
+# path = "/Volumes/Data/Code/CapxAppRegressSheild/src/test_space/test_cases"
 # for root, dirs, files in os.walk(path):
 #     for file in files:
 #         if file.endswith(".yaml"):
@@ -25,7 +25,7 @@ from core.structsDef import TestCase, TestSuite,TestCaseBatch
 #             case.from_yaml_file(file_path)
            
 
-# path = "/Volumes/Data/Code/WebexRegressSheild/src/test_space/test_suites"
+# path = "/Volumes/Data/Code/CapxAppRegressSheild/src/test_space/test_suites"
 # for root, dirs, files in os.walk(path):
 #     for file in files:
 #         if file.endswith(".yaml"):
@@ -36,7 +36,7 @@ from core.structsDef import TestCase, TestSuite,TestCaseBatch
 #             for case in suite.test_cases:
 #                 print(case.__dict__)
 
-path = "/Volumes/Data/Code/WebexRegressSheild/src/test_space/test_batch/"
+path = "/Volumes/Data/Code/CapxAppRegressSheild/src/test_space/test_batch/"
 for root, dirs, files in os.walk(path):
     for file in files:
         if file.endswith(".yaml"):

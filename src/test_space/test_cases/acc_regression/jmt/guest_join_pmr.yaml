@@ -6,7 +6,7 @@ test_case:
   continue_on_error: true
   pre_conditions: []
   steps:
-    - name: "Relaunch Webex application"
+    - name: "Relaunch CapxApp application"
       action:
         type: function
         value: relaunch_app
@@ -17,7 +17,7 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: "weiqin6.cvgbts.converged-bts@webex.com"
+        value: "weiqin6.cvgbts.converged-bts@capxApp.com"
     - name: "Direct Enter Key Press"
       action:
         type: direct_key

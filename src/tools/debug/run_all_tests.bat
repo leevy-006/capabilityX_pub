@@ -138,7 +138,7 @@ echo   📺 Screen Sharing: %SHARE_RESULT%
 
 if !FAILED_SUITES! == 0 (
     echo.
-    echo 🎉 ALL TEST SUITES PASSED! Complete Webex test execution successful.
+    echo 🎉 ALL TEST SUITES PASSED! Complete CapxApp test execution successful.
     exit /b 0
 ) else (
     echo.

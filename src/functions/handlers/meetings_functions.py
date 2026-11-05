@@ -1,5 +1,5 @@
 """
-Meeting-related functions for Webex meetings
+Meeting-related functions for CapxApp meetings
 """
 import os
 import sys
@@ -110,7 +110,7 @@ def run_test_suite_function(test_suite_name: str, platform: str = "windows"):
 
 def run_meetings_functions(test_suite_list = ['smoke']):
     """
-    Run the specified test suites for Webex meetings
+    Run the specified test suites for CapxApp meetings
     """
     suite_case_runner = SuiteCaseRunner()
     suite_case_runner.run(test_suite_list)
@@ -292,7 +292,7 @@ def run_stress_test_function(test_case_name: str, platform: str, stress_duration
             chat_setting = "on" if enable_chat_test else "off"
             
             stress_message = (
-                f"<@personEmail:awebexbot@webex.bot> join fullmode18@appletestci.webex.com "
+                f"<@personEmail:acapxAppbot@capxApp.bot> join fullmode18@appletestci.capxApp.com "
                 f"audio={audio_setting} video={video_setting} send_reactions=on "
                 f"send_chat={chat_setting} with {participant_count} ucf_api "
                 f"duration {stress_duration // 60}"

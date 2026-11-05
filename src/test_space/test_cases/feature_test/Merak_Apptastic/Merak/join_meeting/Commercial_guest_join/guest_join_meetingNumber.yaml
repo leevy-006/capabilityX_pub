@@ -1,6 +1,6 @@
 test_case:
   name: guest_join_meetingNumber
-  description: Webex app is active, click "Join a meeting", then join a meeting by a meeting number
+  description: CapxApp app is active, click "Join a meeting", then join a meeting by a meeting number
   expect_result: The guest user successfully join a meeting by meeting number.
   pre_conditions:
     - navigations/basic/uninstall_app

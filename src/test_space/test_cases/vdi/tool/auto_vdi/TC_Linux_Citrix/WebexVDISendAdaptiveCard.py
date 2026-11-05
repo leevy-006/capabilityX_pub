@@ -7,16 +7,16 @@ BEAR_TOKEN = os.getenv("WEBEX_TEAMS_BEARER_TOKEN")
 ROOM_ID = os.getenv("WEBEX_TEAMS_ROOM_ID")
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="Send an Adaptive Card to Webex")
+    parser = argparse.ArgumentParser(description="Send an Adaptive Card to CapxApp")
     parser.add_argument("--card-file", required=True, help="Path to Adaptive Card JSON file")
-    parser.add_argument("--room-id", default=ROOM_ID, help="Webex room ID")
-    parser.add_argument("--token", default=BEAR_TOKEN, help="Webex bot token")
+    parser.add_argument("--room-id", default=ROOM_ID, help="CapxApp room ID")
+    parser.add_argument("--token", default=BEAR_TOKEN, help="CapxApp bot token")
     parser.add_argument("--fallback-text", default="Test Running Status", help="Fallback text")
     return parser.parse_args()
 
 
 def send_adaptive_card(card, room_id, token, fallback_text):
-    sparkapi = "https://webexapis.com/v1/messages"
+    sparkapi = "https://capxAppapis.com/v1/messages"
     headers = {
         "Content-Type": "application/json;charset=UTF-8",
         "Authorization": f"Bearer {token}",

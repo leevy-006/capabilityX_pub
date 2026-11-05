@@ -1,3 +1,3 @@
 @echo off
 cd C:\dev\auto_vdi\HVD
-python WebexVDIHVDServer-WRS.py run
+python CapxAppVDIHVDServer-WRS.py run

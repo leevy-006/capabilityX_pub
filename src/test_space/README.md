@@ -1,6 +1,6 @@
 # Test Space - Quick Start Guide
 
-**WebexRegressShield Test Framework** provides a comprehensive test automation solution supporting three execution modes: **Test Case**, **Test Batch**, and **Test Suite**. This framework ensures both atomicity and reusability of test cases while supporting complex scenario combinations and validations.
+**CapxAppRegressShield Test Framework** provides a comprehensive test automation solution supporting three execution modes: **Test Case**, **Test Batch**, and **Test Suite**. This framework ensures both atomicity and reusability of test cases while supporting complex scenario combinations and validations.
 
 ---
 
@@ -14,7 +14,7 @@
   - [clearupAllversions (`--cleanupAllVersion`)](#clearupallversions)
   - [Customize build version to run the test case or test suite](#customize-build-version-to-run-the-test-case-or-test-suite)
   - [Auto Run on New Build (`onNewVersion`)](#auto-run-on-new-build)
-  - [Report Delivery to Webex Rooms](#report-delivery-to-webex-rooms)
+  - [Report Delivery to CapxApp Rooms](#report-delivery-to-capxApp-rooms)
 2. [Directory Structure](#section-directory-structure)
 3. [Test Execution Modes Explained](#section-test-execution-modes-explained)
 4. [Creating Test Cases](#section-creating-test-cases)
@@ -29,7 +29,7 @@
 
 ### Prerequisites
 
-Ensure you have the WebexRegressShield environment set up with Python 3.10.11 or later.
+Ensure you have the CapxAppRegressShield environment set up with Python 3.10.11 or later.
 
 ### Test Suite Mode
 
@@ -184,9 +184,9 @@ uv run python src/run_test_case_job.py --test_case "vbg_static" --version "lates
 uv run python src/run_test_case_job.py --test_batch "video_vbg_batch" --version "eft" --onNewVersion
 ```
 
-### Report Delivery to Webex Rooms
+### Report Delivery to CapxApp Rooms
 
-Test reports can be delivered to one or multiple Webex rooms, based on platform defaults, YAML config, or command-line override.
+Test reports can be delivered to one or multiple CapxApp rooms, based on platform defaults, YAML config, or command-line override.
 
 **Default rooms:**
 - Windows cases: `c0af0ac0-772f-11ef-9431-6382b932281b`
@@ -197,7 +197,7 @@ Test reports can be delivered to one or multiple Webex rooms, based on platform 
 
 ```yaml
 test_case:
-  name: Connect to Webex meeting main window (Ensure the meeting window is already open before running this case)
+  name: Connect to CapxApp meeting main window (Ensure the meeting window is already open before running this case)
   team: RegressShield
   message_room: ["76295280-183c-11f1-95e9-13602a46d1f8", "f231f590-0729-11f1-867a-0fed11fb7fb9"]
   check_points: ["Keyboard Navigation"]
@@ -497,8 +497,8 @@ check_points: ["Keyboard Navigation"]
 ## 🤝 Support
 
 - **Team**: Test Automation Team
-- **Repository**: [sqbu-github.cisco.com:binbiwan/wrs_test_space](sqbu-github.cisco.com:binbiwan/wrs_test_space)
-- **Main Project**: [sqbu-github.cisco.com:binbiwan/webex-regress-shield](sqbu-github.cisco.com:binbiwan/webex-regress-shield)
+- **Repository**: [sqbu-github.capx.com:binbiwan/wrs_test_space](sqbu-github.capx.com:binbiwan/wrs_test_space)
+- **Main Project**: [sqbu-github.capx.com:binbiwan/capxApp-regress-shield](sqbu-github.capx.com:binbiwan/capxApp-regress-shield)
 
 ---
 

@@ -1,8 +1,8 @@
 # File: test_cases/feature_test/Merak_Apptastic/Merck/join_meeting/First_time_user/no_app_converged_meeting_download_it_now_from_browsers.yaml
 test_case:
   name: no_app_converged_meeting_download_it_now_from_browsers
-  description: "Webex app is not installed, start/join a converged meeting from browser, and choose Download the Webex app."
-  expect_result: "When the Webex app is not installed, Safari opens the converged meeting link and the user can choose Download the Webex app."
+  description: "CapxApp app is not installed, start/join a converged meeting from browser, and choose Download the CapxApp app."
+  expect_result: "When the CapxApp app is not installed, Safari opens the converged meeting link and the user can choose Download the CapxApp app."
   owner: minli
   need_initialization: false
   check_points: [Keyboard Navigation, Screen Reader, Focus Ring]
@@ -27,7 +27,7 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://converged-bts.webex.com/meet/bts11"
+          site_url: "https://converged-bts.capxApp.com/meet/bts11"
           browser: "safari"
         wait_time: 20
 
@@ -39,7 +39,7 @@ test_case:
         wait_time: 2
       optional: true
 
-    - name: "Click Download the Webex app in Safari"
+    - name: "Click Download the CapxApp app in Safari"
       platforms: [mac,]
       action:
         type: function
@@ -51,7 +51,7 @@ test_case:
           wait_time: 5
       optional: true
       ai_check:
-        prompt: "Check whether the browser page is for joining the Webex meeting and the user selected 'Download the Webex app' or the download reminder popup appears. Output format: ✅Success or ❌Failed, and briefly state the reason."
+        prompt: "Check whether the browser page is for joining the CapxApp meeting and the user selected 'Download the CapxApp app' or the download reminder popup appears. Output format: ✅Success or ❌Failed, and briefly state the reason."
 
     - name: "Click Allow downloads in Safari dialog if present"
       platforms: [mac,]
@@ -65,11 +65,11 @@ test_case:
         wait_time: 3
       optional: true
 
-    - name: "Install downloaded Webex app"
+    - name: "Install downloaded CapxApp app"
       platforms: [mac,]
       action:
         type: function
-        value: install_downloaded_webex_app
+        value: install_downloaded_capxApp_app
         parameters:
           timeout: 300
           fallback_after: 20
@@ -81,7 +81,7 @@ test_case:
       platforms: [mac,]
       action:
         type: function
-        value: fill_webex_guest_name
+        value: fill_capxApp_guest_name
         parameters:
           process_name: "auto"
           guest_name: "mia"
@@ -94,7 +94,7 @@ test_case:
         type: function
         value: click_macos_button
         parameters:
-          process_name: "Webex"
+          process_name: "CapxApp"
           button_name: "Refresh captcha"
           retry: 5
         wait_time: 2
@@ -103,20 +103,20 @@ test_case:
       platforms: [mac,]
       action:
         type: function
-        value: extract_webex_guest_captcha
-        save_to: webex_guest_captcha
+        value: extract_capxApp_guest_captcha
+        save_to: capxApp_guest_captcha
         parameters:
-          screenshot_name: "webex_guest_captcha"
+          screenshot_name: "capxApp_guest_captcha"
         wait_time: 1
 
     - name: "Fill verification characters"
       platforms: [mac,]
       action:
         type: function
-        value: fill_webex_guest_captcha
+        value: fill_capxApp_guest_captcha
         parameters:
           process_name: "auto"
-          captcha: "${webex_guest_captcha}"
+          captcha: "${capxApp_guest_captcha}"
           retry: 10
         wait_time: 2
 
@@ -124,9 +124,9 @@ test_case:
       platforms: [mac,]
       action:
         type: function
-        value: click_webex_guest_next_with_captcha_retry
+        value: click_capxApp_guest_next_with_captcha_retry
         parameters:
-          process_name: "Webex"
+          process_name: "CapxApp"
           button_name: "Next"
           refresh_button_name: "Refresh captcha"
           retry: 5
@@ -136,7 +136,7 @@ test_case:
         wait_time: 5
       stop_on_ai_check_failure: true
       ai_check:
-        prompt: "Assert whether clicking Next successfully entered the Webex pre-join page shown after guest verification. Success criteria: the screenshot should show the 'Get ready to join' / pre-join page with meeting title or personal room name, camera preview area, microphone/video controls, and a 'Join meeting' button. If this page is shown, output [SUCCESS]Success. Failure criteria: still on the 'Enter your information' page, captcha validation error such as 'Incorrect characters. Try again.', Next button page, loading stuck, or any other page. If not on the pre-join page, output [FAILURE]Failed. Briefly state the reason."
+        prompt: "Assert whether clicking Next successfully entered the CapxApp pre-join page shown after guest verification. Success criteria: the screenshot should show the 'Get ready to join' / pre-join page with meeting title or personal room name, camera preview area, microphone/video controls, and a 'Join meeting' button. If this page is shown, output [SUCCESS]Success. Failure criteria: still on the 'Enter your information' page, captcha validation error such as 'Incorrect characters. Try again.', Next button page, loading stuck, or any other page. If not on the pre-join page, output [FAILURE]Failed. Briefly state the reason."
 
     - name: "Click Join meeting button"
       platforms: [mac,]
@@ -144,7 +144,7 @@ test_case:
         type: function
         value: click_macos_button
         parameters:
-          process_name: "Webex"
+          process_name: "CapxApp"
           button_name: "Join meeting"
           retry: 5
         wait_time: 5

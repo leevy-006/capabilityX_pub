@@ -11,30 +11,30 @@ from common.utils import deviceInfo
 current_os = platform.system().lower()
 if current_os == 'windows':
     LOCALAPPDATA = Path(os.environ['LOCALAPPDATA'])
-    if (LOCALAPPDATA / 'CiscoSparkLauncher' / 'version.txt').exists():
-        APP_VERSION_PATH = LOCALAPPDATA / 'CiscoSparkLauncher' / 'version.txt'
+    if (LOCALAPPDATA / 'CapxSparkLauncher' / 'version.txt').exists():
+        APP_VERSION_PATH = LOCALAPPDATA / 'CapxSparkLauncher' / 'version.txt'
     else:
-        APP_VERSION_PATH = LOCALAPPDATA / 'CiscoSparkLauncher_arm' / 'version.txt'
-    if (LOCALAPPDATA / 'CiscoSpark' / 'current_log.txt').exists():
-        APP_LOG_PATH = LOCALAPPDATA / 'CiscoSpark' / 'current_log.txt'
+        APP_VERSION_PATH = LOCALAPPDATA / 'CapxSparkLauncher_arm' / 'version.txt'
+    if (LOCALAPPDATA / 'CapxSpark' / 'current_log.txt').exists():
+        APP_LOG_PATH = LOCALAPPDATA / 'CapxSpark' / 'current_log.txt'
     else:
-        APP_LOG_PATH = LOCALAPPDATA / 'CiscoSpark' / 'logs'/ 'current_log.txt'
-    LOCAL_REPORT_PATH = LOCALAPPDATA / 'WebexRegressSheild' / 'report' / 'navigation'
+        APP_LOG_PATH = LOCALAPPDATA / 'CapxSpark' / 'logs'/ 'current_log.txt'
+    LOCAL_REPORT_PATH = LOCALAPPDATA / 'CapxAppRegressSheild' / 'report' / 'navigation'
 elif current_os == 'darwin':
     LOCALAPPDATA = Path.home() / 'Library' / 'Application Support'
-    APP_VERSION_PATH = Path('/Applications/Webex.app/Contents/Info.plist')
+    APP_VERSION_PATH = Path('/Applications/CapxApp.app/Contents/Info.plist')
 elif current_os == 'linux':
     LOCALAPPDATA = Path.home() / '.local' / 'share'
-    APP_VERSION_PATH = LOCALAPPDATA / 'WebexLauncher' / 'version.txt'
-    APP_LOG_PATH = LOCALAPPDATA / 'webex' / 'current_log.txt'
-    LOCAL_REPORT_PATH = LOCALAPPDATA / 'WebexRegressSheild' / 'report' / 'navigation'
+    APP_VERSION_PATH = LOCALAPPDATA / 'CapxAppLauncher' / 'version.txt'
+    APP_LOG_PATH = LOCALAPPDATA / 'capxApp' / 'current_log.txt'
+    LOCAL_REPORT_PATH = LOCALAPPDATA / 'CapxAppRegressSheild' / 'report' / 'navigation'
 
 project_name = Path(__file__).resolve().parents[2]
 config_path = Path(__file__).resolve().parent
 src_path = project_name / "src"
 OUTPUT_BASE_PATH = project_name.parent
 # OUTPUT_BASE_PATH = LOCALAPPDATA
-# OUTPUT_BASE_PATH = Path(tempfile.gettempdir()) / "WebexRegressShield"
+# OUTPUT_BASE_PATH = Path(tempfile.gettempdir()) / "CapxAppRegressShield"
 
 # Dynamic settings
 SETTINGS_PATH = config_path / 'settings.json'
@@ -45,7 +45,7 @@ COLOR_CONFIG_PATH = config_path / 'color_config.json'
 # openAI api key
 API_KEY_PATH = config_path / 'api_key.json'
 
-# Webex APP feature toggle configurations
+# CapxApp APP feature toggle configurations
 FEATURE_TOGGLE_CONFIG_PATH = config_path / 'features.json'
 
 # remote storage configuration

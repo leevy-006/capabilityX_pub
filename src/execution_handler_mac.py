@@ -5,7 +5,7 @@ from core.mac.RSApplication import CRSApplication
 from config.paths import SETTINGS_PATH, FEATURE_TOGGLE_CONFIG_PATH,LOG_PATH,DB_CONFIG_PATH
 from common.utils.featureToggle import FeatureToggle
 from rs_sdk.utils.control_db import ControlDB
-from tools.webexApp import appHandler
+from tools.capxAppApp import appHandler
 from core.mac import presetProcess
 from core.mac.WBXTraversalMgr import CWBXTraversalMgr
 from navigationJiraReporter_mac import CNavigationJiraReporter
@@ -22,17 +22,17 @@ import psutil
 from core.mac.GTManager import GTManager
 import os
 
-def webexInitialize():
-    appHandler.installWebex()       
+def capxAppInitialize():
+    appHandler.installCapxApp()       
  
 def runPresetProcesses():       
     if FeatureToggle.isDisabled("installer"):
-        appHandler.initWebex()
+        appHandler.initCapxApp()
     presetProcess.handleProcesses() 
 
 def Naviagtion():           
     #CWBXTraversalMgr.TraversalTheMeeting(isDeep=False)
-    CWBXTraversalMgr.TraversalTheWebex_HighLayer()
+    CWBXTraversalMgr.TraversalTheCapxApp_HighLayer()
                      
 
 def _isContinueMode():
@@ -40,13 +40,13 @@ def _isContinueMode():
     continue_mode = settings.get("continueRun")
     return continue_mode
 
-def CleanWebexData():
+def CleanCapxAppData():
      if _isContinueMode() == False:
         cmd = "rm -rf ~/Library/Logs/SparkMacDesktop/*"
         subprocess.run(cmd, shell=True)
 
-def PackageWebexLogs():
-     tar_filename = f"{LOG_PATH}/WebexLogs_{time.strftime('%Y%m%d_%H%M%S')}.tar.gz"
+def PackageCapxAppLogs():
+     tar_filename = f"{LOG_PATH}/CapxAppLogs_{time.strftime('%Y%m%d_%H%M%S')}.tar.gz"
      subprocess.run(f'tar -zcvf {tar_filename} ~/Library/Logs/SparkMacDesktop/', shell=True, check=True)
 
 def CreateNavigationDB(name = "InMeeting"):
@@ -135,7 +135,7 @@ def runPresetProcessesEx(processIDs: list):
 
 def Naviagtion_Deep_InMeeting():
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
      
     tableName = CreateNavigationDB(name = "InMeeting")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -147,13 +147,13 @@ def Naviagtion_Deep_InMeeting():
 
     #runPresetProcessesEx(processIDs=[0,1,2,3,4,5])
     CWBXTraversalMgr.TraversalTheMeeting(isDeep=True,tableName=tableName, continueMode=_isContinueMode(),productName="InMeeting")
-    CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName)
+    CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName)
     return tableName    
     
 
 def Naviagtion_Deep_Login():
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
 
     tableName = CreateNavigationDB("Login")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -162,12 +162,12 @@ def Naviagtion_Deep_Login():
     GTManager.run_by_file(gt_yaml_file , language)
     #runPresetProcessesEx(processIDs=[0,])  # Run preset processes for login
     CWBXTraversalMgr.TraversalThePreMeeting(isDeep=True,tableName=tableName,productName="Login")
-    CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName, bundleID="Cisco-Systems.Spark", windowNameReg="^Webex.*$")
+    CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName, bundleID="Capx-Systems.Spark", windowNameReg="^CapxApp.*$")
     return tableName
 
 def Naviagtion_Deep_ISPage():
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
  
     tableName = CreateNavigationDB("IsPage")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -184,12 +184,12 @@ def Naviagtion_Deep_ISPage():
     dbconnection = ConnectToDB()
     for query in sql:
         dbconnection.Execute(query)                
-    CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName)  
+    CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName)  
     return tableName
 
 def Naviagtion_Deep_Schedule():
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
 
     tableName = CreateNavigationDB("Schedule")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -209,12 +209,12 @@ def Naviagtion_Deep_Schedule():
     for query in sql:
         dbconnection.Execute(query)
 
-    CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName)
+    CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName)
     return tableName
 
 def Naviagtion_Deep_AppCore():
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
 
     tableName = CreateNavigationDB("AppCore")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -225,12 +225,12 @@ def Naviagtion_Deep_AppCore():
     #runPresetProcessesEx(processIDs=[0,7])  # Run preset processes for login
     CWBXTraversalMgr.TraversalThePreMeeting(isDeep=True,tableName=tableName,productName="AppCore")
 
-    CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName, bundleID="Cisco-Systems.Spark", windowNameReg="^Webex.*$")
+    CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName, bundleID="Capx-Systems.Spark", windowNameReg="^CapxApp.*$")
     return tableName
 
 def Naviagtion_Deep_AIAssistant():
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
  
     tableName = CreateNavigationDB("AIAssistant")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -239,12 +239,12 @@ def Naviagtion_Deep_AIAssistant():
     GTManager.run_by_file(gt_yaml_file , language)
 
     CWBXTraversalMgr.TraversalThePreMeeting(isDeep=True,tableName=tableName,productName="AIAssistant")           
-    CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName)  
+    CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName)  
     return tableName
 
 def Naviagtion_Deep_Settings():
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
  
     tableName = CreateNavigationDB("Settings")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -253,7 +253,7 @@ def Naviagtion_Deep_Settings():
     GTManager.run_by_file(gt_yaml_file , language)
 
     CWBXTraversalMgr.TraversalThePreMeeting(isDeep=True,tableName=tableName,productName="Settings")           
-    CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName)  
+    CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName)  
     return tableName
 
 def CallToAnswerTheCall():
@@ -291,7 +291,7 @@ def Naviagtion_Deep_Calling():
     InitCall()
 
     if FeatureToggle.isEnabled("installer"):
-        webexInitialize()   
+        capxAppInitialize()   
 
     tableName = CreateNavigationDB("Calling")
     settings = DynamicConfig(SETTINGS_PATH)
@@ -307,7 +307,7 @@ def Naviagtion_Deep_Calling():
         raise Exception("Failed to answer the call via API")
     
     CWBXTraversalMgr.TraversalThePreMeeting(isDeep=True,tableName=tableName,productName="Calling")
-    app = CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName, bundleID="Cisco-Systems.Spark", windowNameReg="^(?!Webex).*$")
+    app = CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName, bundleID="Capx-Systems.Spark", windowNameReg="^(?!CapxApp).*$")
     config = CRSSikipMgr.ReadConfig()
     CWBXTraversalMgr.FindControlByNameAndPress(name=config["specialNames"]["EndCall"], app=app)
     return tableName
@@ -329,7 +329,7 @@ def GT_MetaData_Main():
     # converter.convert()
 
 def Test(): 
-    #path = "/Volumes/Data/Code/WebexRegressSheild/"
+    #path = "/Volumes/Data/Code/CapxAppRegressSheild/"
     # for root, dirs, files in os.walk(path):
     #     for file in files:
     #         if root.find(".git") != -1:
@@ -338,7 +338,7 @@ def Test():
     #         print(full_path)
     #StartupInitializer()
     # if FeatureToggle.isEnabled("installer"):
-    #     webexInitialize()     
+    #     capxAppInitialize()     
 
     #tableName = "navigation_mac_deep_DailyRun_en_US"
     #tableName = "navigation_mac_deep_DailyRun_zh_CN"
@@ -349,10 +349,10 @@ def Test():
     CWBXTraversalMgr.TestFocusedUI()
     
                       
-    #CWBXTraversalMgr.TraversalTheWebex_Deep(tableName=tableName)     
+    #CWBXTraversalMgr.TraversalTheCapxApp_Deep(tableName=tableName)     
 
 def Main():
-    LOGGER_INFO("Webex Regress Shield Execution Handler Started")
+    LOGGER_INFO("CapxApp Regress Shield Execution Handler Started")
 
     addrs = psutil.net_if_addrs()
     for interface, info in addrs.items():
@@ -361,7 +361,7 @@ def Main():
                 LOGGER_INFO(f"{interface}'s IP address is: {snic.address}")
 
     StartupInitializer()
-    CleanWebexData()
+    CleanCapxAppData()
     FeatureToggle.loadFromFile(FEATURE_TOGGLE_CONFIG_PATH)
     settings = DynamicConfig(SETTINGS_PATH)
     workflow = settings.get("workflow")
@@ -390,12 +390,12 @@ def Main():
             tableName = Naviagtion_Deep_AIAssistant()
         else:
             pass
-        PackageWebexLogs()
+        PackageCapxAppLogs()
         if tableName:
             accData.getControlInfo(tableName)
     else:
         if FeatureToggle.isEnabled("installer"):
-            webexInitialize()   
+            capxAppInitialize()   
         
         GT_MetaData_Main()
         test_case = str(settings.get("test_case"))
@@ -423,14 +423,14 @@ def Main():
 
     from common.finalizer import output_runner
     output_runner.build_output()
-    LOGGER_INFO("Webex Regress Shield Execution Handler Finished!")
+    LOGGER_INFO("CapxApp Regress Shield Execution Handler Finished!")
 
 def GTTest():
         # StartupInitializer()
-        # CleanWebexData()
+        # CleanCapxAppData()
     settings = DynamicConfig(SETTINGS_PATH)
     language = str(settings.get("language"))    
-    yamlPath = "/Volumes/Data/Code/WebexRegressSheild/src/test_space/test_cases/"
+    yamlPath = "/Volumes/Data/Code/CapxAppRegressSheild/src/test_space/test_cases/"
     yamlfiles = ["navigations/basic/sign_in.yaml",
                  "navigations/basic/quit_app.yaml",
                  "navigations/basic/sign_out.yaml",
@@ -443,7 +443,7 @@ def GTTest():
     file = "meetings/actions/end_meeting.yaml"
     file = "meetings/video/vbg_dark.yaml"
     file = "meetings/video/vbg_static.yaml"
-    # yamlPath = "/Volumes/Data/Code/WebexRegressSheild/src/test_space/test_suites/"
+    # yamlPath = "/Volumes/Data/Code/CapxAppRegressSheild/src/test_space/test_suites/"
     # file = "video_vbg.yaml"
     file = "navigations/navigation_sign_in.yaml"
     file = "navigations/navigation_app_core.yaml"
@@ -500,7 +500,7 @@ def GTTest():
     file = "meetings/share/test_screen_sharing_complete.yaml"
     file = "meetings/video/vbg_dark.yaml"
 
-    # yamlPath = "/Volumes/Data/Code/WebexRegressSheild/src/test_space/test_batches/"
+    # yamlPath = "/Volumes/Data/Code/CapxAppRegressSheild/src/test_space/test_batches/"
     # file = "promote_blue_channel.yaml"   
     GTManager.run_by_file(yamlPath + file, language)
     #GTManager.run_all_test_suites(language,None)

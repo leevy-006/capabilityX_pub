@@ -32,10 +32,10 @@ src/
 │   │   ├── functions_manager.py       # Function management tool
 │   │   ├── ui_controls/               # UI control utility functions
 │   │   │   └── window_control.py      # Window control utilities
-│   │   └── webex_bot/
+│   │   └── capxApp_bot/
 │   │       └── send_message.py        # Concrete function implementation
 │   └── test_cases/sample/
-│       ├── sample05.yaml              # Webex bot test case
+│       ├── sample05.yaml              # CapxApp bot test case
 │       └── sample06.yaml              # UI control test case
 └── final_test.py                      # Test script
 ```
@@ -47,10 +47,10 @@ src/
 ```json
 [
     {
-        "name": "send_message_to_webex",
-        "description": "Send message to Webex teams using bot",
-        "module_path": "test_space.test_functions.webex_bot.send_message",
-        "function_name": "send_message_to_webex",
+        "name": "send_message_to_capxApp",
+        "description": "Send message to CapxApp teams using bot",
+        "module_path": "test_space.test_functions.capxApp_bot.send_message",
+        "function_name": "send_message_to_capxApp",
         "parameters": {
             "type": "object",
             "properties": {
@@ -73,7 +73,7 @@ steps:
   - name: "test send message"
     action:
       type: function
-      value: send_message_to_webex
+      value: send_message_to_capxApp
       parameters:
         message: "Custom test message"
     expect_state: ""
@@ -177,7 +177,7 @@ You can extend parameter validation functionality in the `FunctionLoader`.
 
 ### Complete Function Addition Example
 
-1. **Create Function File** (`test_space/test_functions/webex_bot/new_function.py`):
+1. **Create Function File** (`test_space/test_functions/capxApp_bot/new_function.py`):
 
 ```python
 def my_new_function(param1, param2="default_value"):
@@ -191,7 +191,7 @@ def my_new_function(param1, param2="default_value"):
 {
     "name": "my_new_function",
     "description": "My new test function",
-    "module_path": "test_space.test_functions.webex_bot.new_function",
+    "module_path": "test_space.test_functions.capxApp_bot.new_function",
     "function_name": "my_new_function",
     "parameters": {
         "type": "object",
@@ -271,12 +271,12 @@ steps:
 - **run_test_case_api** - Execute test cases via API
 - **get_functions_api** - Get available functions  
 - **health_check_api** - API health check
-- **start_meeting_api** - Start Webex meetings
+- **start_meeting_api** - Start CapxApp meetings
 
 ### External APIs  
-- **webex_login_api** - Webex OAuth login
-- **webex_create_space_api** - Create Webex spaces
-- **webex_send_message_api** - Send messages to Webex
+- **capxApp_login_api** - CapxApp OAuth login
+- **capxApp_create_space_api** - Create CapxApp spaces
+- **capxApp_send_message_api** - Send messages to CapxApp
 
 ### Utility APIs
 - **custom_api_call** - Flexible API call template

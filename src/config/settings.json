@@ -12,7 +12,7 @@
         "notResetDB": false,
         "downloadonly": false,
         "continueRun": false,
-        "bundleID": "Cisco-Systems.Spark"
+        "bundleID": "Capx-Systems.Spark"
     },
     "openai": false,
     "jira": false,
@@ -33,6 +33,6 @@
     "appVersion": "46.7.0.34928",
     "fileName": "",
     "macOSnavigationTableName": "`RegressShield_Navigation_Mac_Deep_46.6`.`en_US_Login`",
-    "bundleID": "Cisco-Systems.Spark",
+    "bundleID": "Capx-Systems.Spark",
     "onNewVersion": false
 }

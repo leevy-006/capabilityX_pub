@@ -16,7 +16,7 @@ test_case:
         type: function
         value: get_all_saved_correlation_ids_join_results
         parameters:
-          columns: ["outcome", "resultName", "identifiers_webexSiteName", "failureType"]
+          columns: ["outcome", "resultName", "identifiers_capxAppSiteName", "failureType"]
         save_to: all_saved_correlation_id_results
 
     - name: "check_all_saved_pre_join_and_join_results"

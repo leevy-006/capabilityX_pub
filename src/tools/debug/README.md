@@ -1,6 +1,6 @@
 # Debug Tools - Remote Stress Test Guide
 
-This folder contains tools for remotely triggering Webex stress tests via a simple web interface.
+This folder contains tools for remotely triggering CapxApp stress tests via a simple web interface.
 
 ## 🚀 Quick Start (Recommended Method)
 
@@ -10,7 +10,7 @@ On the machine where you want to run the stress test:
 
 ```bash
 # Navigate to the project root
-cd D:\code\wrs\webex-regress-shield
+cd D:\code\wrs\capxApp-regress-shield
 
 # Activate virtual environment
 .venv\Scripts\activate
@@ -80,7 +80,7 @@ The web interface triggers a complete test workflow:
 2. **🔍 Screen Reader Analysis**: AI accessibility analysis (if enabled)
 3. **📈 Performance Analysis**: System performance metrics (if enabled)  
 4. **🎯 Focus Ring Detection**: UI focus indicator validation
-5. **☁️ Result Upload**: Uploads results to wrs.qa.webex.com
+5. **☁️ Result Upload**: Uploads results to wrs.qa.capxApp.com
 6. **📢 Notification**: Sends notification with test summary
 
 ## 📁 Files in This Directory
@@ -144,13 +144,13 @@ Write-Host "Test URL: $($response.result_url)"
 - **Wrong IP**: Use `ipconfig` (Windows) or `ifconfig` (Mac/Linux) to find correct IP
 
 ### Test Execution Issues
-- **Webex not installed**: Ensure Webex is installed on target machine
+- **CapxApp not installed**: Ensure CapxApp is installed on target machine
 - **Account issues**: Check credentials in `src/config/account.json`
 - **Network problems**: Verify target machine has internet access
 
 ### Results Not Uploading
 - **Upload disabled**: Check feature toggles in project settings
-- **Network access**: Verify target machine can reach wrs.qa.webex.com
+- **Network access**: Verify target machine can reach wrs.qa.capxApp.com
 - **Check logs**: Review logs in `src/logs/` on target machine
 
 ## 📝 Summary

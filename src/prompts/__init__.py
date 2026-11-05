@@ -1,4 +1,4 @@
-"""Prompts module for Webex Regress Shield."""
+"""Prompts module for CapxApp Regress Shield."""
 
 from .color_contrast_prompt import COLOR_CONTRAST_ANALYSIS_PROMPT
 

@@ -3,8 +3,8 @@ test_case:
   team: Sharing
   owner: jiaxiwan
   account: rtuser030
-  description: User accesses clean mode option to hide Webex controls and panels during screen sharing.
-  expect_result: Clean mode successfully hides Webex controls and panels, and can recover from clean mode properly.
+  description: User accesses clean mode option to hide CapxApp controls and panels during screen sharing.
+  expect_result: Clean mode successfully hides CapxApp controls and panels, and can recover from clean mode properly.
   pre_conditions:
     - navigations/basic/re-install_app
     - navigations/basic/sign_in
@@ -16,7 +16,7 @@ test_case:
         type: key
         value: default
       expect_state: ""
-    - name: "Hide Webex controls and panels"
+    - name: "Hide CapxApp controls and panels"
       action:
         type: key
         value: default
@@ -30,7 +30,7 @@ test_case:
       ai_check:
         image_name: "cleanmode_fullscreen"
         source: "fullscreen"
-        prompt: "Analyze the full screenshot. check the orange control bar isn't displayed on the top and one dialog of 'how to show webex control panel again' shows on top right corner. Output format: ✅Success or ❌Failed. Reasoning: <short explanation>"
+        prompt: "Analyze the full screenshot. check the orange control bar isn't displayed on the top and one dialog of 'how to show capxApp control panel again' shows on top right corner. Output format: ✅Success or ❌Failed. Reasoning: <short explanation>"
     - name: "Direct Escape Key Press"
       action:
         type: direct_key
@@ -41,7 +41,7 @@ test_case:
         type: direct_key
         value: enter
       expect_state: ""
-    - name: "Hide Webex controls and panels"
+    - name: "Hide CapxApp controls and panels"
       action:
         type: key
         value: default

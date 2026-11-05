@@ -1,4 +1,4 @@
-# WebexRegressShield - Project Overview for Claude AI
+# CapxAppRegressShield - Project Overview for Claude AI
 
 ## Table of Contents
 1. [Project Summary](#project-summary)
@@ -19,7 +19,7 @@
 
 ## Project Summary
 
-**WebexRegressShield** is an advanced automated testing framework specifically designed for Webex applications. It focuses on accessibility testing, performance monitoring, and comprehensive UI automation with screen reader compatibility validation.
+**CapxAppRegressShield** is an advanced automated testing framework specifically designed for CapxApp applications. It focuses on accessibility testing, performance monitoring, and comprehensive UI automation with screen reader compatibility validation.
 
 ## Architecture Overview
 
@@ -39,7 +39,7 @@
 ## Project Structure
 
 ```
-WebexRegressSheild/
+CapxAppRegressSheild/
 ├── src/
 │   ├── core/                     # Core automation engine
 │   │   ├── windows/              # Windows-specific automation
@@ -906,7 +906,7 @@ Structured data classes for type safety:
 ## Integration Points
 
 ### External Systems
-- **Webex Application**: Primary testing target
+- **CapxApp Application**: Primary testing target
 - **Screen Readers**: NVDA, JAWS compatibility testing
 - **CI/CD**: Jenkins integration for automated testing
 - **JIRA**: Bug reporting and tracking integration

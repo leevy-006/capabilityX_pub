@@ -1,6 +1,6 @@
 test_case:
   name: guest_join_from_browser_metrics
-  description: "Verify that a guest user can join a meeting from browser (Webex app installed but not running), and validate meeting join metrics from Call Analyzer."
+  description: "Verify that a guest user can join a meeting from browser (CapxApp app installed but not running), and validate meeting join metrics from Call Analyzer."
   expect_result: The guest user successfully joins the meeting from browser and CA metrics show successful join result.
   account: allianz8
   owner: minl5
@@ -12,8 +12,8 @@ test_case:
     - navigations/basic/agree
 
   steps:
-    # --- Close Webex client ---
-    - name: "Close Webex client"
+    # --- Close CapxApp client ---
+    - name: "Close CapxApp client"
       action:
         type: shortcut
         value: "Quit"
@@ -25,10 +25,10 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://cisco.webex.com/meet/minl5"
+          site_url: "https://capx.capxApp.com/meet/minl5"
         wait_time: 5
 
-        # --- Handle browser dialog to open Webex ---
+        # --- Handle browser dialog to open CapxApp ---
     - name: "Open"
       action:
         type: key
@@ -36,11 +36,11 @@ test_case:
         wait_time: 5
       optional: true
 
-    # --- Switch focus to Webex desktop app ---
-    - name: "Connect to Webex app window"
+    # --- Switch focus to CapxApp desktop app ---
+    - name: "Connect to CapxApp app window"
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
         parameters:
           ctrl_id: "MainWindow"
         wait_time: 8
@@ -83,7 +83,7 @@ test_case:
         type: function
         value: get_meeting_join_result
         parameters:
-          columns: ["outcome", "resultName", "identifiers_webexSiteName", "failureType"]
+          columns: ["outcome", "resultName", "identifiers_capxAppSiteName", "failureType"]
         save_to: pre_join_result
       ai_check:
         prompt: "analyze the ${pre_join_result}. Only check the record where resultName='pre.join.result': outcome must be 'success'. Output format: ✅Success or ❌Failed, and briefly state which check failed if any."

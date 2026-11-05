@@ -141,7 +141,7 @@ Depth 2: " Sign in"                            (1 control)
 Depth 4: " Sign In "                           (1 control - BASE test case)
 Depth 5: " Schedule a meeting"                 (23 controls)
          " More options for scheduling..."
-         " Start a Webex meeting"
+         " Start a CapxApp meeting"
          etc.
 Depth 7+: "Start meeting"                      (with slicing, uses sign_in as pre-condition)
 ```
@@ -403,7 +403,7 @@ Level 1-4: No slicing (complete paths)
 Level 5-7: Slice at depth 4
   ├── Level 5 (2.1.1.2.2): schedule_meeting
   │   └── pre_condition: sign_in_to_app (depth 4)
-  ├── Level 6 (2.1.1.2.30): start_webex_meeting
+  ├── Level 6 (2.1.1.2.30): start_capxApp_meeting
   │   └── pre_condition: sign_in_to_app (depth 4)
   
 Level 8+: Slice at depth 7
@@ -499,7 +499,7 @@ test_case:
   sliced_hierarchical_level: "30.3.1"
 
   steps:
-    - name: " Start a Webex meeting"
+    - name: " Start a CapxApp meeting"
       action:
         type: key
         value: default
@@ -725,8 +725,8 @@ src/test_space/test_cases/navigations/preconditions/
 │   ├── messaging_menu_item_1_unread_messages_1_of_8_to_activate_press_spacebar.yaml
 │   ├── more_actions_menu_item_collapsed_submenu_8_of_8_to_activate_press_spacebar.yaml
 │   ├── more_options_for_scheduling_a_meeting.yaml
-│   ├── more_options_for_starting_a_webex_meeting.yaml
-│   ├── open_cisco_ai_assistant_panel_alt_i.yaml
+│   ├── more_options_for_starting_a_capxApp_meeting.yaml
+│   ├── open_capx_ai_assistant_panel_alt_i.yaml
 │   ├── primary_navigation_menu_messaging_menu_item_1_unread_messages_1_of_8_to_activate_press_spacebar.yaml
 │   ├── profile_and_preferences.yaml
 │   ├── schedule_a_meeting.yaml
@@ -734,7 +734,7 @@ src/test_space/test_cases/navigations/preconditions/
 │   ├── set_a_status.yaml
 │   ├── settings.yaml
 │   ├── start_a_conversation_call_or_meet.yaml
-│   ├── start_a_webex_meeting.yaml
+│   ├── start_a_capxApp_meeting.yaml
 │   ├── start_meeting.yaml
 │   ├── teams_menu_item_7_of_8_to_activate_press_spacebar.yaml
 │   ├── vidcast_menu_item_6_of_8_to_activate_press_spacebar.yaml
@@ -744,7 +744,7 @@ src/test_space/test_cases/navigations/preconditions/
     ├── audio_settings_menu_item_1_of_1.yaml
     ├── change_sharing_settings.yaml
     ├── change_virtual_background_menu_item_1_of_2.yaml
-    ├── cisco_video_system_move_meeting_to_a_video_device_menu_item_1_of_1.yaml
+    ├── capx_video_system_move_meeting_to_a_video_device_menu_item_1_of_1.yaml
     ├── closed_captions.yaml
     ├── closed_captions_more_options.yaml
     ├── enable_breakout_sessions_toggle_button_off_5_of_10.yaml
@@ -786,14 +786,14 @@ Base Test Case (depth 4):
   
 Intermediate Test Cases (depth 5-7):
   hierarchical_level: "2.1.1.2.30"
-  name: start_webex_meeting
+  name: start_capxApp_meeting
   pre_conditions: [sign_in_to_app]  ← References depth 4
-  steps: [Start Webex meeting]  (1 step instead of 6)
+  steps: [Start CapxApp meeting]  (1 step instead of 6)
   
 Deep Test Cases (depth 8+):
   hierarchical_level: "2.1.1.2.30.3.1"
   name: start_meeting
-  pre_conditions: [start_webex_meeting]  ← References depth 7
+  pre_conditions: [start_capxApp_meeting]  ← References depth 7
   steps: [Accept, Start meeting]  (2 steps instead of 8)
 ```
 
@@ -810,7 +810,7 @@ Deep Test Cases (depth 8+):
     "Email address",     // Level 2.1
     " Next",             // Level 2.1.1
     " Sign In ",         // Level 2.1.1.2 ← SLICE POINT 1 (depth 4)
-    " Start a Webex meeting",  // Level 2.1.1.2.30
+    " Start a CapxApp meeting",  // Level 2.1.1.2.30
     " Accept",           // Level 2.1.1.2.30.3 ← SLICE POINT 2 (depth 7)
     "Start meeting"      // Level 2.1.1.2.30.3.1
   ]
@@ -857,7 +857,7 @@ test_case:
     - name: " Next"
     - name: "Welcome bts_tony2@mailinator.com Password"
     - name: " Sign In "
-    - name: " Start a Webex meeting"
+    - name: " Start a CapxApp meeting"
     - name: " Accept"
     - name: "Start meeting"
 ```
@@ -882,7 +882,7 @@ test_case:
   
   # Only business logic steps
   steps:
-    - name: " Start a Webex meeting"
+    - name: " Start a CapxApp meeting"
       action:
         type: key
         value: default
@@ -948,7 +948,7 @@ Visual Dependency Tree:
 
 sign_in (2.1.1.2)                    ← Base (5 steps)
 ├── schedule_meeting (2.1.1.2.2)     ← +1 step = 6 total (or 1 with slicing)
-├── start_webex_meeting (2.1.1.2.30) ← +1 step = 6 total (or 1 with slicing)
+├── start_capxApp_meeting (2.1.1.2.30) ← +1 step = 6 total (or 1 with slicing)
 │   └── accept_meeting (2.1.1.2.30.3) ← +1 step = 7 total (or 1 with slicing)
 │       └── start_meeting (2.1.1.2.30.3.1) ← +1 step = 8 total (or 1 with slicing)
 └── profile (2.1.1.2.50)             ← +1 step = 6 total (or 1 with slicing)

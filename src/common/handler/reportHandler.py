@@ -13,7 +13,7 @@ def _generateNavigationReport(settings):
     qtVersion = settings.get('installOptions', 'qtversion')
     
     report_file_path = os.path.expandvars(
-        os.path.join('%LOCALAPPDATA%', 'WebexRegressSheild', 'report', 'navigation', f'acc-navigation-report-QT{qtVersion}-{appVersion}.md')
+        os.path.join('%LOCALAPPDATA%', 'CapxAppRegressSheild', 'report', 'navigation', f'acc-navigation-report-QT{qtVersion}-{appVersion}.md')
     )
     navigation_report_file_path = fileHandler.getFilePath(report_file_path)
 

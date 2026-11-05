@@ -1,6 +1,6 @@
 {
     "accountExpiration": 62,
-    "scope": "webexsquare:admin",
+    "scope": "capxAppsquare:admin",
     "expires_in": 64799,
     "token_type": "Bearer",
     "refresh_token": "NjViZjZhYzMtZmRlYS00OWRmLTgxYjItNDRjMzYwYjIxOGNkNDk5Y2Y1ZmItZTA2_A52D_9e2b500c-4899-4d00-b663-2d84c6901fc4",

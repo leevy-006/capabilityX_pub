@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide provides comprehensive instructions for creating test cases in the WebexRegressShield framework. It covers how to build test case workflows, reuse existing test cases, and configure test steps with various verification options.
+This guide provides comprehensive instructions for creating test cases in the CapxAppRegressShield framework. It covers how to build test case workflows, reuse existing test cases, and configure test steps with various verification options.
 
 **Version:** 1.0  
 **Last Updated:** January 19, 2026
@@ -586,7 +586,7 @@ You can either directly write the input content in the `value` field, or pass pa
 ```yaml
 action:
   type: input
-  value: "test@webex.com"
+  value: "test@capxApp.com"
 ```
 
 **Example with parameter:**
@@ -622,7 +622,7 @@ Used for complex operations that require custom functions (e.g., opening a brows
       "site_url": {
         "type": "string",
         "description": "URL to navigate to",
-        "default": "https://web.webex.com"
+        "default": "https://web.capxApp.com"
       }
     },
     "required": []
@@ -637,7 +637,7 @@ action:
   type: function
   value: open_browser
   parameters:
-    site_url: "https://web.webex.com"
+    site_url: "https://web.capxApp.com"
 ```
 
 
@@ -1492,7 +1492,7 @@ steps:
       type: function
       value: get_meeting_join_result
       parameters:
-        columns: ["outcome", "mediaOutcome", "resultName", "identifiers_webexSiteName"]
+        columns: ["outcome", "mediaOutcome", "resultName", "identifiers_capxAppSiteName"]
       save_to: result
     ai_check:
       prompt: "Analyze the result parameter and verify: 1) outcome should be 'success', 2) resultName should be 'pre.join.result'. Output format: ✅Success or ❌Failed. Reasoning: <short explanation>"
@@ -1539,11 +1539,11 @@ Inspect.exe is a built-in Windows accessibility inspection tool that helps you i
    - Open `inspect.exe` 
 
 3. **Launch Your Application:**
-   - Start the application you want to test (e.g., Webex app)
+   - Start the application you want to test (e.g., CapxApp app)
    - Navigate to the screen containing the control you want to inspect
 
 4. **Inspect the Control Using Keyboard:**
-   - **Focus is on webex app** 
+   - **Focus is on capxApp app** 
    - **Press `Tab`** to move focus to the target control in your application
    - Inspect.exe will automatically highlight and display the focused control's properties
    - The tree view on the left shows the control hierarchy
@@ -1584,7 +1584,7 @@ src/tests/sk_sdk/utils/test_event_listener_sample.py
 1. **Run file: src/tests/sk_sdk/utils/test_event_listener_sample.py:**
 
 2. **Launch Your Application:**
-   - Start the application you want to test (e.g., Webex app)
+   - Start the application you want to test (e.g., CapxApp app)
    - Keep the terminal window visible to see the log output
 
 3. **Navigate Using Keyboard:**
@@ -1619,7 +1619,7 @@ Accessibility Inspector is part of Xcode's developer tools for inspecting macOS 
      ```
 
 2. **Launch Your Application:**
-   - Start the application you want to test (e.g., Webex app)
+   - Start the application you want to test (e.g., CapxApp app)
    - Navigate to the screen with the target control
 
 3. **Target the Control:**
@@ -1728,7 +1728,7 @@ python src/run_test_case_job.py --test_case acc_regression/meetings/video/vbg_st
 
 For questions or issues:
 - **Team**: Test Automation Team
-- **Repository**: sqbu-github.cisco.com:binbiwan/wrs_test_space
+- **Repository**: sqbu-github.capx.com:binbiwan/wrs_test_space
 - **Documentation**: `src/test_space/`
 
 ---

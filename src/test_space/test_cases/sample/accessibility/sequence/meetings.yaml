@@ -23,15 +23,15 @@ test_case:
       action:
         type: key
         value: tab
-      expect_state: "Start a Webex meeting"
+      expect_state: "Start a CapxApp meeting"
     
-    - name: "Start a Webex meeting"
+    - name: "Start a CapxApp meeting"
       action:
         type: key
         value: tab
-      expect_state: "More options for starting a Webex meeting"
+      expect_state: "More options for starting a CapxApp meeting"
     
-    - name: "More options for starting a Webex meeting"
+    - name: "More options for starting a CapxApp meeting"
       action:
         type: key
         value: tab
@@ -135,9 +135,9 @@ test_case:
       action:
         type: key
         value: tab
-      expect_state: "Open Cisco AI Assistant panel (Alt + I)"
+      expect_state: "Open Capx AI Assistant panel (Alt + I)"
     
-    - name: "Open Cisco AI Assistant panel (Alt + I)"
+    - name: "Open Capx AI Assistant panel (Alt + I)"
       action:
         type: key
         value: tab
@@ -196,9 +196,9 @@ test_case:
       action:
         type: key
         value: shift+tab
-      expect_state: "Open Cisco AI Assistant panel (Alt + I)"
+      expect_state: "Open Capx AI Assistant panel (Alt + I)"
     
-    - name: "Open Cisco AI Assistant panel (Alt + I)"
+    - name: "Open Capx AI Assistant panel (Alt + I)"
       action:
         type: key
         value: shift+tab
@@ -300,15 +300,15 @@ test_case:
       action:
         type: key
         value: shift+tab
-      expect_state: "More options for starting a Webex meeting"
+      expect_state: "More options for starting a CapxApp meeting"
     
-    - name: "More options for starting a Webex meeting"
+    - name: "More options for starting a CapxApp meeting"
       action:
         type: key
         value: shift+tab
-      expect_state: "Start a Webex meeting"
+      expect_state: "Start a CapxApp meeting"
     
-    - name: "Start a Webex meeting"
+    - name: "Start a CapxApp meeting"
       action:
         type: key
         value: shift+tab

@@ -43,7 +43,7 @@ class MarkdownToDataframe(object):
     
 
 if __name__ == "__main__":
-    fullPath = "/Volumes/Data/Code/WebexRegressSheild/src/report/gpt-WCAG/WCAG_Screen_Reader_overall_report.md"
+    fullPath = "/Volumes/Data/Code/CapxAppRegressSheild/src/report/gpt-WCAG/WCAG_Screen_Reader_overall_report.md"
     df = MarkdownToDataframe.MarkdownToDataframe(fullPath)
     print(df.shape)
     df = df[df["Compliance"].str.contains('Non-compliant')]

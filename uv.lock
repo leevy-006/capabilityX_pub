@@ -1634,7 +1634,7 @@ wheels = [
 ]
 
 [[package]]
-name = "webex-regress-shield"
+name = "capxApp-regress-shield"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

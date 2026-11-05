@@ -1,9 +1,9 @@
 @echo off
 
-REM Add firewall rule to allow Webex traffic
-netsh advfirewall firewall add rule name="Webex" dir=in action=allow program="C:\program files\cisco spark\ciscocollabhost.exe" enable=yes profile=any
+REM Add firewall rule to allow CapxApp traffic
+netsh advfirewall firewall add rule name="CapxApp" dir=in action=allow program="C:\program files\capx spark\capxcollabhost.exe" enable=yes profile=any
 
-cd C:\dev\webex-regress-shield
+cd C:\dev\capxApp-regress-shield
 
 REM Timeout is 3600s
 set "TIMEOUT_MS=3600000"

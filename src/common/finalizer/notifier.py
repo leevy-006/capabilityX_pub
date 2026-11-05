@@ -29,7 +29,7 @@ def notify_messageBot(report_url: str, owner: Optional[str]=None, execution_resu
     if execution_result:
         lines.append(f"- **Execution Result:** {execution_result}")
     if jira_open_count is not None:
-        jira_url = "https://jira-eng-gpk2.cisco.com/jira/issues/?filter=97032&jql=(labels%20in%20(WebexRegressSheild)%20or%20%22Epic%20Link%22%20%3D%20SPARK-559755)%20and%20status%20in%20(%22In%20Progress%22%2C%20New%2C%20Backlog%2C%20Ready)"
+        jira_url = "https://jira-eng-gpk2.capx.com/jira/issues/?filter=97032&jql=(labels%20in%20(CapxAppRegressSheild)%20or%20%22Epic%20Link%22%20%3D%20SPARK-559755)%20and%20status%20in%20(%22In%20Progress%22%2C%20New%2C%20Backlog%2C%20Ready)"
         lines.append(f"- **Jira:** [{jira_open_count} Open Issues]({jira_url})")
     elif owner:  # Fallback to owner if jira_open_count not provided
         lines.append(f"- **Owner:** {owner}")
@@ -148,7 +148,7 @@ def notify_messageBot_card(report_url: str, execution_result: Optional[str]=None
             {
                 "type": "Action.OpenUrl",
                 "title": "Go to WRS Platform",
-                "url": "https://wrs.qa.webex.com/",
+                "url": "https://wrs.qa.capxApp.com/",
                 "style": "positive"
             }
         ]
@@ -156,7 +156,7 @@ def notify_messageBot_card(report_url: str, execution_result: Optional[str]=None
     
     # Add Jira button if jira_open_count is provided
     # if jira_open_count is not None:
-    #     jira_url = "https://jira-eng-gpk2.cisco.com/jira/issues/?filter=97032&jql=(labels%20in%20(WebexRegressSheild)%20or%20%22Epic%20Link%22%20%3D%20SPARK-559755)%20and%20status%20in%20(%22In%20Progress%22%2C%20New%2C%20Backlog%2C%20Ready)"
+    #     jira_url = "https://jira-eng-gpk2.capx.com/jira/issues/?filter=97032&jql=(labels%20in%20(CapxAppRegressSheild)%20or%20%22Epic%20Link%22%20%3D%20SPARK-559755)%20and%20status%20in%20(%22In%20Progress%22%2C%20New%2C%20Backlog%2C%20Ready)"
     #     # Insert Jira button in the middle position
     #     card_content["actions"].insert(1, {
     #         "type": "Action.OpenUrl",

@@ -127,9 +127,9 @@
       "keywords": ["set a status", "set status"]
     },
     {
-      "path": "navigations/preconditions/app_core/open_cisco_ai_assistant_panel_alt_i",
+      "path": "navigations/preconditions/app_core/open_capx_ai_assistant_panel_alt_i",
       "area": null,
-      "keywords": ["open ai assistant", "open cisco ai assistant", "ai assistant panel alt i"]
+      "keywords": ["open ai assistant", "open capx ai assistant", "ai assistant panel alt i"]
     },
     {
       "path": "navigations/preconditions/app_core/connect_to_a_device",
@@ -137,9 +137,9 @@
       "keywords": ["connect to a device", "connect device"]
     },
     {
-      "path": "navigations/preconditions/app_core/join_a_meeting_webex",
+      "path": "navigations/preconditions/app_core/join_a_meeting_capxApp",
       "area": null,
-      "keywords": ["join a meeting webex", "join webex meeting"]
+      "keywords": ["join a meeting capxApp", "join capxApp meeting"]
     },
     {
       "path": "navigations/preconditions/app_core/teams_menu_item",
@@ -152,9 +152,9 @@
       "keywords": ["whiteboards menu", "whiteboard tab"]
     },
     {
-      "path": "navigations/preconditions/app_core/start_a_webex_meeting",
+      "path": "navigations/preconditions/app_core/start_a_capxApp_meeting",
       "area": null,
-      "keywords": ["start a webex meeting"]
+      "keywords": ["start a capxApp meeting"]
     },
     {
       "path": "navigations/preconditions/app_core/start_a_conversation_call_or_meet",
@@ -172,7 +172,7 @@
       "keywords": ["more options for scheduling", "scheduling more options"]
     },
     {
-      "path": "navigations/preconditions/app_core/more_options_for_starting_a_webex_meeting",
+      "path": "navigations/preconditions/app_core/more_options_for_starting_a_capxApp_meeting",
       "area": null,
       "keywords": ["more options for starting meeting", "starting meeting more options"]
     },

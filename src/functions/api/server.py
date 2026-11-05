@@ -99,8 +99,8 @@ def heartbeat_loop():
 def create_app() -> FastAPI:
     """Create and configure FastAPI application"""
     app = FastAPI(
-        title="Webex RegressShield API",
-        description="API for Webex accessibility testing and automation",
+        title="CapxApp RegressShield API",
+        description="API for CapxApp accessibility testing and automation",
         version="1.0.0"
     )
     

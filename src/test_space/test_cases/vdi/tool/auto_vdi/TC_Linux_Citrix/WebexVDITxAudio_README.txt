@@ -1,4 +1,4 @@
-WebexVDITxAudio usage
+CapxAppVDITxAudio usage
 
 Purpose
 - Convert text to speech and play it to a virtual mic device (VB-Audio Virtual Cable).
@@ -22,13 +22,13 @@ Ubuntu Tips
 	- pactl unload-module module-null-sink
 
 Run
-- python WebexVDITxAudio.py "Hello from pyttsx3" --device "VB-Audio Virtual Cable"
+- python CapxAppVDITxAudio.py "Hello from pyttsx3" --device "VB-Audio Virtual Cable"
 
 Command Examples
-- python WebexVDITxAudio.py
-- python WebexVDITxAudio.py "Short test"
-- python WebexVDITxAudio.py "Hello" --device-index 7 --channels 1
-- python WebexVDITxAudio.py --list-devices
+- python CapxAppVDITxAudio.py
+- python CapxAppVDITxAudio.py "Short test"
+- python CapxAppVDITxAudio.py "Hello" --device-index 7 --channels 1
+- python CapxAppVDITxAudio.py --list-devices
 
 Notes
 - Set your target app's microphone input to "CABLE Output".

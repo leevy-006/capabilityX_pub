@@ -7,7 +7,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.joinMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -29,7 +29,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.nextButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -41,19 +41,19 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.createAccountLink",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
     },
-    "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser": {
+    "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
+                "control_name": "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.footerLabel",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -70,14 +70,14 @@
             }
         }
     },
-    "Select Webex system mode": {
+    "Select CapxApp system mode": {
         "metadata": {
             "windows": {
-                "control_name": " Select Webex system mode",
+                "control_name": " Select CapxApp system mode",
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.changeAppConfigurationButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -89,7 +89,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingSignInUpEmailWidget.enterEmailField.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -101,7 +101,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.backButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -113,31 +113,31 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingSignInUpEmailWidget.nextButton.pillButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
     },
-    "Next-Join a meeting - Webex": {
+    "Next-Join a meeting - CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Next",
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.nextButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Join a meeting -  Webex",
+                "window_name": "Join a meeting -  CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "Next-Enter your information - Webex": {
+    "Next-Enter your information - CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Next",
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.nextButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Enter your information -  Webex",
+                "window_name": "Enter your information -  CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -192,10 +192,10 @@
             }
         }
     },
-    "about Webex opens in a new tab": {
+    "about CapxApp opens in a new tab": {
         "metadata": {
             "windows": {
-                "control_name": "about Webex opens in a new tab",
+                "control_name": "about CapxApp opens in a new tab",
                 "control_id": null,
                 "control_type": 50005,
                 "control_type_name": "link"
@@ -209,7 +209,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.collapsedLine.infoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -224,26 +224,26 @@
             }
         }
     },
-    "Start a Webex meeting": {
+    "Start a CapxApp meeting": {
         "metadata": {
             "windows": {
-                "control_name": " Start a Webex meeting",
+                "control_name": " Start a CapxApp meeting",
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
     },
-    "More options for starting a Webex meeting": {
+    "More options for starting a CapxApp meeting": {
         "metadata": {
             "windows": {
-                "control_name": " More options for starting a Webex meeting",
+                "control_name": " More options for starting a CapxApp meeting",
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingSubActionButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -267,7 +267,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.scheduleLayoutWidget.scheduleSubActionButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -329,7 +329,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.bannerButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -341,7 +341,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.dismissButtonNew",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -383,7 +383,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.leftWidget.userInfoWidget.userStatusButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -405,7 +405,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.rightWidget.rightMenuWidget.mainMenuActionsButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -432,14 +432,14 @@
             }
         }
     },
-    "Open Cisco AI Assistant panel (Alt + I)": {
+    "Open Capx AI Assistant panel (Alt + I)": {
         "metadata": {
             "windows": {
-                "control_name": " Open Cisco AI Assistant panel (Alt + I)",
+                "control_name": " Open Capx AI Assistant panel (Alt + I)",
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.rightWidget.aiAssistantButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -451,7 +451,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.callsTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -463,7 +463,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.whiteboardHubTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -475,7 +475,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.contactTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -487,7 +487,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.UTBadgeTab_Vidcast",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -499,7 +499,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.teamsTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -511,7 +511,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.UTBadgeTab_More",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -523,7 +523,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.recentsTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -535,7 +535,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.settingsButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -547,7 +547,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.expandTabContainer.expandButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -909,7 +909,7 @@
                 "control_id": "UTMenu.dropDownButton",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
@@ -921,7 +921,7 @@
                 "control_id": "UTMenu.AudioSettings",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
@@ -933,7 +933,7 @@
                 "control_id": "MoreMenu.SwitchAudioMore",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -1089,7 +1089,7 @@
                 "control_id": "SparkMessageBox.topContainer.messageContainerWidget.cancelButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkMessageBox"
             }
         }
@@ -1398,10 +1398,10 @@
             }
         }
     },
-    "Webex uses artificial intelligence to enhance audio. Learn more Link Open in your default browser": {
+    "CapxApp uses artificial intelligence to enhance audio. Learn more Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "Webex uses artificial intelligence to enhance audio. Learn more  Link Open in your default browser",
+                "control_name": "CapxApp uses artificial intelligence to enhance audio. Learn more  Link Open in your default browser",
                 "control_id": "SmartAudioTabWidget.contentWidget.titleDescriptionLabel",
                 "control_type": 50025,
                 "control_type_name": "custom",
@@ -1796,10 +1796,10 @@
             }
         }
     },
-    "Show my Webex app": {
+    "Show my CapxApp app": {
         "metadata": {
             "windows": {
-                "control_name": "Show my Webex app",
+                "control_name": "Show my CapxApp app",
                 "control_id": "OptionsDialog.contentsContainer.ShareTabWidget.shareTabStackedWidget.shareTabPage.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.shareScreenSettingContainer.shareScreenCheckBoxGroup.checkBoxOption0.checkBox",
                 "control_type": 50002,
                 "control_type_name": "check box",
@@ -1808,10 +1808,10 @@
             }
         }
     },
-    "More information for Show my Webex app": {
+    "More information for Show my CapxApp app": {
         "metadata": {
             "windows": {
-                "control_name": " More information for Show my Webex app",
+                "control_name": " More information for Show my CapxApp app",
                 "control_id": "OptionsDialog.contentsContainer.ShareTabWidget.shareTabStackedWidget.shareTabPage.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.shareScreenSettingContainer.shareScreenCheckBoxGroup.checkBoxOption0.checkboxInfoIcon",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -1874,10 +1874,10 @@
             }
         }
     },
-    "Taskbar notifications. Don’t show when Webex is closed.": {
+    "Taskbar notifications. Don’t show when CapxApp is closed.": {
         "metadata": {
             "windows": {
-                "control_name": "Taskbar notifications. Don’t show when Webex is closed. ",
+                "control_name": "Taskbar notifications. Don’t show when CapxApp is closed. ",
                 "control_id": null,
                 "control_type": 50002,
                 "control_type_name": "check box"
@@ -3034,10 +3034,10 @@
             }
         }
     },
-    "Webex, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar": {
+    "CapxApp, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar": {
         "metadata": {
             "windows": {
-                "control_name": " Webex, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar",
+                "control_name": " CapxApp, bts_tony2@mailinator.com, You can connect other calendar accounts to see and manage all of your meetings in one place., Connect a calendar",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.connectToCalendar.chooseCalendarWidget.chooseCalendar",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -3046,10 +3046,10 @@
             }
         }
     },
-    "Webex": {
+    "CapxApp": {
         "metadata": {
             "windows": {
-                "control_name": "Webex",
+                "control_name": "CapxApp",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.scheduleMeetingCalendarFrame.scheduleMeetingCalendarGroupBox.scheduleMeetingGroup.radioButtonOption0.radioButton0",
                 "control_type": 50013,
                 "control_type_name": "radio button",
@@ -3104,10 +3104,10 @@
             }
         }
     },
-    "More information for Default Webex site URL": {
+    "More information for Default CapxApp site URL": {
         "metadata": {
             "windows": {
-                "control_name": " More information for Default Webex site URL",
+                "control_name": " More information for Default CapxApp site URL",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.siteUrlFrame.siteUrlLabelWidget.siteUrlInfoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -3116,10 +3116,10 @@
             }
         }
     },
-    "Edit converged-bts.webex.com": {
+    "Edit converged-bts.capxApp.com": {
         "metadata": {
             "windows": {
-                "control_name": " Edit converged-bts.webex.com",
+                "control_name": " Edit converged-bts.capxApp.com",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.siteUrlFrame.siteUrlContentWidget.Widget.editDefaultSiteUrlButton",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -3150,10 +3150,10 @@
             }
         }
     },
-    "Edit my Personal Room on the Webex site": {
+    "Edit my Personal Room on the CapxApp site": {
         "metadata": {
             "windows": {
-                "control_name": "Edit my Personal Room on the Webex site",
+                "control_name": "Edit my Personal Room on the CapxApp site",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.personalRoomFrame.webEditPmrWidget.webEditPushButton",
                 "control_type": 50005,
                 "control_type_name": "link",
@@ -3514,14 +3514,14 @@
             }
         }
     },
-    "converged-bts.webex.com": {
+    "converged-bts.capxApp.com": {
         "metadata": {
             "windows": {
-                "control_name": "converged-bts.webex.com",
+                "control_name": "converged-bts.capxApp.com",
                 "control_id": "SiteUrlSettingDialog.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.siteUrlButtonGroup.radioButtonOption0.radioButton0",
                 "control_type": 50013,
                 "control_type_name": "radio button",
-                "window_name": "Default Webex site",
+                "window_name": "Default CapxApp site",
                 "window_id": "SiteUrlSettingDialog"
             }
         }
@@ -3590,10 +3590,10 @@
             }
         }
     },
-    "Sign in. Start Webex when my computer starts": {
+    "Sign in. Start CapxApp when my computer starts": {
         "metadata": {
             "windows": {
-                "control_name": "Sign in. Start Webex when my computer starts",
+                "control_name": "Sign in. Start CapxApp when my computer starts",
                 "control_id": "OptionsDialog.contentsContainer.GeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.signInFrame.autoStartCheckbox",
                 "control_type": 50002,
                 "control_type_name": "check box",
@@ -3602,20 +3602,20 @@
             }
         }
     },
-    "More information for Show Webex availability in Microsoft Outlook": {
+    "More information for Show CapxApp availability in Microsoft Outlook": {
         "metadata": {
             "windows": {
-                "control_name": " More information for Show Webex availability in Microsoft Outlook",
+                "control_name": " More information for Show CapxApp availability in Microsoft Outlook",
                 "control_id": "OptionsDialog.contentsContainer.GeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.outlookTabFrame.outlookMoreInfoButton",
                 "control_type": 50000,
                 "control_type_name": "button"
             }
         }
     },
-    "Landing screen. Choose what you'd like to see first every time Webex opens.": {
+    "Landing screen. Choose what you'd like to see first every time CapxApp opens.": {
         "metadata": {
             "windows": {
-                "control_name": "Landing screen. Choose what you'd like to see first every time Webex opens.",
+                "control_name": "Landing screen. Choose what you'd like to see first every time CapxApp opens.",
                 "control_id": "OptionsDialog.contentsContainer.GeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.defaultTabFrame.selectedTabComboBox",
                 "control_type": 50003,
                 "control_type_name": "combo box",
@@ -6723,7 +6723,7 @@
                 "control_id": "UTMenu.ChangeVirtualBackground",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
@@ -6735,7 +6735,7 @@
                 "control_id": "UTMenu.SelfViewLocation",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
@@ -6747,7 +6747,7 @@
                 "control_id": "UTMenu.VideoSettings",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
@@ -6822,10 +6822,10 @@
             }
         }
     },
-    "Webex and meeting window (3)": {
+    "CapxApp and meeting window (3)": {
         "metadata": {
             "windows": {
-                "control_name": "Webex and meeting window (3)",
+                "control_name": "CapxApp and meeting window (3)",
                 "control_id": "SourceButton_2_0",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -6887,7 +6887,7 @@
                 "control_id": "draggerLabel",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6899,7 +6899,7 @@
                 "control_id": "sharedSourceLink",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6911,7 +6911,7 @@
                 "control_id": "moreButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6923,7 +6923,7 @@
                 "control_id": "pauseResumeButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6935,7 +6935,7 @@
                 "control_id": "pauseResumeButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6947,7 +6947,7 @@
                 "control_id": "stopShare",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6969,7 +6969,7 @@
                 "control_id": "previewButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6981,7 +6981,7 @@
                 "control_id": "shareSomethingElseButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -6993,19 +6993,19 @@
                 "control_id": "optimizeButton",
                 "control_type": 50003,
                 "control_type_name": "combo box",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
     },
-    "Hide Webex controls and panels": {
+    "Hide CapxApp controls and panels": {
         "metadata": {
             "windows": {
-                "control_name": "Hide Webex controls and panels",
+                "control_name": "Hide CapxApp controls and panels",
                 "control_id": "cleanModeButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -7017,7 +7017,7 @@
                 "control_id": "annotateButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -7029,7 +7029,7 @@
                 "control_id": "annotatePrivilegeButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -7041,7 +7041,7 @@
                 "control_id": "rdcButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -7053,7 +7053,7 @@
                 "control_id": "rdcPrivilegeButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -7150,10 +7150,10 @@
             }
         }
     },
-    "More information for Cisco AI Assistant": {
+    "More information for Capx AI Assistant": {
         "metadata": {
             "windows": {
-                "control_name": "More information for Cisco AI Assistant",
+                "control_name": "More information for Capx AI Assistant",
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -7167,7 +7167,7 @@
                 "control_id": "MoreMenu.AdvancedMeetingOptions",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -7184,10 +7184,10 @@
             }
         }
     },
-    "Close Cisco AI Assistant panel": {
+    "Close Capx AI Assistant panel": {
         "metadata": {
             "windows": {
-                "control_name": "Close Cisco AI Assistant panel",
+                "control_name": "Close Capx AI Assistant panel",
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -7460,14 +7460,14 @@
             }
         }
     },
-    "Cisco video system": {
+    "Capx video system": {
         "metadata": {
             "windows": {
-                "control_name": "Cisco video system, Move meeting to a video device, Menu item, 1 of 1",
+                "control_name": "Capx video system, Move meeting to a video device, Menu item, 1 of 1",
                 "control_id": "MoreMenu.MoveCallOut",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -7479,7 +7479,7 @@
                 "control_id": "MoreMenu.Lock",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -7491,7 +7491,7 @@
                 "control_id": "MoreMenu.CopyMeetingLink",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -7515,7 +7515,7 @@
                 "control_id": "MoreMenu.EnableBreakoutSession",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -7537,7 +7537,7 @@
                 "control_id": "MoreMenu.ReportAnIssue",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -7549,7 +7549,7 @@
                 "control_id": "MoreMenu.DiagnosticsStatistics",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -7578,10 +7578,10 @@
             }
         }
     },
-    "Enter the 9-character code shown on the Webex device. first 3 characters of the code, input box": {
+    "Enter the 9-character code shown on the CapxApp device. first 3 characters of the code, input box": {
         "metadata": {
             "windows": {
-                "control_name": "Enter the 9-character code shown on the Webex device. first 3 characters of the code, input box",
+                "control_name": "Enter the 9-character code shown on the CapxApp device. first 3 characters of the code, input box",
                 "control_id": "PopupDiscoveryCodePair.pinPlacholder.pairCode1.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
@@ -7685,7 +7685,7 @@
     "Order": {
         "metadata": {
             "windows": {
-                "control_name": "Hide or show Webex controls and panels while sharing content, tree item, Level 2, 17 of 47,Use Tab for more options",
+                "control_name": "Hide or show CapxApp controls and panels while sharing content, tree item, Level 2, 17 of 47,Use Tab for more options",
                 "control_id": "focusAnchorItem",
                 "control_type": 50025,
                 "control_type_name": "custom"
@@ -7886,10 +7886,10 @@
             }
         }
     },
-    "Your report and log files will be sent to Cisco to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Cisco Online Privacy Statement Link Open in your default browser": {
+    "Your report and log files will be sent to Capx to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Capx Online Privacy Statement Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "Your report and log files will be sent to Cisco to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Cisco Online Privacy Statement  Link Open in your default browser",
+                "control_name": "Your report and log files will be sent to Capx to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Capx Online Privacy Statement  Link Open in your default browser",
                 "control_id": "ReportAnIssueNativeDialog.reportAnIssue.stackedWidget.ReportAnIssueDetailsWidget.dataStackedWidget.dataWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_2.basicSettingWidget_2.disclaimer",
                 "control_type": 50025,
                 "control_type_name": "custom",
@@ -7941,7 +7941,7 @@
                 "control_id": "teamsAstractItemView.Other",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -8167,7 +8167,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.ContactsTabWidget.leftHandSide.ContactList.stackedWidget.contactListTree.qt_scrollarea_viewport.ContactItemWidget.buttonsContainer.infoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -8410,10 +8410,10 @@
             }
         }
     },
-    "List of markdown formatting options organized by category. Style Section header.**Bold** List item._Italic_ List item.> Blockquote List item.Lists Section header.1. First item List item.2. Second Item List item.3. Third Item List item.* Bullet point 1 List item.* Bullet point 2 List item.Headings Section header.# Heading 1 List item.## Heading 2 List item.### Heading 3 List item.--- Horizontal line List item.Links Section header.[Link Text](link) List item.Example List item.[Cisco](www.cisco.com) List item.Code Section header.``` language (optional) CODE BLOCK ``` List item.Example List item.``` html <h1>Hello World! </h1> ``` List item.`Unformatted text` List item.": {
+    "List of markdown formatting options organized by category. Style Section header.**Bold** List item._Italic_ List item.> Blockquote List item.Lists Section header.1. First item List item.2. Second Item List item.3. Third Item List item.* Bullet point 1 List item.* Bullet point 2 List item.Headings Section header.# Heading 1 List item.## Heading 2 List item.### Heading 3 List item.--- Horizontal line List item.Links Section header.[Link Text](link) List item.Example List item.[Capx](www.capx.com) List item.Code Section header.``` language (optional) CODE BLOCK ``` List item.Example List item.``` html <h1>Hello World! </h1> ``` List item.`Unformatted text` List item.": {
         "metadata": {
             "windows": {
-                "control_name": "List of markdown formatting options organized by category. Style Section header 1 of 5.**Bold** List item 1 of 3._Italic_ List item 2 of 3.> Blockquote List item 3 of 3.Lists Section header 2 of 5.1. First item List item 1 of 5.2. Second Item List item 2 of 5.3. Third Item List item 3 of 5.* Bullet point 1 List item 4 of 5.* Bullet point 2 List item 5 of 5.Headings Section header 3 of 5.# Heading 1 List item 1 of 4.## Heading 2 List item 2 of 4.### Heading 3 List item 3 of 4.--- Horizontal line List item 4 of 4.Links Section header 4 of 5.[Link Text](link) List item 1 of 3.Example List item 2 of 3.[Cisco](www.cisco.com) List item 3 of 3.Code Section header 5 of 5.``` language (optional)\nCODE BLOCK\n``` List item 1 of 4.Example List item 2 of 4.``` html\n<h1>Hello World! </h1>\n``` List item 3 of 4.`Unformatted text` List item 4 of 4.",
+                "control_name": "List of markdown formatting options organized by category. Style Section header 1 of 5.**Bold** List item 1 of 3._Italic_ List item 2 of 3.> Blockquote List item 3 of 3.Lists Section header 2 of 5.1. First item List item 1 of 5.2. Second Item List item 2 of 5.3. Third Item List item 3 of 5.* Bullet point 1 List item 4 of 5.* Bullet point 2 List item 5 of 5.Headings Section header 3 of 5.# Heading 1 List item 1 of 4.## Heading 2 List item 2 of 4.### Heading 3 List item 3 of 4.--- Horizontal line List item 4 of 4.Links Section header 4 of 5.[Link Text](link) List item 1 of 3.Example List item 2 of 3.[Capx](www.capx.com) List item 3 of 3.Code Section header 5 of 5.``` language (optional)\nCODE BLOCK\n``` List item 1 of 4.Example List item 2 of 4.``` html\n<h1>Hello World! </h1>\n``` List item 3 of 4.`Unformatted text` List item 4 of 4.",
                 "control_id": "CallWindowDialog.callStackedWidget.callWindowWidget.callDisplayWidget.sideStackedWidget.PopUpPanel.Frame.hostStackedWidget.MeetingChatContentWidget.mainStackedWidget.chatContainerWidget.ContainerContentWidget.conversationRenderer.inputBoxWidget.meetingRichTextEditorActionWidget.PopupWidget.CentralWidget.MarkdownLegend.tagListWidget",
                 "control_type": 50014,
                 "control_type_name": "scroll bar",
@@ -8698,18 +8698,18 @@
             }
         }
     },
-    "Webex and meeting window (2)": {
+    "CapxApp and meeting window (2)": {
         "metadata": {
             "windows": {
-                "control_name": "Webex and meeting window (2)",
+                "control_name": "CapxApp and meeting window (2)",
                 "control_id": "SourceButton_2_0"
             }
         }
     },
-    "Webex - fullmode19_FN fullmode19_LN's Personal Room": {
+    "CapxApp - fullmode19_FN fullmode19_LN's Personal Room": {
         "metadata": {
             "windows": {
-                "control_name": "Webex - fullmode19_FN fullmode19_LN's Personal Room",
+                "control_name": "CapxApp - fullmode19_FN fullmode19_LN's Personal Room",
                 "control_id": "SourceButton_4_0"
             }
         }
@@ -8733,7 +8733,7 @@
                 "control_id": "MorePanelsMenu.Polling",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MorePanelsMenu"
             }
         }
@@ -8745,7 +8745,7 @@
                 "control_id": "MorePanelsMenu.ClosedCaptionPanel",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MorePanelsMenu"
             }
         }
@@ -8757,7 +8757,7 @@
                 "control_id": "MorePanelsMenu.Content",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MorePanelsMenu"
             }
         }
@@ -9017,7 +9017,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.leftWidget.userInfoWidget.avatarButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -9103,7 +9103,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.dialpadTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -9135,7 +9135,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.dialpadView.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.dialTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -9147,7 +9147,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.spaceActionsContainer.callArea.audioCallButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -9245,7 +9245,7 @@
                 "control_id": "SparkMessageBox.topContainer.messageContainerWidget.okButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkMessageBox"
             }
         }
@@ -9257,7 +9257,7 @@
                 "control_id": "MainWindow.E911PopoutBrowser.bottomContainer.e911OkButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -9269,7 +9269,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.meetTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -9304,10 +9304,10 @@
             }
         }
     },
-    "Connect Webex Main Window": {
+    "Connect CapxApp Main Window": {
         "metadata": {
             "windows": {
-                "control_name": "Webex",
+                "control_name": "CapxApp",
                 "control_id": "MainWindow",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -9397,7 +9397,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.rightWidget.rightDevicesWidget.userDeviceButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -9429,19 +9429,19 @@
                 "control_id": "SparkApp.JoinMeetingDialogView.inputSearchWidget.widget.searchInputBoxContainer.searchInputBox.searchModifierInputWidget",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
     },
-    "https://testprod.webex.com/meet/allianz32, to join press enter": {
+    "https://testprod.capxApp.com/meet/allianz32, to join press enter": {
         "metadata": {
             "windows": {
-                "control_name": "https://testprod.webex.com/meet/allianz32, to join press enter",
+                "control_name": "https://testprod.capxApp.com/meet/allianz32, to join press enter",
                 "control_id": "",
                 "control_type": 50007,
                 "control_type_name": "list item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -9458,10 +9458,10 @@
             }
         }
     },
-    "More information for Meeting templates: Webex Meetings Default": {
+    "More information for Meeting templates: CapxApp Meetings Default": {
         "metadata": {
             "windows": {
-                "control_name": " More information for Meeting templates: Webex Meetings Default",
+                "control_name": " More information for Meeting templates: CapxApp Meetings Default",
                 "control_id": "SparkApp.MeetingScheduleDialog.scheduleViewContainer.scheduleView.basicWidget.scrollAreaUp.qt_scrollarea_viewport.scrollAreaWidgetContents.basicSettingWidget.topicWidget.accMeetingTemplateWidget.accTemplateInfoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -9870,21 +9870,21 @@
             }
         }
     },
-    "For more advanced options, schedule or edit the meeting using the Webex site instead.Schedule using Webex site": {
+    "For more advanced options, schedule or edit the meeting using the CapxApp site instead.Schedule using CapxApp site": {
         "metadata": {
             "windows": {
-                "control_name": "For more advanced options, schedule or edit the meeting using the Webex site instead.Schedule using Webex site",
-                "control_id": "MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.webexSiteButton",
+                "control_name": "For more advanced options, schedule or edit the meeting using the CapxApp site instead.Schedule using CapxApp site",
+                "control_id": "MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.capxAppSiteButton",
                 "control_type": 50005,
                 "control_type_name": "link"
             }
         }
     },
-    "Webex Meetings Pro meeting": {
+    "CapxApp Meetings Pro meeting": {
         "metadata": {
             "windows": {
-                "control_name": "Webex Meetings Pro meeting",
-                "control_id": "SparkApp.MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.titleFrame.meetingTypeWidget.meetingTypeComboBox.teamsAstractItemView.Webex Meetings Pro meeting",
+                "control_name": "CapxApp Meetings Pro meeting",
+                "control_id": "SparkApp.MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.titleFrame.meetingTypeWidget.meetingTypeComboBox.teamsAstractItemView.CapxApp Meetings Pro meeting",
                 "control_type": 50025,
                 "control_type_name": "custom",
                 "window_name": "Schedule a meeting",
@@ -10039,7 +10039,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -10051,7 +10051,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.signInButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -10063,7 +10063,7 @@
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.nameInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -10087,7 +10087,7 @@
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.emailInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -10099,7 +10099,7 @@
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.checkboxContainer.rememberMeCheckbox",
                 "control_type": 50002,
                 "control_type_name": "check box",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -10111,7 +10111,7 @@
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.captchaWidgetHolder.captchaInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Enter your information -  Webex",
+                "window_name": "Enter your information -  CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -10123,7 +10123,7 @@
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingPasswordWidget.dataStackedWidget.dataWidget.captchaWidgetHolder.captchaInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Enter your information -  Webex",
+                "window_name": "Enter your information -  CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -10135,19 +10135,19 @@
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingPasswordWidget.dataStackedWidget.dataWidget.captchaWidgetHolder.captchaContainer.refreshCaptcha",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Enter your information -  Webex",
+                "window_name": "Enter your information -  CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "If you're the host or have a Webex account, sign in": {
+    "If you're the host or have a CapxApp account, sign in": {
         "metadata": {
             "windows": {
-                "control_name": " If you're the host or have a Webex account,  sign in",
+                "control_name": " If you're the host or have a CapxApp account,  sign in",
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.signInButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -10707,7 +10707,7 @@
                 "control_id": "discardMessageBox.topContainer.messageContainerWidget.okButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "discardMessageBox"
             }
         }
@@ -10719,15 +10719,15 @@
                 "control_id": "discardMessageBox.topContainer.messageContainerWidget.cancelButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "discardMessageBox"
             }
         }
     },
-    "Suggestions for you, Slido, Polling and Q&A in Webex, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options": {
+    "Suggestions for you, Slido, Polling and Q&A in CapxApp, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options": {
         "metadata": {
             "windows": {
-                "control_name": "Suggestions for you, Slido, Polling and Q&A in Webex, 1 of 10, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options",
+                "control_name": "Suggestions for you, Slido, Polling and Q&A in CapxApp, 1 of 10, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options",
                 "control_id": "",
                 "control_type": 50007,
                 "control_type_name": "list item"
@@ -10933,7 +10933,7 @@
                 "control_id": "MoreMenu.NewWhiteboard",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -10945,7 +10945,7 @@
                 "control_id": "UTMenu.SwitchAudio",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
@@ -10983,7 +10983,7 @@
     "Meeting link, Copy": {
         "metadata": {
             "windows": {
-                "control_name": " https://converged-bts.webex.com/meet/bts_tony2, Copy",
+                "control_name": " https://converged-bts.capxApp.com/meet/bts_tony2, Copy",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.personalRoomFrame.currentPersonalRoomWidget.personalRoomLinkContentWidget.copyPersonalRoomLinklButton",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -11007,7 +11007,7 @@
     "Video address, More information for Host PIN": {
         "metadata": {
             "windows": {
-                "control_name": " Video address, bts_tony2.converged-bts@webex.com ,More information for Host PIN",
+                "control_name": " Video address, bts_tony2.converged-bts@capxApp.com ,More information for Host PIN",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.personalRoomFrame.currentPersonalRoomWidget.hostPinWidget.hostPinInfoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -11023,7 +11023,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.collapsedLine.collapseButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -11035,7 +11035,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -11185,7 +11185,7 @@
     "Meeting link, Copy meeting link": {
         "metadata": {
             "windows": {
-                "control_name": "Meeting link https://converged-bts.webex.com/converged-bts/j.php?MTID=m40ce66855b258e262f08e82e5d1fcdb7 Copy meeting link",
+                "control_name": "Meeting link https://converged-bts.capxApp.com/converged-bts/j.php?MTID=m40ce66855b258e262f08e82e5d1fcdb7 Copy meeting link",
                 "control_id": "",
                 "control_type": 50000,
                 "control_type_name": "button"
@@ -11196,10 +11196,10 @@
         "metadata": {
             "windows": {
                 "control_name": "Invite and remind, Menu item, 2 of 10",
-                "control_id": "MoreMenu.AddGuestToWebexMeeting",
+                "control_id": "MoreMenu.AddGuestToCapxAppMeeting",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -11224,19 +11224,19 @@
             }
         }
     },
-    "More options-Webex": {
+    "More options-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " More options",
                 "control_id": "SparkApp.MainWindow.OnboardingView.settingsMenuButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
     },
-    "More options-Sign in - Webex": {
+    "More options-Sign in - CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "More options",
@@ -11248,14 +11248,14 @@
             }
         }
     },
-    "Join a meeting-Webex": {
+    "Join a meeting-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Join a meeting",
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.joinMeetingLayoutWidget.joinMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -11267,7 +11267,7 @@
                 "control_id": "InputBoxContainer.SearchWidget.searchInputWidget.searchModifierInputWidget",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -11279,7 +11279,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.collapsedLine.copyButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -11332,50 +11332,50 @@
             }
         }
     },
-    "Noise removal-Webex": {
+    "Noise removal-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Noise removal",
                 "control_id": "teamsAstractItemView.Noise removal",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
     },
-    "Optimize for my voice-Webex": {
+    "Optimize for my voice-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Optimize for my voice",
                 "control_id": "teamsAstractItemView.Optimize for my voice",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
     },
-    "Optimize for all voices-Webex": {
+    "Optimize for all voices-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Optimize for all voices",
                 "control_id": "teamsAstractItemView.Optimize for all voices",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
     },
-    "Music mode-Webex": {
+    "Music mode-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Music mode",
                 "control_id": "teamsAstractItemView.Music mode",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "UTMenu"
             }
         }
@@ -11584,10 +11584,10 @@
             }
         }
     },
-    "Themes. Choose how you want webex to look. Rose Light theme": {
+    "Themes. Choose how you want capxApp to look. Rose Light theme": {
         "metadata": {
             "windows": {
-                "control_name": "Themes. Choose how you want webex to look. Rose Light theme",
+                "control_name": "Themes. Choose how you want capxApp to look. Rose Light theme",
                 "control_id": "OptionsDialog.contentsContainer.AppearanceTabWidget.ThemeSelectorWidget.scrollArea.qt_scrollarea_viewport.scrollThemesWidget.ThemeButtonRoot.radio",
                 "control_type": 50013,
                 "control_type_name": "radio button",
@@ -11608,10 +11608,10 @@
             }
         }
     },
-    "converged-bts.webex.com Edit": {
+    "converged-bts.capxApp.com Edit": {
         "metadata": {
             "windows": {
-                "control_name": " converged-bts.webex.com Edit",
+                "control_name": " converged-bts.capxApp.com Edit",
                 "control_id": "OptionsDialog.contentsContainer.MeetingGeneralTabWidget.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.siteUrlFrame.siteUrlContentWidget.Widget.editDefaultSiteUrlButton",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -11627,19 +11627,19 @@
                 "control_id": "okButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkMessageBox"
             }
         }
     },
-    "Cancel-Default Webex site": {
+    "Cancel-Default CapxApp site": {
         "metadata": {
             "windows": {
                 "control_name": "Cancel",
                 "control_id": "cancelButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkMessageBox"
             }
         }
@@ -11740,11 +11740,11 @@
             }
         }
     },
-    "Show my Webex app-Meeting window": {
+    "Show my CapxApp app-Meeting window": {
         "metadata": {
             "windows": {
-                "control_name": "Show my Webex app",
-                "control_id": "CheckBox_Show my Webex app",
+                "control_name": "Show my CapxApp app",
+                "control_id": "CheckBox_Show my CapxApp app",
                 "control_type": 50002,
                 "control_type_name": "check box",
                 "window_name": "bts tony2's meeting",
@@ -11752,11 +11752,11 @@
             }
         }
     },
-    "More information for Show my Webex app-Meeting window": {
+    "More information for Show my CapxApp app-Meeting window": {
         "metadata": {
             "windows": {
-                "control_name": "More information for Show my Webex app",
-                "control_id": "MoreInfo_Show my Webex app",
+                "control_name": "More information for Show my CapxApp app",
+                "control_id": "MoreInfo_Show my CapxApp app",
                 "control_type": 50000,
                 "control_type_name": "button",
                 "window_name": "bts tony2's meeting",
@@ -11764,38 +11764,38 @@
             }
         }
     },
-    "Include computer sound-Webex sharing controls": {
+    "Include computer sound-CapxApp sharing controls": {
         "metadata": {
             "windows": {
                 "control_name": "Include computer sound",
                 "control_id": "shareAudioButton",
                 "control_type": 50002,
                 "control_type_name": "check box",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
     },
-    "Show me in front-Webex sharing controls": {
+    "Show me in front-CapxApp sharing controls": {
         "metadata": {
             "windows": {
                 "control_name": "Show me in front",
                 "control_id": "immersiveShareButton",
                 "control_type": 50002,
                 "control_type_name": "check box",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
     },
-    "Show my Webex app-Webex sharing controls": {
+    "Show my CapxApp app-CapxApp sharing controls": {
         "metadata": {
             "windows": {
-                "control_name": "Show my Webex app",
-                "control_id": "showWebexButton",
+                "control_name": "Show my CapxApp app",
+                "control_id": "showCapxAppButton",
                 "control_type": 50002,
                 "control_type_name": "check box",
-                "window_name": "Webex sharing controls",
+                "window_name": "CapxApp sharing controls",
                 "window_id": "LocalShareControlBar"
             }
         }
@@ -11867,7 +11867,7 @@
                 "control_id": "MoreMenu.StepAway",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MoreMenu"
             }
         }
@@ -12289,11 +12289,11 @@
     "Start a meeting in app_core": {
         "metadata": {
             "windows": {
-                "control_name": " Start a Webex meeting",
+                "control_name": " Start a CapxApp meeting",
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -12314,7 +12314,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.meetingViewControls.meetingsTabBar.tab_meetingsTabBar_1",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -12343,10 +12343,10 @@
             }
         }
     },
-    "Themes. Choose how you want webex to look. Default Dark theme": {
+    "Themes. Choose how you want capxApp to look. Default Dark theme": {
         "metadata": {
             "windows": {
-                "control_name": "Themes. Choose how you want webex to look. Default Dark theme",
+                "control_name": "Themes. Choose how you want capxApp to look. Default Dark theme",
                 "control_id": "OptionsDialog.contentsContainer.AppearanceTabWidget.ThemeSelectorWidget.scrollArea.qt_scrollarea_viewport.scrollThemesWidget.ThemeButtonRoot.radio",
                 "control_type": 50013,
                 "control_type_name": "radio button",
@@ -12535,38 +12535,38 @@
             }
         }
     },
-    "More options-Join a meeting - Webex": {
+    "More options-Join a meeting - CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " More options",
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.settingsMenuButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser-Enter your information - Webex": {
+    "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser-Enter your information - CapxApp": {
         "metadata": {
             "windows": {
-                "control_name": "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
+                "control_name": "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.disclaimerLabel",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "More options-Enter your information - Webex": {
+    "More options-Enter your information - CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " More options",
                 "control_id": "MainWindow.OnboardingView.onboardingScreen.settingsMenuButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12624,7 +12624,7 @@
                 "control_id": "MainWindow.E911PopoutBrowser",
                 "control_type": 50032,
                 "control_type_name": "window",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12636,7 +12636,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationFooterView.leftWidget.callSettingButtonView",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12648,7 +12648,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationFooterView.leftWidget.callPickupButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12660,7 +12660,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.leftWidget.mainMenuActionsButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12672,7 +12672,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.callsTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12684,7 +12684,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.navigationWidget.voicemailTabSelector",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12696,7 +12696,7 @@
                 "control_id": "MainWindow.PopupWidget.CentralWidget.CallPreferencesPopupWidget.huntGroupContainer.huntGroupLayoutButton",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12708,7 +12708,7 @@
                 "control_id": "MainWindow.PopupWidget.CentralWidget.CallPreferencesPopupWidget.callForwardContainer.forwardTypeComboBox",
                 "control_type": 50003,
                 "control_type_name": "combo box",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12720,7 +12720,7 @@
                 "control_id": "MainWindow.PopupWidget.CentralWidget.CallPreferencesPopupWidget.openButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12732,7 +12732,7 @@
                 "control_id": "teamsAstractItemView.Do Not Forward Calls",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12744,7 +12744,7 @@
                 "control_id": "teamsAstractItemView.Voicemail",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12756,7 +12756,7 @@
                 "control_id": "MainWindow.PopupWidget.CentralWidget.CallPickupWidget.groupCallPickupContainer.groupCallPickupInitiatorsContainer.pickupInitiator",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12768,7 +12768,7 @@
                 "control_id": "MainWindow.PopupWidget.CentralWidget.CallPickupWidget.groupCallPickupContainer.groupCallPickupInitiatorsContainer.otherPickupInitiator",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12780,7 +12780,7 @@
                 "control_id": "MainWindow.PopupWidget.CentralWidget.CallPickupWidget.directedCallPickupContainer.directedCallPickupPhoneNumberEditor.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12792,7 +12792,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.utContextualHeaderWidget.contextualControlsWidget.sendVoicemailBtn",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12804,7 +12804,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.utContextualHeaderWidget.contextualControlsWidget.callVoicemailBtn",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12816,7 +12816,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailTabContainerWidget.slidingTabWidget.tab_slidingTabWidget_0",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12828,7 +12828,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem1",
                 "control_type": 50026,
                 "control_type_name": "group",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12840,7 +12840,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem1.profileAvatarButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12852,7 +12852,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem1.playBtn",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12864,7 +12864,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem1.infoBtn",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -12876,19 +12876,19 @@
                 "control_id": "okButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkMessageBox"
             }
         }
     },
-    "Discard-Webex": {
+    "Discard-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Discard",
                 "control_id": "cancelButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkMessageBox"
             }
         }
@@ -12900,7 +12900,7 @@
                 "control_id": "suppressionCheckBox",
                 "control_type": 50002,
                 "control_type_name": "check box",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkMessageBox"
             }
         }
@@ -13032,7 +13032,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3",
                 "control_type": 50026,
                 "control_type_name": "group",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13044,7 +13044,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.profileAvatarButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13056,7 +13056,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.spaceActionsContainer.callArea.videoCallButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13068,7 +13068,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.spaceActionsContainer.peopleInsightButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13076,11 +13076,11 @@
     "Contact email": {
         "metadata": {
             "windows": {
-                "control_name": " Mailto: pilan@cisco.com",
+                "control_name": " Mailto: pilan@capx.com",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.ContactsTabWidget.leftHandSide.ContactList.stackedWidget.contactListTree.qt_scrollarea_viewport.ContactItemWidget.PopupWidget.CentralWidget.ContactCardView.email",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13092,7 +13092,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.copyEmailButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13104,7 +13104,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.workPhoneLabel",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13116,7 +13116,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.pmrButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13128,7 +13128,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.spaceActionsContainer.callArea.PopupWidget.CentralWidget.CallDropdown.callItemArea.qt_scrollarea_viewport.contentScrollWidget.CallDropdownItem",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13140,7 +13140,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.spaceActionsContainer.callArea.PopupWidget.CentralWidget.CallDropdown.callItemArea.qt_scrollarea_viewport.contentScrollWidget.CallDropdownItem.callItemAudioButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13152,43 +13152,43 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.VoicemailView.leftHandSideContainer.leftHandSide.voicemailTabWidget.voicemailContentWidget.voicemailListStackWidget.voicemailListPage.voicemailListWidget.qt_scrollarea_viewport.VoicemailListItem3.PopupWidget.CentralWidget.ContactCardView.spaceActionsContainer.callArea.PopupWidget.CentralWidget.CallDropdown.deviceContainer.openButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "Meeting number or link. Required. -Webex": {
+    "Meeting number or link. Required. -CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Meeting number or link. Required. ",
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "Meeting number or link. Required.-Webex": {
+    "Meeting number or link. Required.-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Meeting number or link. Required. ",
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "Next-Webex": {
+    "Next-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Next",
                 "control_id": "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.nextButton.pillButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13224,7 +13224,7 @@
                 "control_id": "MainWindow.E911PopoutBrowser.bottomContainer.e911OkButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13268,7 +13268,7 @@
     "Audio call contact": {
         "metadata": {
             "windows": {
-                "control_name": "Audio call juntong_FN juntong_LN, Call on Webex",
+                "control_name": "Audio call juntong_FN juntong_LN, Call on CapxApp",
                 "control_id": "actionButton_0",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -13280,7 +13280,7 @@
     "Video call contact": {
         "metadata": {
             "windows": {
-                "control_name": "Video call juntong_FN juntong_LN, Call on Webex",
+                "control_name": "Video call juntong_FN juntong_LN, Call on CapxApp",
                 "control_id": "actionButton_1",
                 "control_type": 50000,
                 "control_type_name": "button",
@@ -13320,7 +13320,7 @@
                 "control_id": "focusAnchorItem",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "ShareToPeoplePaneView"
             }
         }
@@ -13344,7 +13344,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.ContactsTabWidget.leftHandSide.ContactList.utContextualHeaderWidget.contextualControlsWidget.plusButtonWidget.plusButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13356,7 +13356,7 @@
                 "control_id": "MainWindow.AddContactDialog.customContactButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13368,7 +13368,7 @@
                 "control_id": "MainWindow.CustomContactDialog.mainArea.qt_scrollarea_viewport.displayWidget.propertyContainer.groupStackedWidget.selectPage.selectGroupComboBox",
                 "control_type": 50003,
                 "control_type_name": "combo box",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13380,7 +13380,7 @@
                 "control_id": "MainWindow.AddContactDialog.contactListSearchWidget.InputBoxContainer.SearchInputWidget",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13392,7 +13392,7 @@
                 "control_id": "MainWindow.CustomContactDialog.mainArea.qt_scrollarea_viewport.displayWidget.propertyContainer.displayNameWidget.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13421,14 +13421,14 @@
             }
         }
     },
-    "Personal Room-Webex": {
+    "Personal Room-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Personal Room",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.collapsedLine.infoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13517,14 +13517,14 @@
             }
         }
     },
-    "Save-Webex": {
+    "Save-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Save",
                 "control_id": "MainWindow.CustomContactDialog.footButtonWidget.saveButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13536,7 +13536,7 @@
                 "control_id": "teamsAstractItemView.Work",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13548,7 +13548,7 @@
                 "control_id": "teamsAstractItemView.Mobile",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13560,7 +13560,7 @@
                 "control_id": "teamsAstractItemView.Home",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13572,7 +13572,7 @@
                 "control_id": "teamsAstractItemView.SIP",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13584,7 +13584,7 @@
                 "control_id": "MainWindow.CustomContactDialog.mainArea.qt_scrollarea_viewport.displayWidget.propertyContainer.phoneNumbersContainer.PhoneNumberWidget.inputPage.typeComboBox",
                 "control_type": 50003,
                 "control_type_name": "combo box",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13596,7 +13596,7 @@
                 "control_id": "MainWindow.CustomContactDialog.mainArea.qt_scrollarea_viewport.displayWidget.propertyContainer.phoneNumbersContainer.PhoneNumberWidget.inputPage.inputBox.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13608,7 +13608,7 @@
                 "control_id": "MainWindow.CustomContactDialog.mainArea.qt_scrollarea_viewport.displayWidget.propertyContainer.phoneNumbersContainer.PhoneNumberWidget.inputPage.deleteButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13620,7 +13620,7 @@
                 "control_id": "teamsAstractItemView.Top contacts",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13632,7 +13632,7 @@
                 "control_id": "teamsAstractItemView.Other contacts",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13644,31 +13644,31 @@
                 "control_id": "MainWindow.BaseGroupDialog.contentWidget.nameGroupField.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "Cancel-Webex": {
+    "Cancel-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Cancel",
                 "control_id": "MainWindow.BaseGroupDialog.footButtonWidget.cancelButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
     },
-    "Copy email address-Webex": {
+    "Copy email address-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Copy email address",
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.ContactsTabWidget.leftHandSide.ContactList.stackedWidget.contactListTree.qt_scrollarea_viewport.ContactItemWidget.PopupWidget.CentralWidget.ContactCardView.copyEmailButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13685,10 +13685,10 @@
             }
         }
     },
-    "Email address: pilan@cisco.com. Press enter to send an email to Walker Lan.": {
+    "Email address: pilan@capx.com. Press enter to send an email to Walker Lan.": {
         "metadata": {
             "windows": {
-                "control_name": "Email address: pilan@cisco.com. Press enter to send an email to Walker Lan.",
+                "control_name": "Email address: pilan@capx.com. Press enter to send an email to Walker Lan.",
                 "control_id": "ContactsTabProfileDialog.contactProfile.contactProfileStackedWidget.detailedViewPage.detailsInfoArea.qt_scrollarea_viewport.detailWidget.contactInfoWidget.emailWidgetDetailed.emailContent",
                 "control_type": 50025,
                 "control_type_name": "custom",
@@ -13824,7 +13824,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.collapsedLine.infoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13872,7 +13872,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.dialpadView.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.dialpadContainerWidget.oneButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13884,7 +13884,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.dialpadView.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.dialpadContainerWidget.twoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13896,7 +13896,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.dialpadView.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents.dialpadContainerWidget.threeButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13908,7 +13908,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu.CheckForUpdates",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu"
             }
         }
@@ -13920,7 +13920,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu.KeyboardShortcuts",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu"
             }
         }
@@ -13932,7 +13932,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu.HealthChecker",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu"
             }
         }
@@ -13944,7 +13944,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu.HelpCentre",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu"
             }
         }
@@ -13956,7 +13956,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu.WhatsNew",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu"
             }
         }
@@ -13968,7 +13968,7 @@
                 "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu.MobileDownload",
                 "control_type": 50011,
                 "control_type_name": "menu item",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu"
             }
         }
@@ -13980,7 +13980,7 @@
                 "control_id": "UTLink",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow"
             }
         }
@@ -13992,7 +13992,7 @@
                 "control_id": "MobileDownloadQrCode.Qrcodelabel",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.tabSelector.helpButton.helpMenu"
             }
         }
@@ -14167,10 +14167,10 @@
             }
         }
     },
-    "Switch to Webex App": {
+    "Switch to CapxApp App": {
         "metadata": {
             "windows": {
-                "control_name": "Webex",
+                "control_name": "CapxApp",
                 "control_type": 50007,
                 "control_type_name": "list item"
             }
@@ -14239,7 +14239,7 @@
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14251,7 +14251,7 @@
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14263,7 +14263,7 @@
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14275,7 +14275,7 @@
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14318,7 +14318,7 @@
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": null
             }
         }
@@ -14330,7 +14330,7 @@
                 "control_id": null,
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": null
             }
         }
@@ -14342,7 +14342,7 @@
                 "control_id": "more button",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": null
             }
         }
@@ -14431,10 +14431,10 @@
             }
         }
     },
-    "By using Webex, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser": {
+    "By using CapxApp, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "By using Webex, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser",
+                "control_name": "By using CapxApp, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser",
                 "control_id": "SparkApp.MeetingInterstitialPageView.MeetingInterstitialPageForVdi.meetingBodyViewItem.UTLink",
                 "control_type": 50025,
                 "control_type_name": "custom",
@@ -14527,14 +14527,14 @@
             }
         }
     },
-    "Schedule-Webex": {
+    "Schedule-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": " Schedule",
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.scheduleLayoutWidget.scheduleButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14546,19 +14546,19 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.meetingsStackedWidget.meetingContentWidget.QObject",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
     },
-    "Search, meet and call-Webex": {
+    "Search, meet and call-CapxApp": {
         "metadata": {
             "windows": {
                 "control_name": "Search, meet and call",
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationHeaderView.applicationHeaderWidget.centerWidget.roomListTopBarWidget.topBarViews.topBarSearchWidget.WWidget.InputBoxContainer.SearchWidget.searchInputWidget.searchModifierInputWidget",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14570,7 +14570,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.collapsedLine.pmrInfoButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14582,7 +14582,7 @@
                 "control_id": "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.collapsedLine.copyButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow"
             }
         }
@@ -14647,11 +14647,11 @@
             }
         }
     },
-    "For more advanced options, schedule or edit the meeting using the Webex site instead. Schedule using Webex site": {
+    "For more advanced options, schedule or edit the meeting using the CapxApp site instead. Schedule using CapxApp site": {
         "metadata": {
             "windows": {
-                "control_name": "For more advanced options, schedule or edit the meeting using the Webex site instead. Schedule using Webex site",
-                "control_id": "SparkApp.MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.webexSiteButton",
+                "control_name": "For more advanced options, schedule or edit the meeting using the CapxApp site instead. Schedule using CapxApp site",
+                "control_id": "SparkApp.MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.capxAppSiteButton",
                 "control_type": 50005,
                 "control_type_name": "link",
                 "window_name": "Schedule a meeting",

@@ -1,6 +1,6 @@
 # Git Workflow Best Practices
 
-This document outlines the recommended Git workflow for contributing to the WebexRegressShield project.
+This document outlines the recommended Git workflow for contributing to the CapxAppRegressShield project.
 
 ## Table of Contents
 

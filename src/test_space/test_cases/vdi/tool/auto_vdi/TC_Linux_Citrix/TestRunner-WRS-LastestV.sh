@@ -90,13 +90,13 @@ if [ "$EFTBRANCH_PRESENT" = true ]; then
 fi
 
 if [ -n "$EFTBRANCH" ]; then
-    WbxVDI_LatestV=$(python3 WebexVDIgetLatestVer.py --eftbranch "$EFTBRANCH")
+    WbxVDI_LatestV=$(python3 CapxAppVDIgetLatestVer.py --eftbranch "$EFTBRANCH")
 else
-    WbxVDI_LatestV=$(python3 WebexVDIgetLatestVer.py)
+    WbxVDI_LatestV=$(python3 CapxAppVDIgetLatestVer.py)
 fi
 
 if [ -z "$PLUGIN_VERSION" ]; then
-    echo "Latest Webex App version: $WbxVDI_LatestV"
+    echo "Latest CapxApp App version: $WbxVDI_LatestV"
     echo "Latest VDI Plugin version: $WbxVDI_LatestV"
     if [ "$EFTBRANCH_PRESENT" = true ]; then
         echo "EFT app + EFT plugin selected."
@@ -105,7 +105,7 @@ if [ -z "$PLUGIN_VERSION" ]; then
     fi
     PluginVersion="$WbxVDI_LatestV"
 else
-    echo "Start N-4 Testing with Webex App version: $WbxVDI_LatestV"
+    echo "Start N-4 Testing with CapxApp App version: $WbxVDI_LatestV"
     echo "Specified VDI Plugin version: $PLUGIN_VERSION"
     if [ "$EFTBRANCH_PRESENT" = true ]; then
         echo "EFT app + specified plugin selected."
@@ -117,13 +117,13 @@ fi
 
 sleep 5
 echo "Deploying VDI Plugin..."
-python3 WebexVDIgetVdiPlugin.py -v "$PluginVersion"
+python3 CapxAppVDIgetVdiPlugin.py -v "$PluginVersion"
 if [ $? -ne 0 ]; then
     exit 1
 fi
 
 sleep 5
-python3 WebexVDIgetICA.py -s "$SF_URL" -i "automation.ica" -u "$USERNAME" -p "$PWD" -d "$DOMAIN" -a "$VM_GROUP"
+python3 CapxAppVDIgetICA.py -s "$SF_URL" -i "automation.ica" -u "$USERNAME" -p "$PWD" -d "$DOMAIN" -a "$VM_GROUP"
 if [ ! -f "automation.ica" ]; then
     echo "ERROR: automation.ica not found. Aborting."
     exit 1
@@ -141,10 +141,10 @@ OutputFile="$OUTPUT_DIR/output_${WbxVDI_LatestV}_${PluginVersion}_${RunTs}.txt"
 
 if [ "$PLUGIN_VERSION_PROVIDED" = false ]; then
     # plugin version not provided
-    python3 WebexVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$WbxVDI_LatestV" -tc vdi_linux_meeting_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python3 CapxAppVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$WbxVDI_LatestV" -tc vdi_linux_meeting_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
 else
     # plugin version provided
-    python3 WebexVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$PluginVersion" -tc vdi_linux_meeting_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python3 CapxAppVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$PluginVersion" -tc vdi_linux_meeting_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
 fi
 
 if [ -f "output.txt" ]; then
@@ -153,7 +153,7 @@ fi
 
 
 sleep 5
-python3 WebexVDIgetICA.py -s "$SF_URL" -i "automation.ica" -u "$USERNAME" -p "$PWD" -d "$DOMAIN" -a "$VM_GROUP"
+python3 CapxAppVDIgetICA.py -s "$SF_URL" -i "automation.ica" -u "$USERNAME" -p "$PWD" -d "$DOMAIN" -a "$VM_GROUP"
 if [ ! -f "automation.ica" ]; then
     echo "ERROR: automation.ica not found. Aborting."
     exit 1
@@ -167,10 +167,10 @@ OutputFile="$OUTPUT_DIR/output_${WbxVDI_LatestV}_${PluginVersion}_${RunTs}.txt"
 
 if [ "$PLUGIN_VERSION_PROVIDED" = false ]; then
     # plugin version not provided
-    python3 WebexVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$WbxVDI_LatestV" -tc vdi_linux_calling_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python3 CapxAppVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$WbxVDI_LatestV" -tc vdi_linux_calling_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
 else
     # plugin version provided
-    python3 WebexVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$PluginVersion" -tc vdi_linux_calling_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python3 CapxAppVDITCRunner-WRS.py -s "$HVD_IP" -v "$WbxVDI_LatestV" -pv "$PluginVersion" -tc vdi_linux_calling_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
 fi
 
 if [ -f "output.txt" ]; then

@@ -820,8 +820,8 @@ uv run python src/run_test_case_job.py --test_case "examples/ai_check_with_varia
 
 For questions or issues:
 - **Team**: Test Automation Team
-- **Repository**: [webex-regress-shield](https://sqbu-github.cisco.com/binbiwan/webex-regress-shield)
-- **Test Space**: [wrs_test_space](https://sqbu-github.cisco.com/binbiwan/wrs_test_space)
+- **Repository**: [capxApp-regress-shield](https://sqbu-github.capx.com/binbiwan/capxApp-regress-shield)
+- **Test Space**: [wrs_test_space](https://sqbu-github.capx.com/binbiwan/wrs_test_space)
 
 ---
 

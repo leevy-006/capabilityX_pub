@@ -42,7 +42,7 @@ test_case:
         value: default
       expect_state: ""
 
-    - name: "Show my Webex app"
+    - name: "Show my CapxApp app"
       action:
         type: key
         value: default
@@ -113,7 +113,7 @@ test_case:
         value: tab
       expect_state: ""
       ai_check:
-        prompt: "Analyze the control image. show my webex app option is unchecked. Output: ✅Success or ❌Failure. Reasoning: <short explanation>"
+        prompt: "Analyze the control image. show my capxApp app option is unchecked. Output: ✅Success or ❌Failure. Reasoning: <short explanation>"
 
     - name: "Direct Esc Key Press"
       action:

@@ -15,7 +15,7 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: cisco.webex.com/meet/minl5
+        value: capx.capxApp.com/meet/minl5
 
     - name: "Next"
       action:

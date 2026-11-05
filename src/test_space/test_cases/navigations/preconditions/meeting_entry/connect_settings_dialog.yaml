@@ -1,5 +1,5 @@
 test_case:
-  name: Connect to Webex meeting settings window
+  name: Connect to CapxApp meeting settings window
   team: RegressShield
   check_points: ["Keyboard Navigation"]
 
@@ -8,7 +8,7 @@ test_case:
       platforms: ["windows"]
       action:
         type: function
-        value: connect_webex_window
+        value: connect_capxApp_window
         parameters:
           ctrl_id: "OptionsDialog"
 
@@ -16,6 +16,6 @@ test_case:
       platforms: ["mac"]
       action:
         type: function
-        value: connect_webex_window
+        value: connect_capxApp_window
         parameters:
           ctrl_id: "_NS:9"

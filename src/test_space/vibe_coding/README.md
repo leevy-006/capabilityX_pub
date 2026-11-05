@@ -275,7 +275,7 @@ Covers joining a meeting from various entry points. `post_conditions` are **omit
 |---|---|---|
 | `guest join a meeting`, `guest join meeting`, `join as guest` | `navigations/preconditions/app_entry/guest_join_a_meeting` | No (parameterized: `meeting_link`, `name`) |
 | `guest join pmr`, `guest join meeting room` | `navigations/basic/guest_join_PMR` | No |
-| `join a meeting webex`, `join webex meeting` | `navigations/preconditions/app_core/join_a_meeting_webex` | Yes (adds `sign_in_to_app`) |
+| `join a meeting capxApp`, `join capxApp meeting` | `navigations/preconditions/app_core/join_a_meeting_capxApp` | Yes (adds `sign_in_to_app`) |
 
 ### How to Run
 
@@ -286,7 +286,7 @@ Generate the test case and review it manually before execution:
 ```
 /add-test-case-join-meetings Create "guest join meeting" test case.
 steps:
-  1. guest join a meeting, meeting_link: "binbiwan@cisco.webex.com", name: "tony"
+  1. guest join a meeting, meeting_link: "binbiwan@capx.capxApp.com", name: "tony"
 ```
 
 Output: `test_cases/acc_regression/meetings/actions/guest_join_meeting.yaml`
@@ -303,7 +303,7 @@ Generate the test case and automatically execute it without manual intervention:
 ```
 /add-test-case-join-meetings Create "guest join meeting" test case.
 steps:
-  1. guest join a meeting, meeting_link: "binbiwan@cisco.webex.com", name: "tony"
+  1. guest join a meeting, meeting_link: "binbiwan@capx.capxApp.com", name: "tony"
 after create test case finished, please run it.
 ```
 
@@ -319,7 +319,7 @@ The generated step will include a `parameters` block:
     type: local_api
     value: "navigations/preconditions/app_entry/guest_join_a_meeting"
     parameters:
-      meeting_link: "binbiwan@cisco.webex.com"
+      meeting_link: "binbiwan@capx.capxApp.com"
       name: "tony"
 ```
 
@@ -383,7 +383,7 @@ Example YAML:
       type: local_api
       value: "navigations/preconditions/app_entry/guest_join_a_meeting"
       parameters:
-        meeting_link: "binbiwan@cisco.webex.com"
+        meeting_link: "binbiwan@capx.capxApp.com"
         name: "tony"
 ```
 
@@ -411,7 +411,7 @@ steps:
 
 ### When to use `/add-strategy` instead
 
-If your feature needs to **interact with the live Webex UI at runtime** (locate a control, click it, read its state), use `/add-strategy` — that creates a new `<type>_action_strategy.py` file.
+If your feature needs to **interact with the live CapxApp UI at runtime** (locate a control, click it, read its state), use `/add-strategy` — that creates a new `<type>_action_strategy.py` file.
 
 | Feature | Load time? | UI interaction? | Prompt |
 |---|---|---|---|

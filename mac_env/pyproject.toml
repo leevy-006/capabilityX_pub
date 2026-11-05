@@ -1,7 +1,7 @@
 [project]
-name = "webex-regress-shield-mac"
+name = "capxApp-regress-shield-mac"
 version = "0.1.0"
-description = "Mac environment for webex-regress-shield (Python 3.9.6)"
+description = "Mac environment for capxApp-regress-shield (Python 3.9.6)"
 readme = "../README.md"
 requires-python = "==3.9.6"
 dependencies = [

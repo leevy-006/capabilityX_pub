@@ -1,7 +1,7 @@
 test_case:
   name: guest_join_from_browser_meetingLink
-  description: Guest user opens a meeting link in browser, clicks Launch Webex App, and joins the meeting through the desktop application
-  expect_result: The guest user successfully joins the meeting by launching Webex app from browser
+  description: Guest user opens a meeting link in browser, clicks Launch CapxApp App, and joins the meeting through the desktop application
+  expect_result: The guest user successfully joins the meeting by launching CapxApp app from browser
   pre_conditions:
     - navigations/basic/uninstall_app
     - navigations/basic/install_app
@@ -12,24 +12,24 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://cisco.webex.com/meet/zhenhzho"
+          site_url: "https://capx.capxApp.com/meet/zhenhzho"
         wait_time: 5
       # comment: "Open Edge browser and navigate to meeting link"
-    # --- Click Launch Webex App button in browser ---
-    - name: "Open Webex"
+    # --- Click Launch CapxApp App button in browser ---
+    - name: "Open CapxApp"
       action:
         type: key
         value: default
         wait_time: 5
       optional: true
-      # comment: "Click the Launch Webex button on the web page"
-    - name: "Open Webex app"
+      # comment: "Click the Launch CapxApp button on the web page"
+    - name: "Open CapxApp app"
       action:
         type: key
         value: default
         wait_time: 5
       optional: true
-      # comment: "Alternative button name for launching Webex"
+      # comment: "Alternative button name for launching CapxApp"
     - name: "Launch meeting"
       action:
         type: key
@@ -37,24 +37,24 @@ test_case:
         wait_time: 5
       optional: true
       # comment: "Alternative button name for launching meeting"
-    # --- Handle browser dialog to open Webex ---
+    # --- Handle browser dialog to open CapxApp ---
     - name: "Open"
       action:
         type: key
         value: default
         wait_time: 5
       optional: true
-      # comment: "Browser dialog confirmation to open Webex app"
-    # --- Switch focus to Webex desktop app ---
-    - name: "Connect to Webex app window"
+      # comment: "Browser dialog confirmation to open CapxApp app"
+    # --- Switch focus to CapxApp desktop app ---
+    - name: "Connect to CapxApp app window"
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
         parameters:
           ctrl_id: "MainWindow"
         wait_time: 3
-      # comment: "Switch focus from browser to Webex application window"
-    # --- Now in Webex desktop app - Guest join flow ---
+      # comment: "Switch focus from browser to CapxApp application window"
+    # --- Now in CapxApp desktop app - Guest join flow ---
     - name: "Name. Required. Textbox"
       action:
         type: input

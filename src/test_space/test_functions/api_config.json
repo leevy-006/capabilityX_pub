@@ -39,8 +39,8 @@
     "timeout": 30,
     "description": "Customizable API call with dynamic parameters"
   },
-  "webex_send_message_api": {
-    "url": "https://webexapis.com/v1/messages",
+  "capxApp_send_message_api": {
+    "url": "https://capxAppapis.com/v1/messages",
     "method": "POST",
     "headers": {
       "Authorization": "Bearer {{access_token}}",
@@ -52,7 +52,7 @@
     },
     "expected_status": 200,
     "timeout": 30,
-    "description": "Send message to Webex space"
+    "description": "Send message to CapxApp space"
   },
   "run_init_app_functions_api": {
     "url": "{{base_url}}/api/run_init_app_functions",
@@ -63,7 +63,7 @@
     "body": {},
     "expected_status": 200,
     "timeout": 60,
-    "description": "Initialize Webex application via agent API",
+    "description": "Initialize CapxApp application via agent API",
     "agent_node": "calling_agent_01"
   },
   "skip_app_reinstall_api": {
@@ -75,7 +75,7 @@
     "body": {},
     "expected_status": 200,
     "timeout": 60,
-    "description": "Skip Webex application reinstall via agent API",
+    "description": "Skip CapxApp application reinstall via agent API",
     "agent_node": "calling_agent_01"
   },
   "run_calling_functions_api": {

@@ -57,9 +57,9 @@ if __name__ == "__main__":
     test_instance.test_generate_ui_path_by_index('2.1.1.2.3.2.1.13.1.5.2', 1)
     # test_instance.test_generate_optimal_control_path(10, " Test Speaker")
     # test_instance.test_generate_optimal_control_min_path(2, " Blur, 2 of 12, Unselected")
-    # test_instance.test_generate_optimal_control_second_path(2, " Webex Menu")
+    # test_instance.test_generate_optimal_control_second_path(2, " CapxApp Menu")
     # test_instance.test_get_control_Level_by_prefix_name("Mute", "Main_CallStripButton_Audio")
     # test_instance.test_get_control_Level_by_prefix_name_and_id("Annotate", None)
     # test_instance.test_get_control_Level_by_prefix_name_and_id("Mute", "Main_CallStripButton_Audio")
-    # test_instance.test_get_last_from_control_name(" Webex Menu")
+    # test_instance.test_get_last_from_control_name(" CapxApp Menu")
 

@@ -3,8 +3,8 @@ from datetime import datetime
 import py7zr
 
 
-def vdi_compress_ciscospark_logs(output_dir=None):
-    logs = os.path.join(os.environ["LOCALAPPDATA"], "CiscoSpark", "Logs")
+def vdi_compress_capxspark_logs(output_dir=None):
+    logs = os.path.join(os.environ["LOCALAPPDATA"], "CapxSpark", "Logs")
     if not os.path.isdir(logs):
         raise FileNotFoundError(logs)
 
@@ -13,8 +13,8 @@ def vdi_compress_ciscospark_logs(output_dir=None):
 
     out = os.path.join(
         output_dir,
-#        f"CiscoSpark-Logs-{datetime.now():%Y%m%d-%H%M%S}.7z",
-        f"CiscoSpark-Logs.7z",
+#        f"CapxSpark-Logs-{datetime.now():%Y%m%d-%H%M%S}.7z",
+        f"CapxSpark-Logs.7z",
     )
 
     with py7zr.SevenZipFile(out, "w") as archive:

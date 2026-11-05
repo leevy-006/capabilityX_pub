@@ -1,6 +1,6 @@
 test_suite:
   name: settings
-  team: webexregressshield
+  team: capxAppregressshield
   owner: yanfzhen
   platform: windows
   language: [en]

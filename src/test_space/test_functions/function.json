@@ -19,7 +19,7 @@
                 },
                 "project": {
                     "type": "string",
-                    "description": "Project name: 'webex_app', 'control_hub', etc. If null, reads from config file",
+                    "description": "Project name: 'capxApp_app', 'control_hub', etc. If null, reads from config file",
                     "default": null
                 },
                 "skip_main_db": {
@@ -103,10 +103,10 @@
         }
     },
     {
-        "name": "send_message_to_webex",
-        "description": "Send message to Webex teams using bot",
-        "module_path": "test_space.test_functions.webex_bot.send_message",
-        "function_name": "send_message_to_webex",
+        "name": "send_message_to_capxApp",
+        "description": "Send message to CapxApp teams using bot",
+        "module_path": "test_space.test_functions.capxApp_bot.send_message",
+        "function_name": "send_message_to_capxApp",
         "parameters": {
             "type": "object",
             "properties": {
@@ -122,16 +122,16 @@
         }
     },
     {
-        "name": "connect_webex_window",
-        "description": "Connect to and focus on Webex application window",
+        "name": "connect_capxApp_window",
+        "description": "Connect to and focus on CapxApp application window",
         "module_path": "test_space.test_functions.ui_controls.window_control",
-        "function_name": "connect_webex_window",
+        "function_name": "connect_capxApp_window",
         "parameters": {
             "type": "object",
             "properties": {
-                "webex_main_pid": {
+                "capxApp_main_pid": {
                     "type": "integer",
-                    "description": "Webex main process PID"
+                    "description": "CapxApp main process PID"
                 },
                 "ctrl_id": {
                     "type": "string",
@@ -140,21 +140,21 @@
                 }
             },
             "required": [
-                "webex_main_pid"
+                "capxApp_main_pid"
             ]
         }
     },
     {
-        "name": "connect_webex_app_main_window",
-        "description": "Connect to and focus on Webex application main window",
+        "name": "connect_capxApp_app_main_window",
+        "description": "Connect to and focus on CapxApp application main window",
         "module_path": "test_space.test_functions.ui_controls.window_control",
-        "function_name": "connect_webex_app_main_window",
+        "function_name": "connect_capxApp_app_main_window",
         "parameters": {
             "type": "object",
             "properties": {
-                "webex_main_pid": {
+                "capxApp_main_pid": {
                     "type": "integer",
-                    "description": "Webex main process PID"
+                    "description": "CapxApp main process PID"
                 },
                 "ctrl_id": {
                     "type": "string",
@@ -163,21 +163,21 @@
                 }
             },
             "required": [
-                "webex_main_pid"
+                "capxApp_main_pid"
             ]
         }
     },
     {
-        "name": "connect_webex_meeting_main_window",
-        "description": "Connect to and focus on Webex application meeting main window",
+        "name": "connect_capxApp_meeting_main_window",
+        "description": "Connect to and focus on CapxApp application meeting main window",
         "module_path": "test_space.test_functions.ui_controls.window_control",
-        "function_name": "connect_webex_meeting_main_window",
+        "function_name": "connect_capxApp_meeting_main_window",
         "parameters": {
             "type": "object",
             "properties": {
-                "webex_main_pid": {
+                "capxApp_main_pid": {
                     "type": "integer",
-                    "description": "Webex main process PID"
+                    "description": "CapxApp main process PID"
                 },
                 "ctrl_id": {
                     "type": "string",
@@ -186,7 +186,7 @@
                 }
             },
             "required": [
-                "webex_main_pid"
+                "capxApp_main_pid"
             ]
         }
     },
@@ -347,12 +347,12 @@
                 "tool_dir": {
                     "type": "string",
                     "description": "Path to apple-thread-test-01 toolkit directory",
-                    "default": "/Users/webexdev/wme-thread-tools/apple-thread-test-01"
+                    "default": "/Users/capxAppdev/wme-thread-tools/apple-thread-test-01"
                 },
                 "target_process": {
                     "type": "string",
                     "description": "Process name to attach xctrace to",
-                    "default": "Webex"
+                    "default": "CapxApp"
                 }
             },
             "required": []
@@ -572,17 +572,17 @@
         }
     },
     {
-        "name": "send_stress_message_to_webex",
-        "description": "Send stress test message to Webex bot and wait for specified duration",
-        "module_path": "test_space.test_functions.webex_bot.stress_test",
-        "function_name": "send_stress_message_to_webex",
+        "name": "send_stress_message_to_capxApp",
+        "description": "Send stress test message to CapxApp bot and wait for specified duration",
+        "module_path": "test_space.test_functions.capxApp_bot.stress_test",
+        "function_name": "send_stress_message_to_capxApp",
         "parameters": {
             "type": "object",
             "properties": {
                 "markdown_message": {
                     "type": "string",
                     "description": "Stress test message to send in markdown format",
-                    "default": "<@personEmail:awebexbot@webex.bot> join fullmode18@appletestci.webex.com audio=off video=on send_reactions=on send_chat=on with 10 ucf_api duration 3"
+                    "default": "<@personEmail:acapxAppbot@capxApp.bot> join fullmode18@appletestci.capxApp.com audio=off video=on send_reactions=on send_chat=on with 10 ucf_api duration 3"
                 },
                 "duration": {
                     "type": "integer",
@@ -594,10 +594,10 @@
         }
     },
     {
-        "name": "send_stress_message_to_webex_dynamic",
-        "description": "Send stress test message to Webex bot using dynamic parameters from settings (no YAML hardcoded values)",
-        "module_path": "test_space.test_functions.webex_bot.stress_test",
-        "function_name": "send_stress_message_to_webex_dynamic",
+        "name": "send_stress_message_to_capxApp_dynamic",
+        "description": "Send stress test message to CapxApp bot using dynamic parameters from settings (no YAML hardcoded values)",
+        "module_path": "test_space.test_functions.capxApp_bot.stress_test",
+        "function_name": "send_stress_message_to_capxApp_dynamic",
         "parameters": {
             "type": "object",
             "properties": {},
@@ -846,7 +846,7 @@
     },
     {
         "name": "install_app",
-        "description": "Install Webex application",
+        "description": "Install CapxApp application",
         "module_path": "functions.handlers.app_core_functions",
         "function_name": "install_app",
         "parameters": {
@@ -856,7 +856,7 @@
     },
     {
         "name": "uninstall_app",
-        "description": "Uninstall Webex application",
+        "description": "Uninstall CapxApp application",
         "module_path": "functions.handlers.app_core_functions",
         "function_name": "uninstall_app",
         "parameters": {
@@ -866,7 +866,7 @@
     },
     {
         "name": "relaunch_app",
-        "description": "Relaunch Webex application",
+        "description": "Relaunch CapxApp application",
         "module_path": "functions.handlers.app_core_functions",
         "function_name": "run_init_app_functions",
         "parameters": {
@@ -885,7 +885,7 @@
                 "site_url": {
                     "type": "string",
                     "description": "URL to navigate to",
-                    "default": "https://web.webex.com"
+                    "default": "https://web.capxApp.com"
                 },
                 "browser": {
                     "type": "string",
@@ -1175,10 +1175,10 @@
         }
     },
     {
-        "name": "vdi_compress_ciscospark_logs",
-        "description": "Compress Webex App Logs",
-        "module_path": "test_space.test_functions.basic_functions.vdi_compress_ciscospark_logs",
-        "function_name": "vdi_compress_ciscospark_logs",
+        "name": "vdi_compress_capxspark_logs",
+        "description": "Compress CapxApp App Logs",
+        "module_path": "test_space.test_functions.basic_functions.vdi_compress_capxspark_logs",
+        "function_name": "vdi_compress_capxspark_logs",
         "parameters": {
             "type": "object",
             "properties": {}
@@ -1186,7 +1186,7 @@
     },
     {
         "name":"get_control_window_name",
-        "description":"Get the control window name of the Webex application",
+        "description":"Get the control window name of the CapxApp application",
         "module_path":"test_space.test_functions.ui_controls.window_control",
         "function_name":"get_control_window_name",
         "parameters": {
@@ -1197,8 +1197,8 @@
     },
     {
         "name":"get_correlation_id_from_log",
-        "description":"Get the correlation ID from the Webex application log",
-        "module_path":"test_space.test_functions.basic_functions.webex_app_log_parser",
+        "description":"Get the correlation ID from the CapxApp application log",
+        "module_path":"test_space.test_functions.basic_functions.capxApp_app_log_parser",
         "function_name":"get_correlation_id_from_log",
         "parameters": {
             "type": "object",
@@ -1208,7 +1208,7 @@
     },
     {
         "name":"get_meeting_join_result",
-        "description":"Get meeting join result from Webex backend using correlation ID",
+        "description":"Get meeting join result from CapxApp backend using correlation ID",
         "module_path":"test_space.test_functions.basic_functions.get_guest_join_metrics",
         "function_name":"get_meeting_join_result",
         "parameters": {
@@ -1220,7 +1220,7 @@
                         "type": "string"
                     },
                     "description": "List of columns to query for meeting join result",
-                    "default": ["outcome", "mediaOutcome", "resultName", "identifiers_webexSiteName"]
+                    "default": ["outcome", "mediaOutcome", "resultName", "identifiers_capxAppSiteName"]
                 }
             },
             "required": []
@@ -1331,8 +1331,8 @@
     },
     {
         "name": "bundle_logs",
-        "description": "Package Webex log files into a ZIP archive",
-        "module_path": "test_space.test_functions.basic_functions.webex_app_log_pack",
+        "description": "Package CapxApp log files into a ZIP archive",
+        "module_path": "test_space.test_functions.basic_functions.capxApp_app_log_pack",
         "function_name": "bundle_logs",
         "parameters": {
             "type": "object",

@@ -62,8 +62,8 @@ ping 127.0.0.1 -n 3 > nul
 echo.
 echo ===== Current date/time: %DATE% %TIME% =====
 echo New Test Run is started...
-echo Uninstalling existing Webex VDI Plugin...
-wmic product where name="Webex VDI Plug-in" call uninstall
+echo Uninstalling existing CapxApp VDI Plugin...
+wmic product where name="CapxApp VDI Plug-in" call uninstall
 
 set "EFTBRANCH="
 set "EFTBRANCH_PRESENT="
@@ -80,14 +80,14 @@ if defined EFTBRANCH_PRESENT (
 )
 
 if defined EFTBRANCH (
-    for /f "delims=" %%i in ('python WebexVDIgetLatestVer.py --eftbranch %EFTBRANCH%') do set WbxVDI_LatestV=%%i
+    for /f "delims=" %%i in ('python CapxAppVDIgetLatestVer.py --eftbranch %EFTBRANCH%') do set WbxVDI_LatestV=%%i
 ) else (
-    for /f "delims=" %%i in ('python WebexVDIgetLatestVer.py') do set WbxVDI_LatestV=%%i
+    for /f "delims=" %%i in ('python CapxAppVDIgetLatestVer.py') do set WbxVDI_LatestV=%%i
 )
-:: echo Latest Webex App version: %WbxVDI_LatestV%
+:: echo Latest CapxApp App version: %WbxVDI_LatestV%
 
 if not defined PLUGIN_VERSION (
-    echo Latest Webex App version: %WbxVDI_LatestV%
+    echo Latest CapxApp App version: %WbxVDI_LatestV%
     echo Latest VDI Plugin version: %WbxVDI_LatestV%
     if defined EFTBRANCH_PRESENT (
         echo EFT app + EFT plugin selected.
@@ -96,7 +96,7 @@ if not defined PLUGIN_VERSION (
     )
     set "PLUGIN_VERSION=%WbxVDI_LatestV%"
 ) else (
-    echo Start N-4 Testing with Webex App version: %WbxVDI_LatestV%
+    echo Start N-4 Testing with CapxApp App version: %WbxVDI_LatestV%
     echo Specified VDI Plugin version: %PLUGIN_VERSION%
     if defined EFTBRANCH_PRESENT (
         echo EFT app + specified plugin selected.
@@ -109,14 +109,14 @@ if not defined PLUGIN_VERSION (
 ping 127.0.0.1 -n 5 > nul
 echo Deploying VDI Plugin...
 
-echo Running: python WebexVDIgetVdiPlugin.py -v %PLUGIN_VERSION%
-python WebexVDIgetVdiPlugin.py -v %PLUGIN_VERSION%
+echo Running: python CapxAppVDIgetVdiPlugin.py -v %PLUGIN_VERSION%
+python CapxAppVDIgetVdiPlugin.py -v %PLUGIN_VERSION%
 if errorlevel 1 exit /b %errorlevel%
 
 
 ping 127.0.0.1 -n 5 > nul
-echo Running: python WebexVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
-python WebexVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
+echo Running: python CapxAppVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
+python CapxAppVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
 if not exist "automation.ica" (
     echo ERROR: automation.ica not found. Aborting.
     exit /b 1
@@ -134,20 +134,20 @@ set "OutputFile=output\output_%WbxVDI_LatestV%_%PLUGIN_VERSION%_%RunTs%.txt"
 
 if not defined PLUGIN_VERSION_PROVIDED (
     REM %1 does NOT exist
-    echo Running: python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_meeting_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
-    python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_meeting_sanity_testing-main  -o output.txt --deployTeamsWindows yes --vdi-env Citrix	
+    echo Running: python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_meeting_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_meeting_sanity_testing-main  -o output.txt --deployTeamsWindows yes --vdi-env Citrix	
 ) else (
     REM %1 exists
-    echo Running: python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_meeting_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
-    python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_meeting_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    echo Running: python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_meeting_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_meeting_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
 )
 
 if exist "output.txt" copy /y "output.txt" "%OutputFile%" > nul
 
 
 ping 127.0.0.1 -n 5 > nul
-echo Running: python WebexVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
-python WebexVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
+echo Running: python CapxAppVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
+python CapxAppVDIgetICA.py -s "%SF_URL%" -i "automation.ica" -u "%USERNAME%" -p "%PWD%" -d "%DOMAIN%" -a "%VM_GROUP%"
 if not exist "automation.ica" (
     echo ERROR: automation.ica not found. Aborting.
     exit /b 1
@@ -162,12 +162,12 @@ set "OutputFile=output\output_%WbxVDI_LatestV%_%PLUGIN_VERSION%_%RunTs%.txt"
 
 if not defined PLUGIN_VERSION_PROVIDED (
     REM %1 does NOT exist
-    echo Running: python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_calling_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
-    python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_calling_sanity_testing-main  -o output.txt --deployTeamsWindows yes --vdi-env Citrix	
+    echo Running: python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_calling_sanity_testing-main -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %WbxVDI_LatestV% -tc vdi_windows_calling_sanity_testing-main  -o output.txt --deployTeamsWindows yes --vdi-env Citrix	
 ) else (
     REM %1 exists
-    echo Running: python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_calling_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
-    python WebexVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_calling_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    echo Running: python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_calling_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
+    python CapxAppVDITCRunner-WRS.py -s %HVD_IP% -v %WbxVDI_LatestV% -pv %PLUGIN_VERSION% -tc vdi_windows_calling_sanity_testing_N-4 -o output.txt --deployTeamsWindows yes --vdi-env Citrix
 )
 
 if exist "output.txt" copy /y "output.txt" "%OutputFile%" > nul

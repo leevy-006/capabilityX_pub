@@ -37,7 +37,7 @@ router = APIRouter()
 
 @router.post("/run_meetings_functions", response_model=StartMeetingResponse)
 def run_meetings_functions():
-    """Start a Webex meeting"""
+    """Start a CapxApp meeting"""
     try:
         result = function_registry.execute_function('run_meetings_functions')
         return StartMeetingResponse(status="Meeting started")
@@ -46,7 +46,7 @@ def run_meetings_functions():
     
 @router.post("/start_pmr_meeting", response_model=StartMeetingResponse)
 def start_pmr_meeting():
-    """Start a Webex meeting"""
+    """Start a CapxApp meeting"""
     try:
         function_registry.execute_function('start_pmr_meeting')
         return StartMeetingResponse(status="Meeting started")
@@ -55,7 +55,7 @@ def start_pmr_meeting():
 
 @router.post("/end_meeting", response_model=EndMeetingResponse)
 def end_meeting():
-    """End a Webex meeting"""
+    """End a CapxApp meeting"""
     try:
         function_registry.execute_function('end_meeting')
         return EndMeetingResponse(status="Meeting ended")
@@ -64,7 +64,7 @@ def end_meeting():
 
 @router.post("/invite_people", response_model=BaseResponse)
 def invite_people():
-    """Invite people to a Webex meeting"""
+    """Invite people to a CapxApp meeting"""
     try:
         function_registry.execute_function('invite_people')
         return BaseResponse(message="People invited")

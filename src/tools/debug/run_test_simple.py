@@ -138,7 +138,7 @@ class UniversalTestRunner:
     def _apply_debug_settings(self):
         """Apply debug-friendly settings"""
         # Disable features not needed for debugging
-        FeatureToggle.features['installer'] = False      # No Webex install
+        FeatureToggle.features['installer'] = False      # No CapxApp install
         FeatureToggle.features['upload_output'] = False  # No upload
         
         # Set basic settings
@@ -149,7 +149,7 @@ class UniversalTestRunner:
         icon, test_type = self._detect_test_type()
         
         LOGGER_INFO(f"{icon} UNIVERSAL DEBUG: Running test case '{self.case_name}'", "CYAN")
-        LOGGER_INFO("   ✅ Webex installation: DISABLED", "GREEN")
+        LOGGER_INFO("   ✅ CapxApp installation: DISABLED", "GREEN")
         LOGGER_INFO("   ✅ Report upload: DISABLED", "GREEN")
         LOGGER_INFO("   ✅ Reports saved locally only", "GREEN")
         LOGGER_INFO(f"🎯 Test Type: {test_type}", "BLUE")

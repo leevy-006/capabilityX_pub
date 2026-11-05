@@ -2,7 +2,7 @@
 
 ## Overview
 
-The WebexRegressShield framework adopts a layered architecture design that supports three test execution modes: **Test Case**, **Test Batch**, and **Test Suite**. This design ensures both atomicity and reusability of test cases while supporting complex scenario combinations and validations.
+The CapxAppRegressShield framework adopts a layered architecture design that supports three test execution modes: **Test Case**, **Test Batch**, and **Test Suite**. This design ensures both atomicity and reusability of test cases while supporting complex scenario combinations and validations.
 
 **Version:** 2.0  
 **Last Updated:** January 7, 2026
@@ -74,7 +74,7 @@ src/test_space/
 │   │   │   ├── app_entry/
 │   │   │   │   └── sign_in_to_app.yaml
 │   │   │   └── app_core/
-│   │   │       └── start_a_webex_meeting.yaml
+│   │   │       └── start_a_capxApp_meeting.yaml
 │   │   ├── functional/                  # Functional operations
 │   │   │   └── in_meeting/
 │   │   │       ├── audio/
@@ -207,7 +207,7 @@ navigations/
 │   ├── app_entry/          # Application entry related
 │   │   └── sign_in_to_app.yaml
 │   └── app_core/           # Core application operations
-│       └── start_a_webex_meeting.yaml
+│       └── start_a_capxApp_meeting.yaml
 ├── functional/             # Functional operations
 │   └── in_meeting/         # In-meeting operations
 │       └── video/
@@ -223,7 +223,7 @@ navigations/
   - **Function:** Sign in to application
   - **Responsibility:** Only complete the sign-in operation
   
-- `src/test_space/test_cases/navigations/preconditions/app_core/start_a_webex_meeting.yaml`
+- `src/test_space/test_cases/navigations/preconditions/app_core/start_a_capxApp_meeting.yaml`
   - **Function:** Start a meeting
   - **Responsibility:** Only complete the start meeting operation
   
@@ -238,7 +238,7 @@ test_case:
   name: vbg_static
   pre_conditions:
     - navigations/preconditions/app_entry/sign_in_to_app
-    - navigations/preconditions/app_core/start_a_webex_meeting
+    - navigations/preconditions/app_core/start_a_capxApp_meeting
   steps:
     - navigations/functional/in_meeting/video/change_virtual_background
   post_conditions:
@@ -282,7 +282,7 @@ test_case:
   pre_conditions:
     - navigations/basic/install_app
     - navigations/preconditions/app_entry/sign_in_to_app
-    - navigations/preconditions/app_core/start_a_webex_meeting
+    - navigations/preconditions/app_core/start_a_capxApp_meeting
   
   steps:
     - name: "Verify virtual background accessibility"
@@ -336,7 +336,7 @@ test_case:
   
   steps:
     - navigations/preconditions/app_entry/sign_in_to_app
-    - navigations/preconditions/app_core/start_a_webex_meeting
+    - navigations/preconditions/app_core/start_a_capxApp_meeting
     - navigations/functional/in_meeting/audio/verify_audio
     - navigations/postconditions/end_meeting
 ```
@@ -381,7 +381,7 @@ test_case:
   
   pre_conditions:
     - navigations/preconditions/app_entry/sign_in_to_app
-    - navigations/preconditions/app_core/start_a_webex_meeting
+    - navigations/preconditions/app_core/start_a_capxApp_meeting
   
   steps:
     - name: "Apply new filter"
@@ -518,7 +518,7 @@ test_suite:
   pre_conditions:
     - navigations/basic/install_app
     - navigations/preconditions/app_entry/sign_in_to_app
-    - navigations/preconditions/app_core/start_a_webex_meeting
+    - navigations/preconditions/app_core/start_a_capxApp_meeting
   
   # Verify sequentially in the same meeting
   test_cases:
@@ -720,7 +720,7 @@ test_suite:
 ## Support
 
 - **Test Automation Team**
-- **Repository**: sqbu-github.cisco.com:binbiwan/wrs_test_space
+- **Repository**: sqbu-github.capx.com:binbiwan/wrs_test_space
 - **Documentation**: src/test_space/
 
 ---

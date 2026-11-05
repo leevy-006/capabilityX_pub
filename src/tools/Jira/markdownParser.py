@@ -204,7 +204,7 @@ def FileNewJiraNotifition(JiraInfos):
     for jiraInfo in JiraInfos:
         jiraID = jiraInfo[0]
         title = jiraInfo[1]
-        newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID})** [{title}]\n'''
+        newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.capx.com/jira/browse/{jiraID})** [{title}]\n'''
         message = message + newLine
     sendMessageToTeams(message,roomId="a48ab4a0-7d98-11f0-95e9-4735252c61fe")
 

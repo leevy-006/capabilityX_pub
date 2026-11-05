@@ -1,6 +1,6 @@
 test_case:
   name: guest_join_videoAddress
-  description: Webex app is active, click "Join a meeting", then join a meeting by a video address
+  description: CapxApp app is active, click "Join a meeting", then join a meeting by a video address
   expect_result: The guest user successfully join a meeting by video address.
   pre_conditions:
     - navigations/basic/uninstall_app
@@ -14,7 +14,7 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: 10027016674@convergedats.webex.com
+        value: 10027016674@convergedats.capxApp.com
     - name: "Next"
       action:
         type: key

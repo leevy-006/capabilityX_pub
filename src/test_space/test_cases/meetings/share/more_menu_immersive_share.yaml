@@ -22,7 +22,7 @@ test_case:
         type: key
         value: default
         wait_time: 2
-      expect_state: "Webex presenter floating window"
+      expect_state: "CapxApp presenter floating window"
       ai_check:
         prompt: "Analyze the desktop screenshot. there’s a self-view “person” video tile overlayed on the shared content, usually at the bottom-right. Output: ✅Success or ❌Failure. Reasoning: <short explanation>"
     - name: "Jump to share control bar"

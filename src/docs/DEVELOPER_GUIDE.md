@@ -1,6 +1,6 @@
 # Developer Guide
 
-This guide provides comprehensive information for developers contributing to the WebexRegressShield project.
+This guide provides comprehensive information for developers contributing to the CapxAppRegressShield project.
 
 ## Table of Contents
 
@@ -25,23 +25,23 @@ This guide provides comprehensive information for developers contributing to the
 The test cases are managed in a separate repository as a Git submodule for better team collaboration and modularity.
 
 **Repositories:**
-- **Main Repository**: `git@sqbu-github.cisco.com:binbiwan/webex-regress-shield.git`
-- **Test Space Submodule**: `git@sqbu-github.cisco.com:binbiwan/wrs_test_space.git`
+- **Main Repository**: `git@sqbu-github.capx.com:binbiwan/capxApp-regress-shield.git`
+- **Test Space Submodule**: `git@sqbu-github.capx.com:binbiwan/wrs_test_space.git`
 
 ### First-Time Setup
 
 **Clone with submodules in one command:**
 
 ```bash
-git clone --recurse-submodules git@sqbu-github.cisco.com:binbiwan/webex-regress-shield.git
-cd webex-regress-shield
+git clone --recurse-submodules git@sqbu-github.capx.com:binbiwan/capxApp-regress-shield.git
+cd capxApp-regress-shield
 ```
 
 **Or if you already cloned without submodules:**
 
 ```bash
-git clone git@sqbu-github.cisco.com:binbiwan/webex-regress-shield.git
-cd webex-regress-shield
+git clone git@sqbu-github.capx.com:binbiwan/capxApp-regress-shield.git
+cd capxApp-regress-shield
 git submodule update --init --recursive
 ```
 
@@ -226,7 +226,7 @@ git push origin your-feature-branch
 **Add submodule** (for new repository setup only):
 
 ```bash
-git submodule add git@sqbu-github.cisco.com:binbiwan/wrs_test_space.git src/test_space
+git submodule add git@sqbu-github.capx.com:binbiwan/wrs_test_space.git src/test_space
 ```
 
 ### Test Case Structure
@@ -273,7 +273,7 @@ test_case:
 
 ## Installation
 
-WebexRegressShield requires Python 3.10.11 or later and uses UV for package management.
+CapxAppRegressShield requires Python 3.10.11 or later and uses UV for package management.
 
 **Install UV:**
 
@@ -293,7 +293,7 @@ uv sync
 Create a `.env` file in the project root (copy from `.env.example` if available):
 
 ```bash
-PYTHONPATH=C:\path\to\webex-regress-shield
+PYTHONPATH=C:\path\to\capxApp-regress-shield
 # Add other required environment variables
 ```
 
@@ -363,7 +363,7 @@ uv run python src/run_test_case_job.py --test_case "stress/test_stress" --keepAp
 ## Project Structure
 
 ```text
-webex-regress-shield/
+capxApp-regress-shield/
 ├── src/
 │   ├── run_test_case_job.py      # Main test runner
 │   ├── run_locator.py             # Control locator tool

@@ -21,12 +21,12 @@ test_case:
         type: function
         value: set_clipboard_text
         parameters:
-          text: ucf-fedramptest.webex.com/meet/thzhucisco
+          text: ucf-fedramptest.capxApp.com/meet/thzhucapx
     - name: "Meeting number or link. Required."
       action:
         type: shortcut
         value: ctrl+v
-    - name: "Next-Join a meeting - Webex"
+    - name: "Next-Join a meeting - CapxApp"
       action:
         type: key
         value: default

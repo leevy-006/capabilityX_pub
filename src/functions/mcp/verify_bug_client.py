@@ -12,7 +12,7 @@ import threading
 
 # Add project src path so that 'core', 'config', etc. can be imported
 current_file_dir = os.path.dirname(os.path.abspath(__file__))
-# D:\code\WebexRegressSheild\src\functions\mcp -> up 2 levels -> D:\code\WebexRegressSheild\src
+# D:\code\CapxAppRegressSheild\src\functions\mcp -> up 2 levels -> D:\code\CapxAppRegressSheild\src
 src_dir = os.path.dirname(os.path.dirname(current_file_dir))
 if src_dir not in sys.path:
     sys.path.insert(0, src_dir)
@@ -27,7 +27,7 @@ def health():
     """Health check"""
     return jsonify({
         "status": "ok",
-        "service": "WebexRegressSheild Simple API Client"
+        "service": "CapxAppRegressSheild Simple API Client"
     })
 
 

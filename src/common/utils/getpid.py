@@ -1,9 +1,9 @@
 import psutil
 from common.utils.logger import LOGGER_INFO, LOGGER_DEBUG, LOGGER_WARNING, LOGGER_ERROR
 
-def get_webex_main_pid():
+def get_capxApp_main_pid():
     all_processes = psutil.process_iter()
-    process_name = "CiscoCollabHost.exe"
+    process_name = "CapxCollabHost.exe"
     hosted_processes = []
     for process in all_processes:
         try:
@@ -15,16 +15,16 @@ def get_webex_main_pid():
 
     if hosted_processes:
         desired_process = hosted_processes[0]
-        LOGGER_INFO(f"webex main process found: {desired_process.name()} (PID: {desired_process.pid})")
+        LOGGER_INFO(f"capxApp main process found: {desired_process.name()} (PID: {desired_process.pid})")
     else:
-        LOGGER_ERROR("webex main process not found")
+        LOGGER_ERROR("capxApp main process not found")
         return None
 
     return desired_process.pid
 
-def get_webex_media_pid():
+def get_capxApp_media_pid():
     all_processes = psutil.process_iter()
-    process_name = "CiscoCollabHost.exe"
+    process_name = "CapxCollabHost.exe"
     hosted_processes = []
     for process in all_processes:
         try:
@@ -36,13 +36,13 @@ def get_webex_media_pid():
 
     if hosted_processes:
         desired_process = hosted_processes[0]
-        LOGGER_INFO(f"webex media process found: {desired_process.name()} (PID: {desired_process.pid})")
+        LOGGER_INFO(f"capxApp media process found: {desired_process.name()} (PID: {desired_process.pid})")
     else:
-        LOGGER_ERROR("webex media process not found")
+        LOGGER_ERROR("capxApp media process not found")
         return None
 
     return desired_process.pid
 
 if __name__ == "__main__":
-    get_webex_main_pid()
-    get_webex_media_pid()
+    get_capxApp_main_pid()
+    get_capxApp_media_pid()

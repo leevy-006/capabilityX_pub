@@ -20,7 +20,7 @@ JIRA_token = os.getenv("JIRA_TOKEN")
 
 class ReportParserToJira(object):
     def __init__(self,fullPath,rowNumber) -> None:
-        host = 'gc-hgh05-level2-lab-irc-5.cisco.com'
+        host = 'gc-hgh05-level2-lab-irc-5.capx.com'
         port = 3306
         user = 'test'
         password = 'pass'
@@ -96,9 +96,9 @@ class ReportParserToJira(object):
     
     def _getJiraLabels(self, jiraType: Optional[str]) -> Optional[list[str]]:
         labels = {
-            "Focus Ring": ["WebexRegressShield", "WRS_FocusRing"],
-            "i18n": ["WebexRegressShield_localization"],
-            "Screen Reader": ["WebexRegressShield"]
+            "Focus Ring": ["CapxAppRegressShield", "WRS_FocusRing"],
+            "i18n": ["CapxAppRegressShield_localization"],
+            "Screen Reader": ["CapxAppRegressShield"]
         }
         return labels.get(jiraType) if jiraType is not None else None
     
@@ -235,10 +235,10 @@ class ReportParserToJira(object):
         for jiraInfo in JiraInfos:
             jiraID = jiraInfo[0]
             title = jiraInfo[1]
-            newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID})** [{title}]\n'''
+            newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.capx.com/jira/browse/{jiraID})** [{title}]\n'''
             message = message + newLine
         
-        message = message + f'''* **[More ... ](https://jira-eng-gpk2.cisco.com/jira/secure/Dashboard.jspa?selectPageId=61721)**'''
+        message = message + f'''* **[More ... ](https://jira-eng-gpk2.capx.com/jira/secure/Dashboard.jspa?selectPageId=61721)**'''
         self.messageBot.sendMessageToTeams(message,roomId="a48ab4a0-7d98-11f0-95e9-4735252c61fe")
 
     def ParserReportAndFileBugs(self):
@@ -268,7 +268,7 @@ class ReportParserToJira(object):
             
             jiraID,title = self._fileJiraBug(row)
             if jiraID is not None:
-                print(f'''New focus ring bug: https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID}''')
+                print(f'''New focus ring bug: https://jira-eng-gpk2.capx.com/jira/browse/{jiraID}''')
                 date = datetime.today().date()
                 sql1 = '''
                 INSERT INTO issue_db.issue_by_wrs
@@ -371,7 +371,7 @@ class TeamsJiraIssueReporter(object):
         return {"fields": payload}
 
     def sendCreateIssueRequest(self,payload):
-        url = "https://jira-eng-gpk2.cisco.com/jira/rest/api/2/issue/"
+        url = "https://jira-eng-gpk2.capx.com/jira/rest/api/2/issue/"
 
         headers = {
             "Accept": "application/json",
@@ -398,11 +398,11 @@ class TeamsJiraIssueReporter(object):
 
     
     def ModifyWatcher(self,JiraID,watcher):
-        J = JIRA(server='https://jira-eng-gpk2.cisco.com/jira', token_auth=self.JIRA_token)
+        J = JIRA(server='https://jira-eng-gpk2.capx.com/jira', token_auth=self.JIRA_token)
         J.add_watcher(JiraID,watcher)
 
     def update_reporter(self, JiraID, reporter="binbiwan"):
-        jira_url = 'https://jira-eng-gpk2.cisco.com/jira'
+        jira_url = 'https://jira-eng-gpk2.capx.com/jira'
         jira = JIRA(server=jira_url, token_auth=JIRA_token)
         issue = jira.issue(JiraID)
         fields = {}
@@ -413,7 +413,7 @@ class TeamsJiraIssueReporter(object):
             print(f"reporter has no jira access: {JiraID}: {e}")
 
     def update_fields_for_issue(self,issue_id, field):
-        jira_url = 'https://jira-eng-gpk2.cisco.com/jira'
+        jira_url = 'https://jira-eng-gpk2.capx.com/jira'
         jira = JIRA(server=jira_url, token_auth=JIRA_token)
         try:
             issue = jira.issue(issue_id)
@@ -436,7 +436,7 @@ class TeamsJiraIssueReporter(object):
         payload = self.__formatBugPayload()
         JiraID = self.sendCreateIssueRequest(payload)
         if JiraID !=None:
-            print(f'''New Jira Created: https://jira-eng-gpk2.cisco.com/jira/browse/{JiraID}''')
+            print(f'''New Jira Created: https://jira-eng-gpk2.capx.com/jira/browse/{JiraID}''')
             for watcher in self.watchers:
                 self.ModifyWatcher(JiraID,watcher)
             self.update_reporter(JiraID)
@@ -447,7 +447,7 @@ class TeamsJiraIssueReporter(object):
             "Authorization": AUTHORIZATION,
             "X-Atlassian-Token": "no-check"
         }
-        url = f"https://jira-eng-gpk2.cisco.com/jira/rest/api/2/issue/{issue_key}/attachments"
+        url = f"https://jira-eng-gpk2.capx.com/jira/rest/api/2/issue/{issue_key}/attachments"
         files = []
         try:
             for image_path in image_paths:
@@ -468,7 +468,7 @@ class TeamsJiraIssueReporter(object):
         return uploaded_urls
 
     def delete_attachment(self, attachment_id):
-        url = f"https://jira-eng-gpk2.cisco.com/jira/rest/api/2/attachment/{attachment_id}"
+        url = f"https://jira-eng-gpk2.capx.com/jira/rest/api/2/attachment/{attachment_id}"
         headers = {
             "Authorization": AUTHORIZATION
         }
@@ -480,12 +480,12 @@ class TeamsJiraIssueReporter(object):
 
     @staticmethod
     def AddComments(jiraID,comments):
-        J = JIRA(server='https://jira-eng-gpk2.cisco.com/jira', token_auth=JIRA_token)
+        J = JIRA(server='https://jira-eng-gpk2.capx.com/jira', token_auth=JIRA_token)
         J.add_comment(jiraID, comments)
 
     @staticmethod
     def Search(jql):
-        url = f'''https://jira-eng-gpk2.cisco.com/jira/rest/api/2/search?{jql}'''
+        url = f'''https://jira-eng-gpk2.capx.com/jira/rest/api/2/search?{jql}'''
 
         headers = {
             "Content-Type": "application/json",
@@ -506,7 +506,7 @@ class TeamsJiraIssueReporter(object):
     
     @staticmethod
     def FilterAndUpdateTeamPT():
-        jql = f'''jql=labels%20%3D%20WebexRegressSheild%20and%20"Epic%20Link"%20%3DSPARK-559755%20and%20"Team%2FPT"%20not%20in%20(Polaris)'''
+        jql = f'''jql=labels%20%3D%20CapxAppRegressSheild%20and%20"Epic%20Link"%20%3DSPARK-559755%20and%20"Team%2FPT"%20not%20in%20(Polaris)'''
         JiraIDs = TeamsJiraIssueReporter.Search(jql)
         for jiraID in JiraIDs:
             jira = TeamsJiraIssueReporter(None,None)
@@ -514,7 +514,7 @@ class TeamsJiraIssueReporter(object):
             fields['reporter'] = {'name': "binbiwan"}
             fields['customfield_11800'] = {"value": "Polaris"}
             jira.update_fields_for_issue(jiraID,fields)
-            print(f'''update: https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID} to Polaris''')
+            print(f'''update: https://jira-eng-gpk2.capx.com/jira/browse/{jiraID} to Polaris''')
 #================================================================================================================================
 
 class MysqlConnection(object):
@@ -587,7 +587,7 @@ class MessageBot(object):
     def sendMessageToTeams(self,message,roomId ="c0af0ac0-772f-11ef-9431-6382b932281b"):    
         if roomId is None:
             return 
-        sparkapi = 'https://webexapis.com/v1/messages'
+        sparkapi = 'https://capxAppapis.com/v1/messages'
         headers = {
                 'Content-Type': 'application/json;charset=UTF-8',
                 'Authorization': f'''Bearer {self.bear_token}'''
@@ -605,7 +605,7 @@ class MessageBot(object):
     def sendMessageToPerson(self,emailaddress, message): 
         if emailaddress is None:
             return
-        sparkapi = 'https://webexapis.com/v1/messages'
+        sparkapi = 'https://capxAppapis.com/v1/messages'
         headers = {
                 'Content-Type': 'application/json;charset=UTF-8',
                 'Authorization': f'''Bearer {self.bear_token}'''
@@ -624,7 +624,7 @@ class MessageBot(object):
         if roomId is None:
             return
             
-        sparkapi = 'https://webexapis.com/v1/messages'
+        sparkapi = 'https://capxAppapis.com/v1/messages'
         headers = {
             'Content-Type': 'application/json;charset=UTF-8',
             'Authorization': f'''Bearer {self.bear_token}'''
@@ -655,7 +655,7 @@ class MessageBot(object):
         if emailaddress is None:
             return
             
-        sparkapi = 'https://webexapis.com/v1/messages'
+        sparkapi = 'https://capxAppapis.com/v1/messages'
         headers = {
             'Content-Type': 'application/json;charset=UTF-8',
             'Authorization': f'''Bearer {self.bear_token}'''

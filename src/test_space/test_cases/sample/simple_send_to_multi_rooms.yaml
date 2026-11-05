@@ -1,5 +1,5 @@
 test_case:
-  name: Connect to Webex meeting main window (Ensure the meeting window is already open before running this case)
+  name: Connect to CapxApp meeting main window (Ensure the meeting window is already open before running this case)
   team: RegressShield
   account: weiqin5
   message_room: ["76295280-183c-11f1-95e9-13602a46d1f8", "f231f590-0729-11f1-867a-0fed11fb7fb9"]
@@ -10,7 +10,7 @@ test_case:
       - navigations/basic/sign_in
 
   steps:
-    - name: "connect webex window"
+    - name: "connect capxApp window"
       action:
         type: function
-        value: connect_webex_window
+        value: connect_capxApp_window

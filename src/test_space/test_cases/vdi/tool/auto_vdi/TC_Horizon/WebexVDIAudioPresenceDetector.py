@@ -1,14 +1,14 @@
 """Audio presence detector (music/voice vs blank/noise).
 
 Examples:
-    python WebexVDIAudioPresenceDetector.py
-    python WebexVDIAudioPresenceDetector.py --duration-seconds 60
-    python WebexVDIAudioPresenceDetector.py --no-duration --meter
-    python WebexVDIAudioPresenceDetector.py --backend sounddevice
-    python WebexVDIAudioPresenceDetector.py --backend soundcard --list-speakers
-    python WebexVDIAudioPresenceDetector.py --backend soundcard --speaker "monitor"
-    python WebexVDIAudioPresenceDetector.py --deps
-    python WebexVDIAudioPresenceDetector.py --classify --classifier-model model.joblib
+    python CapxAppVDIAudioPresenceDetector.py
+    python CapxAppVDIAudioPresenceDetector.py --duration-seconds 60
+    python CapxAppVDIAudioPresenceDetector.py --no-duration --meter
+    python CapxAppVDIAudioPresenceDetector.py --backend sounddevice
+    python CapxAppVDIAudioPresenceDetector.py --backend soundcard --list-speakers
+    python CapxAppVDIAudioPresenceDetector.py --backend soundcard --speaker "monitor"
+    python CapxAppVDIAudioPresenceDetector.py --deps
+    python CapxAppVDIAudioPresenceDetector.py --classify --classifier-model model.joblib
 """
 
 import argparse
@@ -105,15 +105,15 @@ def _print_deps():
 
 def _print_examples():
     print("Examples:")
-    print("  python WebexVDIAudioPresenceDetector.py")
-    print("  python WebexVDIAudioPresenceDetector.py --duration-seconds 60")
-    print("  python WebexVDIAudioPresenceDetector.py --no-duration --meter")
-    print("  python WebexVDIAudioPresenceDetector.py --no-duration --meter-ui")
-    print("  python WebexVDIAudioPresenceDetector.py --backend sounddevice")
-    print("  python WebexVDIAudioPresenceDetector.py --backend soundcard --list-speakers")
-    print("  python WebexVDIAudioPresenceDetector.py --backend soundcard --speaker \"monitor\"")
-    print("  python WebexVDIAudioPresenceDetector.py --deps")
-    print("  python WebexVDIAudioPresenceDetector.py --classify --classifier-model model.joblib --class-labels voice,music")
+    print("  python CapxAppVDIAudioPresenceDetector.py")
+    print("  python CapxAppVDIAudioPresenceDetector.py --duration-seconds 60")
+    print("  python CapxAppVDIAudioPresenceDetector.py --no-duration --meter")
+    print("  python CapxAppVDIAudioPresenceDetector.py --no-duration --meter-ui")
+    print("  python CapxAppVDIAudioPresenceDetector.py --backend sounddevice")
+    print("  python CapxAppVDIAudioPresenceDetector.py --backend soundcard --list-speakers")
+    print("  python CapxAppVDIAudioPresenceDetector.py --backend soundcard --speaker \"monitor\"")
+    print("  python CapxAppVDIAudioPresenceDetector.py --deps")
+    print("  python CapxAppVDIAudioPresenceDetector.py --classify --classifier-model model.joblib --class-labels voice,music")
 
 
 def _require_sounddevice():
@@ -127,20 +127,20 @@ def _require_sounddevice():
 
 def _print_helper():
     print("Helper commands:")
-    print("  python WebexVDIAudioPresenceDetector.py")
-    print("  python WebexVDIAudioPresenceDetector.py --meter")
-    print("  python WebexVDIAudioPresenceDetector.py --meter-ui")
-    print("  python WebexVDIAudioPresenceDetector.py --duration-seconds 30")
-    print("  python WebexVDIAudioPresenceDetector.py --no-duration --meter")
-    print("  python WebexVDIAudioPresenceDetector.py --no-duration --meter-ui")
-    print("  python WebexVDIAudioPresenceDetector.py --backend sounddevice")
-    print("  python WebexVDIAudioPresenceDetector.py --backend soundcard --list-speakers")
-    print("  python WebexVDIAudioPresenceDetector.py --backend soundcard --speaker \"monitor\"")
-    print("  python WebexVDIAudioPresenceDetector.py --classify --classifier-model model.joblib --class-labels voice,music")
-    print("  python WebexVDIAudioPresenceDetector.py --deps")
+    print("  python CapxAppVDIAudioPresenceDetector.py")
+    print("  python CapxAppVDIAudioPresenceDetector.py --meter")
+    print("  python CapxAppVDIAudioPresenceDetector.py --meter-ui")
+    print("  python CapxAppVDIAudioPresenceDetector.py --duration-seconds 30")
+    print("  python CapxAppVDIAudioPresenceDetector.py --no-duration --meter")
+    print("  python CapxAppVDIAudioPresenceDetector.py --no-duration --meter-ui")
+    print("  python CapxAppVDIAudioPresenceDetector.py --backend sounddevice")
+    print("  python CapxAppVDIAudioPresenceDetector.py --backend soundcard --list-speakers")
+    print("  python CapxAppVDIAudioPresenceDetector.py --backend soundcard --speaker \"monitor\"")
+    print("  python CapxAppVDIAudioPresenceDetector.py --classify --classifier-model model.joblib --class-labels voice,music")
+    print("  python CapxAppVDIAudioPresenceDetector.py --deps")
     print("  python dataset_setup.py --out-dir dataset --auto-install-ffmpeg")
     print("  python train_audio_classifier.py --data-dir dataset --model-out model.joblib")
-    print("  python WebexVDIAudioPresenceDetector.py --classify --classifier-model model.joblib")
+    print("  python CapxAppVDIAudioPresenceDetector.py --classify --classifier-model model.joblib")
 
 
 def _is_wasapi_device(device_index: int) -> bool:

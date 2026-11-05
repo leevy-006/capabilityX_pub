@@ -2,8 +2,8 @@ test_case:
   name: sign_out_shortcut
   owner: huanwan3
   account: fullmode18
-  description: Sign out from Webex app using Alt+Q shortcut
-  expect_result: User is signed out from Webex app
+  description: Sign out from CapxApp app using Alt+Q shortcut
+  expect_result: User is signed out from CapxApp app
   pre_conditions: []
 
   steps:

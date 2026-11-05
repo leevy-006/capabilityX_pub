@@ -45,24 +45,24 @@ WORKFLOW: Dict[str, Dict[str, Any]]  = {
         },
         "INPUT_VALUES": {
             "6": {
-                "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput": "binbiwan.cisco@webex.com",
-                "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput":"binbiwan.cisco@webex.com",
+                "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput": "binbiwan.capx@capxApp.com",
+                "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput":"binbiwan.capx@capxApp.com",
                 "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.nameInput.UTTextField.textInput": "bts_tony2",
                 "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.nameInput.UTTextField.textInput":"bts_tony2",
                 "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.emailInput.UTTextField.textInput": "bts_tony2@mailinator.com",
                 "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.emailInput.UTTextField.textInput":"bts_tony2@mailinator.com",
-                "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput":"binbiwan.cisco@webex.com",
+                "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput":"binbiwan.capx@capxApp.com",
                 "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.nameInput.UTTextField.textInput":"bts_tony2",
                 "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.emailInput.UTTextField.textInput":"bts_tony2@mailinator.com"
             },
             "6.8": {
-                "SparkApp.MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput": "binbiwan.cisco@webex.com",
-                "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput":"binbiwan.cisco@webex.com",
+                "SparkApp.MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput": "binbiwan.capx@capxApp.com",
+                "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput":"binbiwan.capx@capxApp.com",
                 "SparkApp.MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.nameInput.UTTextField.textInput": "bts_tony2",
                 "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.nameInput.UTTextField.textInput":"bts_tony2",
                 "SparkApp.MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.emailInput.UTTextField.textInput": "bts_tony2@mailinator.com",
                 "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.emailInput.UTTextField.textInput":"bts_tony2@mailinator.com",
-                "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput":"binbiwan.cisco@webex.com",
+                "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput":"binbiwan.capx@capxApp.com",
                 "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.nameInput.UTTextField.textInput":"bts_tony2",
                 "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.emailInput.UTTextField.textInput":"bts_tony2@mailinator.com"
             }
@@ -582,7 +582,7 @@ WORKFLOW: Dict[str, Dict[str, Any]]  = {
                 "SparkApp.MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingSignInUpEmailWidget.dataStackedWidget.dataWidget.enterEmailField.UTTextField.textInput": "bwc.sha+136@gmail.com",
                 "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingSignInUpEmailWidget.dataStackedWidget.dataWidget.enterEmailField.UTTextField.textInput": "bwc.sha+136@gmail.com",
                 "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingSignInUpEmailWidget.enterEmailField.UTTextField.textInput":"bwc.sha+136@gmail.com",
-                "IDToken2": "Cisco!2345",
+                "IDToken2": "Capx!2345",
                 "username": "allianz7",
                 "password": "Happy123!@#"
             }

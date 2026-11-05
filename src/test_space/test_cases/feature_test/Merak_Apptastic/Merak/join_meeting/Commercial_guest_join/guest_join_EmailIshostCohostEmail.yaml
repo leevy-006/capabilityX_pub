@@ -15,7 +15,7 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: https://appletestci.webex.com/meet/fullmode15
+        value: https://appletestci.capxApp.com/meet/fullmode15
       
     - name: "Next"
       action:

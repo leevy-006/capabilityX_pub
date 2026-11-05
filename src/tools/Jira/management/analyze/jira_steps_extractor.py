@@ -1,7 +1,7 @@
 """
 Test Steps Extractor
 Extracts structured test information from JIRA bug descriptions
-Author: WebexRegressShield Team
+Author: CapxAppRegressShield Team
 """
 
 import re
@@ -547,13 +547,13 @@ if __name__ == "__main__":
 
 *Action Performed:*
 Prerequisites:
--Download and install the Webex app
+-Download and install the CapxApp app
 -Log in with a test account, e.g., test@example.com
 
 Steps:
-1. Using Windows + JAWS, open the Webex App.
+1. Using Windows + JAWS, open the CapxApp App.
 2. Tab to focus on the 'Meetings' button from the left-side menu and press Enter to activate it.
-3. Tab to focus on the 'Start a Webex meeting' or a scheduled meeting button and press Enter to start the meeting.
+3. Tab to focus on the 'Start a CapxApp meeting' or a scheduled meeting button and press Enter to start the meeting.
 
 *Expected Result:*
 When the user navigates to the Participants list, the screen reader should announce the list properly.

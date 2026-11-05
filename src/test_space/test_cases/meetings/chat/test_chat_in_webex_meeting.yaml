@@ -3,7 +3,7 @@ test_case:
   team: RegressShield
   owner: huanwan3
   account: fullmode18
-  description: Complete test - Verify chat functionality in regular Webex meeting. User signs in, starts regular meeting, sends chat message, and signs out.
+  description: Complete test - Verify chat functionality in regular CapxApp meeting. User signs in, starts regular meeting, sends chat message, and signs out.
   expect_result: Successfully completes full chat workflow in regular meeting
   
   pre_conditions:

@@ -1,5 +1,5 @@
 test_case:
-  name: join_a_meeting_webex
+  name: join_a_meeting_capxApp
   check_points: ["Keyboard Navigation"]
 
   pre_conditions:  

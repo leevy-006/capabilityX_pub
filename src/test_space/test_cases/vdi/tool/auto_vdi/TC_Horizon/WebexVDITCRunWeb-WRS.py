@@ -320,7 +320,7 @@ def index():
 def RuntestL():
     start_time = time.time()
     filepath = os.getcwd()
-    print ('Running WebexVDI Automation Test - Lastest main build',filepath)
+    print ('Running CapxAppVDI Automation Test - Lastest main build',filepath)
     os.chdir(filepath)
     eft_branch = request.args.get("eftbranch")
     if eft_branch:
@@ -335,7 +335,7 @@ def RuntestL():
 def RuntestL_H():
     start_time = time.time()
     filepath = os.getcwd()
-    print('Running WebexVDI Automation Test - Horizon latest build', filepath)
+    print('Running CapxAppVDI Automation Test - Horizon latest build', filepath)
     os.chdir(filepath)
     cmd = ['TC-TestRunner-Horizon-LatestV.bat'] if IS_WINDOWS else ['bash', 'TC-TestRunner-Horizon-LatestV.sh']
     returncode = runCommand(cmd)
@@ -346,7 +346,7 @@ def RuntestL_H():
 def RuntestN():
     start_time = time.time()
     filepath = os.getcwd()
-    print ('Running WebexVDI Automation Test - N-4 build',filepath)
+    print ('Running CapxAppVDI Automation Test - N-4 build',filepath)
     os.chdir(filepath)
     eft_branch = request.args.get("eftbranch")
     if eft_branch:
@@ -549,7 +549,7 @@ def screenshot():
 def detect_tone_route():
     start_time = time.time()
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    script_path = os.path.join(script_dir, "WebexVDICallToneDetector.py")
+    script_path = os.path.join(script_dir, "CapxAppVDICallToneDetector.py")
     if not os.path.isfile(script_path):
         return jsonify({"error": f"Missing script: {script_path}"}), 404
 
@@ -606,7 +606,7 @@ def detect_tone_route():
 @app.route('/sendAudio')
 def send_audio_route():
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    script_path = os.path.join(script_dir, "WebexVDITxAudio.py")
+    script_path = os.path.join(script_dir, "CapxAppVDITxAudio.py")
     if not os.path.isfile(script_path):
         return jsonify({"error": f"Missing script: {script_path}"}), 404
 
@@ -642,7 +642,7 @@ def send_audio_route():
 @app.route('/detectAudio')
 def detect_audio_route():
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    script_path = os.path.join(script_dir, "WebexVDIAudioPresenceDetector.py")
+    script_path = os.path.join(script_dir, "CapxAppVDIAudioPresenceDetector.py")
     if not os.path.isfile(script_path):
         return jsonify({"error": f"Missing script: {script_path}"}), 404
 

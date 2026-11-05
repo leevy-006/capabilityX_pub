@@ -14,20 +14,20 @@ Rules:
 Rule 10: If the scenario contains 'join a meeting', 'meeting link' or , perform the following:
   - Reasoning:
     - "1": "Join a meeting"
-    - "2": "Input a meeting number or link: binbiwan.cisco@webex.com"
+    - "2": "Input a meeting number or link: binbiwan.capx@capxApp.com"
     - "3": "Input Name: bts tony1"
-    - "4": "Input Email Address: binbiwan.cisco@webex.com"
-    - "5": "Navigate Webex Meetings interface and identify controls."
+    - "4": "Input Email Address: binbiwan.capx@capxApp.com"
+    - "5": "Navigate CapxApp Meetings interface and identify controls."
     - "6": "GPT Analysis of Accessibility Compliance."
   - actions:
-    - step1 = 'Navigate Webex interface'
+    - step1 = 'Navigate CapxApp interface'
     - step2 = 'generate control dataset'
     - step3 = 'analyze control acc base on WCAG'
     - step4 = 'Fire Jira Bug for Non-Compliant Controls.'
 
 Rule 100: If the scenario contains 'analyze acc base on WCAG' or 'analyze screen reader' or 'screen reader analysis', perform the following:
   - Reasoning:
-    - "1": "Navigate Webex Meetings interface and identify controls."
+    - "1": "Navigate CapxApp Meetings interface and identify controls."
     - "2": "Generate Control Dataset."
     - "3": "GPT Analysis of Accessibility Compliance."
     - "4": "Generate Accessibility Report."
@@ -52,7 +52,7 @@ Rule 102: If the scenario contains 'please help me to anaylze the controls acces
     - step1 = 'generate control dataset'
     - step2 = 'analyze control acc base on WCAG'
 
-Rule 103: If the scenario contains 'please help me to anaylze webex meetings controls accessibility', perform the following:
+Rule 103: If the scenario contains 'please help me to anaylze capxApp meetings controls accessibility', perform the following:
   - Reasoning:
     - "1": "Generate Control Dataset."
     - "2": "Analyze control acc base on WCAG."

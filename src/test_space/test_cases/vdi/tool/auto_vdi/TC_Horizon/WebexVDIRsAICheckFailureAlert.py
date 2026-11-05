@@ -7,14 +7,14 @@ from typing import List, Optional, Tuple
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
-            "Build a Webex alert message for a specific AI Check Failure entry "
-            "from WebexVDIRsReportAnalyzer output."
+            "Build a CapxApp alert message for a specific AI Check Failure entry "
+            "from CapxAppVDIRsReportAnalyzer output."
         )
     )
     parser.add_argument(
         "--analyzer-output",
         required=True,
-        help="Path to AI Check Failure List output file produced by WebexVDIRsReportAnalyzer.py",
+        help="Path to AI Check Failure List output file produced by CapxAppVDIRsReportAnalyzer.py",
     )
     parser.add_argument(
         "--match-case",
@@ -67,21 +67,21 @@ def collect_mentions(base_mention: str, case_name: str, reason: str) -> str:
     normalized_reason = normalize(reason)
 
     if "vdi_healthchecker" in normalized_case:
-        mentions.append(f"{format_person_email_mention('jingkhua@cisco.com')} 🔥 🚒")
+        mentions.append(f"{format_person_email_mention('jingkhua@capx.com')} 🔥 🚒")
 
     is_vbg = "vbg" in normalized_case
     is_sharing = "sharing" in normalized_case and "receive" not in normalized_case
     is_annotation = "annotation" in normalized_case
     is_whiteboard = "whiteboard" in normalized_case
     if is_vbg or is_sharing or is_annotation or is_whiteboard:
-        mentions.append(f"{format_person_email_mention('hchen2@cisco.com')} 🌄 🖥️ 🖌️ 🛠️")
+        mentions.append(f"{format_person_email_mention('hchen2@capx.com')} 🌄 🖥️ 🖌️ 🛠️")
 
     blank_keywords = ("blank", "grey")
     context_keywords = ("window", "screen", "shared content", "video", "preview", "selfview")
     if any(keyword in normalized_reason for keyword in blank_keywords) and any(
         keyword in normalized_reason for keyword in context_keywords
     ):
-        mentions.append(f"{format_person_email_mention('funiu@cisco.com')} 🔲 🛠️")
+        mentions.append(f"{format_person_email_mention('funiu@capx.com')} 🔲 🛠️")
 
     unique_mentions = []
     seen = set()

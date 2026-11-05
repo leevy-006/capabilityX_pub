@@ -64,7 +64,7 @@ class I18nReportGenerator:
         title = self._formatJiraTitle(row, df)
         description = self._formatJiraDescription(row)
         jira = TeamsJiraIssueReporter(title, description, self.jiraVersion)
-        jira.labels = ["WebexRegressShield_localization"]
+        jira.labels = ["CapxAppRegressShield_localization"]
         jiraID = jira.creatBug()
         title = title.replace("'", "\\'").replace("#!", "\\'")
         return jiraID, title
@@ -108,7 +108,7 @@ class I18nReportGenerator:
 
             jiraID, title = self._fileJiraBug(row, df)
             if jiraID is not None:
-                print(f"New Localization bug: https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID}")
+                print(f"New Localization bug: https://jira-eng-gpk2.capx.com/jira/browse/{jiraID}")
                 maxCount -= 1
                 date = datetime.today().date()
                 sql_insert = (
@@ -140,7 +140,7 @@ class I18nReportGenerator:
             df.at[index, 'References'] = f'<b>{row["References"]}</b>'
             if data:
                 df.at[index, 'Jira'] = (
-                    f'<a href="https://jira-eng-gpk2.cisco.com/jira/browse/{data[0][0]}" '
+                    f'<a href="https://jira-eng-gpk2.capx.com/jira/browse/{data[0][0]}" '
                     f'target="_blank">{data[0][0]}</a>'
                 )
 

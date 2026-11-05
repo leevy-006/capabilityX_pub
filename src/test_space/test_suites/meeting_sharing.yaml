@@ -24,7 +24,7 @@ test_suite:
     - meetings/share/test_basic_screen_sharing
     - meetings/share/start_camera_sharing
     - meetings/share/start_portion_sharing
-    - meetings/share/share_webex_app
+    - meetings/share/share_capxApp_app
     # - meetings/share/share_single_app
     # - meetings/share/share_multi_app
     # - meetings/share/switch_window_sharing

@@ -473,7 +473,7 @@ class NavigationTestCaseGenerator:
             
         Example:
             For "2.1.1.2.30.3.1" with slice_points=[4, 7] and categorization:
-            - Returns ["navigations/basic/sign_in_after_entering_your_password", "in_meeting/start_a_webex_meeting"]
+            - Returns ["navigations/basic/sign_in_after_entering_your_password", "in_meeting/start_a_capxApp_meeting"]
             - First parent at depth 7 (in app_core category), then its parent at depth 4 (in in_meeting category)
         """
         dependencies = []

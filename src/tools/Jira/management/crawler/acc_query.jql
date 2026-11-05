@@ -1,4 +1,4 @@
-project in (SPARK, Webex, WBX-WAP, "Webex Calling", PROVISION, WXCMIGRATE, WXCAPIBULK, JABBER, WHL) 
+project in (SPARK, CapxApp, WBX-WAP, "CapxApp Calling", PROVISION, WXCMIGRATE, WXCAPIBULK, JABBER, WHL) 
 and labels in (508-accessibility, Accessibility, accessibility-Mobile, accessibility-Web, applause_man, ApplauseTest, Allianz-accessibility, applause_man, ApplauseTest, AccTeamTest, Applause-Usability, accessibility, Accessibility-Bug) 
 and type not in (Epic, UX, "Portfolio Feature") 
 and created >= -104w 

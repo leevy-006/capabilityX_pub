@@ -1,5 +1,5 @@
 """
-Meeting-related functions for Webex meetings
+Meeting-related functions for CapxApp meetings
 """
 import os
 import sys
@@ -19,7 +19,7 @@ from common.utils.logger import LOGGER_INFO, LOGGER_ERROR
 
 def run_calling_functions(test_suite_list = ['acc_regression/calling/answer_calling_ucm']):
     """
-    Run the specified test suites for Webex calling
+    Run the specified test suites for CapxApp calling
     
     Args:
         test_suite_list (list): List of test suite names to run (relative to test_suites/ directory)

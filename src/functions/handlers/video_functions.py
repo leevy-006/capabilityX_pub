@@ -1,12 +1,12 @@
 """
-Video-related functions for Webex meetings
+Video-related functions for CapxApp meetings
 """
 import time
 from typing import Dict, Any, Optional
 
 
 def start_video():
-    """Start video in a Webex meeting"""
+    """Start video in a CapxApp meeting"""
     # This would integrate with the actual video control logic
     # For now, returning a placeholder response
     return {
@@ -17,7 +17,7 @@ def start_video():
 
 
 def stop_video():
-    """Stop video in a Webex meeting"""
+    """Stop video in a CapxApp meeting"""
     # This would integrate with the actual video control logic
     # For now, returning a placeholder response
     return {
@@ -28,7 +28,7 @@ def stop_video():
 
 
 def toggle_video():
-    """Toggle video on/off in a Webex meeting"""
+    """Toggle video on/off in a CapxApp meeting"""
     # This would integrate with the actual video control logic
     # For now, returning a placeholder response
     return {
@@ -39,7 +39,7 @@ def toggle_video():
 
 
 def check_video_status():
-    """Check current video status in a Webex meeting"""
+    """Check current video status in a CapxApp meeting"""
     # This would integrate with the actual video status checking logic
     # For now, returning a placeholder response
     return {

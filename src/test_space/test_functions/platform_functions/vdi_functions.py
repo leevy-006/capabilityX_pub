@@ -1,5 +1,5 @@
 
-from tools.webexApp import appHandler
+from tools.capxAppApp import appHandler
 from common.utils.logger import LOGGER_INFO, LOGGER_ERROR
 from config.paths import TEST_SUITE_PATH, TEST_CASES_PATH
 from pathlib import Path

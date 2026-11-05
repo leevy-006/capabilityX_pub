@@ -1,16 +1,16 @@
 """Ringback/call-progress tone detector.
 
 Examples:
-    python WebexVDICallToneDetector.py
-    python WebexVDICallToneDetector.py --ringback-single --ringback-on 0.9 --ringback-off 4.8
-    python WebexVDICallToneDetector.py --duration-seconds 60
-    python WebexVDICallToneDetector.py --no-duration
-    python WebexVDICallToneDetector.py --list-loopback
-    python WebexVDICallToneDetector.py --backend sounddevice
-    python WebexVDICallToneDetector.py --backend soundcard --list-speakers
-    python WebexVDICallToneDetector.py --backend soundcard --speaker "Realtek"
-    python WebexVDICallToneDetector.py --ringback-single --cadence-debug ringback --meter --meter-mode tones
-    python WebexVDICallToneDetector.py --deps
+    python CapxAppVDICallToneDetector.py
+    python CapxAppVDICallToneDetector.py --ringback-single --ringback-on 0.9 --ringback-off 4.8
+    python CapxAppVDICallToneDetector.py --duration-seconds 60
+    python CapxAppVDICallToneDetector.py --no-duration
+    python CapxAppVDICallToneDetector.py --list-loopback
+    python CapxAppVDICallToneDetector.py --backend sounddevice
+    python CapxAppVDICallToneDetector.py --backend soundcard --list-speakers
+    python CapxAppVDICallToneDetector.py --backend soundcard --speaker "Realtek"
+    python CapxAppVDICallToneDetector.py --ringback-single --cadence-debug ringback --meter --meter-mode tones
+    python CapxAppVDICallToneDetector.py --deps
 """
 
 import argparse
@@ -243,16 +243,16 @@ def _print_deps():
 
 def _print_examples():
     print("Examples:")
-    print("  python WebexVDICallToneDetector.py")
-    print("  python WebexVDICallToneDetector.py --ringback-single --ringback-on 0.9 --ringback-off 4.8")
-    print("  python WebexVDICallToneDetector.py --duration-seconds 60")
-    print("  python WebexVDICallToneDetector.py --no-duration")
-    print("  python WebexVDICallToneDetector.py --list-loopback")
-    print("  python WebexVDICallToneDetector.py --backend sounddevice")
-    print("  python WebexVDICallToneDetector.py --backend soundcard --list-speakers")
-    print("  python WebexVDICallToneDetector.py --backend soundcard --speaker \"Realtek\"")
-    print("  python WebexVDICallToneDetector.py --ringback-single --cadence-debug ringback --meter --meter-mode tones")
-    print("  python WebexVDICallToneDetector.py --deps")
+    print("  python CapxAppVDICallToneDetector.py")
+    print("  python CapxAppVDICallToneDetector.py --ringback-single --ringback-on 0.9 --ringback-off 4.8")
+    print("  python CapxAppVDICallToneDetector.py --duration-seconds 60")
+    print("  python CapxAppVDICallToneDetector.py --no-duration")
+    print("  python CapxAppVDICallToneDetector.py --list-loopback")
+    print("  python CapxAppVDICallToneDetector.py --backend sounddevice")
+    print("  python CapxAppVDICallToneDetector.py --backend soundcard --list-speakers")
+    print("  python CapxAppVDICallToneDetector.py --backend soundcard --speaker \"Realtek\"")
+    print("  python CapxAppVDICallToneDetector.py --ringback-single --cadence-debug ringback --meter --meter-mode tones")
+    print("  python CapxAppVDICallToneDetector.py --deps")
 
 
 def _require_sounddevice():

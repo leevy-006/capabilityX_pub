@@ -56,7 +56,7 @@ test_case:
         value: default
       expect_state: ""
     
-    - name: "More options for starting a Webex meeting"
+    - name: "More options for starting a CapxApp meeting"
       action:
         type: key
         value: default

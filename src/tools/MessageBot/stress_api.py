@@ -2,19 +2,19 @@ import os
 
 import requests
 
-def send_message_to_webex(token, room_id, markdown_message):
+def send_message_to_capxApp(token, room_id, markdown_message):
     """
-    Sends a message to a Webex bot space.
+    Sends a message to a CapxApp bot space.
 
     Parameters:
-    - token: str, authorization token for the Webex bot
-    - room_id: str, ID of the Webex room
+    - token: str, authorization token for the CapxApp bot
+    - room_id: str, ID of the CapxApp room
     - markdown_message: str, the message to send in markdown format
 
     Returns:
     - str: Success or error message
     """
-    url = "https://webexapis.com/v1/messages"
+    url = "https://capxAppapis.com/v1/messages"
     headers = {
         "Authorization": f"Bearer {token}",
         "Content-Type": "application/json"
@@ -40,13 +40,13 @@ def send_message_to_webex(token, room_id, markdown_message):
 # Your bot token and room details
 bot_token = os.getenv("WEBEX_TEAMS_BEARER_TOKEN")  # e.g., "NWE0ZjBhZjEtNDUxZS00ZDNkLThhOGItMjcwNjUwMjFlNWZkMDI2NTY0MmQtY2Nl_PF84_1eb65fdf-9643-417f-9974-ad72cae0e10f" --- IGNORE ---
 room_id = "Y2lzY29zcGFyazovL3VzL1JPT00vNGQzYzI0MzAtOTJmMy0xMWVmLTkzNzYtNDNmMGYwMjA1OTBm"
-#markdown_message = "<@personEmail:awebexbot@webex.bot> join fullmode18@appletestci.webex.com audio=off video=on send_reactions=on with 10 ucf_api duration 3"
+#markdown_message = "<@personEmail:acapxAppbot@capxApp.bot> join fullmode18@appletestci.capxApp.com audio=off video=on send_reactions=on with 10 ucf_api duration 3"
 
-markdown_message = "<@personEmail:awebexbot@webex.bot> join fullmode18@appletestci.webex.com audio=off video=on send_reactions=on send_chat=on with 10 ucf_api duration 3"
+markdown_message = "<@personEmail:acapxAppbot@capxApp.bot> join fullmode18@appletestci.capxApp.com audio=off video=on send_reactions=on send_chat=on with 10 ucf_api duration 3"
 
 # Call the function
 print('=============================================================')
-result = send_message_to_webex(bot_token, room_id, markdown_message)
+result = send_message_to_capxApp(bot_token, room_id, markdown_message)
 print(result)
 print('=============================================================')
 

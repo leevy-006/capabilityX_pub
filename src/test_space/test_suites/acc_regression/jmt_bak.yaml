@@ -12,7 +12,7 @@ test_suite:
     - jmt/guest_join_pmr
     - navigations/basic/relaunch_app
     - navigations/preconditions/app_entry/sign_in_to_app
-    - jmt/start_webex_meeting 
+    - jmt/start_capxApp_meeting 
     - jmt/agent/start_pmr_via_agent
     - jmt/agent/invite_people_via_agent
     - jmt/join_pmr_from_meetings_search

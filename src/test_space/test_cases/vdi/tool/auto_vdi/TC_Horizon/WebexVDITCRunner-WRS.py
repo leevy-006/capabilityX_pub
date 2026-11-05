@@ -10,9 +10,9 @@ import tempfile
 from datetime import datetime
 import py7zr
 import socket
-from WebexVDIBuildMsgCard import WebexVDIBuildMsgCard, WebexVDIBuildFailureCard
-from WebexVDIRsAICheckFailureAlert import collect_mentions, parse_table_row
-from WebexVDISendAdaptiveCard import send_adaptive_card
+from CapxAppVDIBuildMsgCard import CapxAppVDIBuildMsgCard, CapxAppVDIBuildFailureCard
+from CapxAppVDIRsAICheckFailureAlert import collect_mentions, parse_table_row
+from CapxAppVDISendAdaptiveCard import send_adaptive_card
 
 BEAR_TOKEN = os.getenv("WEBEX_TEAMS_BEARER_TOKEN") 
 ROOM_ID = os.getenv("WEBEX_TEAMS_ROOM_ID")# or hardcode the room ID string
@@ -47,8 +47,8 @@ def read_eftbranch(info_path):
         print(f"Failed to read eftbranch from {info_path}: {exc}")
     return None
 
-def format_webex_app_version(versionnumber, eftbranch):
-    #label = f"Webex App version: {versionnumber}"
+def format_capxApp_app_version(versionnumber, eftbranch):
+    #label = f"CapxApp App version: {versionnumber}"
     label = f"{versionnumber}"    
     if versionnumber and eftbranch and eftbranch in str(versionnumber):
         return f"🅱️ **{label}**"
@@ -157,7 +157,7 @@ def downloadLogsTask(url, archive_path):
 def sendMessageToTeams(message):
 
     roomId = "7d6b04f0-ff44-11f0-a678-4559f92c6a95"
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
             'Content-Type': 'application/json;charset=UTF-8',
             'Authorization': f'''Bearer {BEAR_TOKEN}'''
@@ -182,7 +182,7 @@ def log_warn(message):
     print(f"[{timestamp}] WARNING: {message}")
 
 def sendFileToTeams(file_path, room_id=ROOM_ID):
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
         'Authorization': f'''Bearer {BEAR_TOKEN}'''
     }
@@ -197,9 +197,9 @@ def sendFileToTeams(file_path, room_id=ROOM_ID):
         return None
 
     archive_name = os.path.basename(file_path)
-    if archive_name == "CiscoSpark-Logs.7z":
-        archive_text = "CiscoSpark logs archive"
-    elif archive_name == "CiscoWebexVDI-Logs.7z":
+    if archive_name == "CapxSpark-Logs.7z":
+        archive_text = "CapxSpark logs archive"
+    elif archive_name == "CapxCapxAppVDI-Logs.7z":
         archive_text = "VDI Plugin logs archive"
     else:
         archive_text = "Logs archive"
@@ -235,24 +235,24 @@ def sendFileToTeams(file_path, room_id=ROOM_ID):
         return None
 
 
-def send_status_card(status, timestamp, platform, vdi_env, webex_app_version, vdi_plugin_version, test_suite):
-    card = WebexVDIBuildMsgCard(
+def send_status_card(status, timestamp, platform, vdi_env, capxApp_app_version, vdi_plugin_version, test_suite):
+    card = CapxAppVDIBuildMsgCard(
         title=status,
         timestamp=timestamp,
         platform=platform,
         vdi_env=vdi_env or "-",
-        webex_app_version=webex_app_version or "-",
+        capxApp_app_version=capxApp_app_version or "-",
         vdi_plugin_version=vdi_plugin_version or "-",
         test_suite=test_suite or "-",
     )
     fallback_text = f"Running Status: {status}"
     return send_adaptive_card(card, ROOM_ID, BEAR_TOKEN, fallback_text)
 
-def vdi_compress_webexvdi_logs(output_dir=None, vdi_env=None):
+def vdi_compress_capxAppvdi_logs(output_dir=None, vdi_env=None):
     if sys.platform.startswith("win"):
-        logs = os.path.join(os.environ["LOCALAPPDATA"], "CiscoWebexVDI")
+        logs = os.path.join(os.environ["LOCALAPPDATA"], "CapxCapxAppVDI")
     else:
-        logs = "/var/log/CiscoWebexVDI"
+        logs = "/var/log/CapxCapxAppVDI"
     print(f"Using VDI logs path: {logs}")
     if not os.path.isdir(logs):
         raise FileNotFoundError(logs)
@@ -267,7 +267,7 @@ def vdi_compress_webexvdi_logs(output_dir=None, vdi_env=None):
 
     out = os.path.join(
         output_dir,
-        f"CiscoWebexVDI-Logs.7z",
+        f"CapxCapxAppVDI-Logs.7z",
     )
 
     with py7zr.SevenZipFile(out, "w") as archive:
@@ -310,8 +310,8 @@ def _download_fallback_report_md(fallback_report_url):
 
 def send_ai_failure_report(report_path, insecure=False, fallback_report_url=None):
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    analyzer_path = os.path.join(script_dir, "WebexVDIRsReportAnalyzer.py")
-    builder_path = os.path.join(script_dir, "WebexVDIRsAICheckFailureAlert.py")
+    analyzer_path = os.path.join(script_dir, "CapxAppVDIRsReportAnalyzer.py")
+    builder_path = os.path.join(script_dir, "CapxAppVDIRsAICheckFailureAlert.py")
     if not os.path.isfile(analyzer_path):
         print(f"AI report analyzer not found: {analyzer_path}")
         return False
@@ -417,11 +417,11 @@ def send_ai_failure_report(report_path, insecure=False, fallback_report_url=None
             return False, failure_list_text
 
         timestamp = time.strftime("%Y-%m-%d-%H%M%S")
-        card = WebexVDIBuildFailureCard(
+        card = CapxAppVDIBuildFailureCard(
             title="AI Check Failure List",
             timestamp=timestamp,
             platform="-",
-            webex_app_version="-",
+            capxApp_app_version="-",
             vdi_plugin_version="-",
             test_suite="-",
             failures=failure_list_text,
@@ -491,16 +491,16 @@ if __name__ == '__main__':
     base_url = build_base_url(test_server)
     hvd_info_path = resolve_hvd_info_path(vdi_env)
     eftbranch = read_eftbranch(hvd_info_path)
-    webex_version_label = format_webex_app_version(versionnumber, eftbranch)
+    capxApp_version_label = format_capxApp_app_version(versionnumber, eftbranch)
 
-    # Send starting message to Webex App room
+    # Send starting message to CapxApp App room
     timestamp = time.strftime("%Y-%m-%d-%H%M%S")
     send_status_card(
         "Starting",
         timestamp,
         platform,
         vdi_env,
-        webex_version_label,
+        capxApp_version_label,
         pluginversionnumber,
         testcase,
     )
@@ -525,7 +525,7 @@ if __name__ == '__main__':
                     timestamp,
                     platform,
                     vdi_env,
-                    webex_version_label,
+                    capxApp_version_label,
                     pluginversionnumber,
                     testcase,
                 )
@@ -535,14 +535,14 @@ if __name__ == '__main__':
                     args.reportAnalyzerInsecure,
                     build_url(base_url, "/wrstestreport"),
                 )
-                if downloadLogsTask(build_url(base_url, "/downloadlogs"), 'CiscoSpark-Logs.7z'):
-                    if not sendFileToTeams('CiscoSpark-Logs.7z'):
-                        log_warn("Failed to upload CiscoSpark logs archive to Webex.")
-                vdi_compress_webexvdi_logs(vdi_env=vdi_env)
-                if not sendFileToTeams('CiscoWebexVDI-Logs.7z'):
-                    log_warn("Failed to upload CiscoWebexVDI logs archive to Webex.")
+                if downloadLogsTask(build_url(base_url, "/downloadlogs"), 'CapxSpark-Logs.7z'):
+                    if not sendFileToTeams('CapxSpark-Logs.7z'):
+                        log_warn("Failed to upload CapxSpark logs archive to CapxApp.")
+                vdi_compress_capxAppvdi_logs(vdi_env=vdi_env)
+                if not sendFileToTeams('CapxCapxAppVDI-Logs.7z'):
+                    log_warn("Failed to upload CapxCapxAppVDI logs archive to CapxApp.")
                 if ai_failure_case_present(failure_list_text, "vdi_healthchecker"):
-                    sendMessageToTeams("<@personEmail:qd@webex.bot> bug:[vdi] virtual channel problem")
+                    sendMessageToTeams("<@personEmail:qd@capxApp.bot> bug:[vdi] virtual channel problem")
                 sys.exit(0)
             else:
                 # get report
@@ -554,7 +554,7 @@ if __name__ == '__main__':
                     timestamp,
                     platform,
                     vdi_env,
-                    webex_version_label,
+                    capxApp_version_label,
                     pluginversionnumber,
                     testcase,
                 )
@@ -572,7 +572,7 @@ if __name__ == '__main__':
                 timestamp,
                 platform,
                 vdi_env,
-                webex_version_label,
+                capxApp_version_label,
                 pluginversionnumber,
                 testcase,
             )
@@ -593,7 +593,7 @@ if __name__ == '__main__':
                 timestamp,
                 platform,
                 vdi_env,
-                webex_version_label,
+                capxApp_version_label,
                 pluginversionnumber,
                 testcase,
             )
@@ -603,14 +603,14 @@ if __name__ == '__main__':
                 args.reportAnalyzerInsecure,
                 build_url(base_url, "/wrstestreport"),
             )
-            if downloadLogsTask(build_url(base_url, "/downloadlogs"), 'CiscoSpark-Logs.7z'):
-                if not sendFileToTeams('CiscoSpark-Logs.7z'):
-                    log_warn("Failed to upload CiscoSpark logs archive to Webex.")
-            vdi_compress_webexvdi_logs(vdi_env=vdi_env)
-            if not sendFileToTeams('CiscoWebexVDI-Logs.7z'):
-                log_warn("Failed to upload CiscoWebexVDI logs archive to Webex.")
+            if downloadLogsTask(build_url(base_url, "/downloadlogs"), 'CapxSpark-Logs.7z'):
+                if not sendFileToTeams('CapxSpark-Logs.7z'):
+                    log_warn("Failed to upload CapxSpark logs archive to CapxApp.")
+            vdi_compress_capxAppvdi_logs(vdi_env=vdi_env)
+            if not sendFileToTeams('CapxCapxAppVDI-Logs.7z'):
+                log_warn("Failed to upload CapxCapxAppVDI logs archive to CapxApp.")
             if ai_failure_case_present(failure_list_text, "vdi_healthchecker"):
-                sendMessageToTeams("<@personEmail:qd@webex.bot> bug:[vdi] virtual channel problem")
+                sendMessageToTeams("<@personEmail:qd@capxApp.bot> bug:[vdi] virtual channel problem")
             sys.exit(0)
         else:
             # get report
@@ -622,7 +622,7 @@ if __name__ == '__main__':
                 timestamp,
                 platform,
                 vdi_env,
-                webex_version_label,
+                capxApp_version_label,
                 pluginversionnumber,
                 testcase,
             )

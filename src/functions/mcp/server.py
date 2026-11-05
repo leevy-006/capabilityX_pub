@@ -78,7 +78,7 @@ def run_test_case(test_cases: list[str], mode: str = "case", platform: str = "wi
         report_summary = None
         if output_url:
             # Parse URL to extract environment details
-            # URL format: https://wrs.qa.webex.com/report/{version}/{machine}/{timestamp}
+            # URL format: https://wrs.qa.capxApp.com/report/{version}/{machine}/{timestamp}
             url_parts = output_url.split('/')
             if len(url_parts) >= 3:
                 if len(url_parts) >= 6:
@@ -229,7 +229,7 @@ def run_test_suite(test_suite: str, platform: str = "windows", use_openai: bool 
             # Parse path to extract environment details if it's a URL
             if isinstance(navigate_report_path, str):
                 if navigate_report_path.startswith('http'):
-                    # URL format: https://wrs.qa.webex.com/report/{version}/{machine}/{timestamp}
+                    # URL format: https://wrs.qa.capxApp.com/report/{version}/{machine}/{timestamp}
                     url_parts = navigate_report_path.split('/')
                     if len(url_parts) >= 3:
                         if len(url_parts) >= 6:
@@ -457,13 +457,13 @@ def list_test_suites() -> str:
 
 
 @mcp.tool()
-def compare_webex_versions_performance(version1: str, version2: str, test_type: str = "all", metric_types: list[str] = ["cpu", "memory", "duration"]) -> str:
+def compare_capxApp_versions_performance(version1: str, version2: str, test_type: str = "all", metric_types: list[str] = ["cpu", "memory", "duration"]) -> str:
     """
-    Compare performance between two Webex versions in stress tests, analyzing changes in CPU usage, memory usage, test duration and other metrics.
+    Compare performance between two CapxApp versions in stress tests, analyzing changes in CPU usage, memory usage, test duration and other metrics.
     
     Args:
-        version1 (str): First Webex version, e.g. "45.10.0.32948" 
-        version2 (str): Second Webex version, e.g. "45.11.0.33012"
+        version1 (str): First CapxApp version, e.g. "45.10.0.32948" 
+        version2 (str): Second CapxApp version, e.g. "45.11.0.33012"
         test_type (str): Test type filter, options: "all", "stress_api", "stress_test", "debug". Default is "all"
         metric_types (list[str]): Performance metrics to compare, options: ["cpu", "memory", "duration", "status"]. Default is ["cpu", "memory", "duration"]
     
@@ -471,7 +471,7 @@ def compare_webex_versions_performance(version1: str, version2: str, test_type: 
         str: JSON formatted performance comparison analysis report, including metric change trends, statistical data and recommendations
     """
     try:
-        # Connect to webex_stress_test database
+        # Connect to capxApp_stress_test database
         def get_stress_db_connection():
             try:
                 with open(DB_CONFIG_PATH, 'r') as f:
@@ -508,7 +508,7 @@ def compare_webex_versions_performance(version1: str, version2: str, test_type: 
                 SELECT 
                     tr.id as test_run_id,
                     tr.test_name,
-                    tr.webex_version,
+                    tr.capxApp_version,
                     tr.start_time,
                     tr.end_time,
                     pm.step_name,
@@ -519,7 +519,7 @@ def compare_webex_versions_performance(version1: str, version2: str, test_type: 
                     pm.timestamp
                 FROM performance_metrics pm
                 JOIN test_runs tr ON pm.test_run_id = tr.id
-                WHERE tr.webex_version LIKE %s {test_type_condition}
+                WHERE tr.capxApp_version LIKE %s {test_type_condition}
                 ORDER BY tr.start_time DESC, pm.timestamp;
                 """
                 
@@ -531,7 +531,7 @@ def compare_webex_versions_performance(version1: str, version2: str, test_type: 
                 SELECT 
                     tr.id as test_run_id,
                     tr.test_name,
-                    tr.webex_version,
+                    tr.capxApp_version,
                     tr.start_time,
                     tr.end_time,
                     pm.step_name,
@@ -542,7 +542,7 @@ def compare_webex_versions_performance(version1: str, version2: str, test_type: 
                     pm.timestamp
                 FROM performance_metrics pm
                 JOIN test_runs tr ON pm.test_run_id = tr.id
-                WHERE tr.webex_version LIKE %s {test_type_condition}
+                WHERE tr.capxApp_version LIKE %s {test_type_condition}
                 ORDER BY tr.start_time DESC, pm.timestamp;
                 """
                 

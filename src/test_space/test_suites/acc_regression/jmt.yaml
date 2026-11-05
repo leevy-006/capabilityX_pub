@@ -12,7 +12,7 @@ test_suite:
     - acc_regression/jmt/guest_join_pmr
     - navigations/basic/relaunch_app
     - navigations/preconditions/app_entry/sign_in_to_app
-    - acc_regression/jmt/start_webex_meeting
+    - acc_regression/jmt/start_capxApp_meeting
 
     - navigations/basic/uninstall_app:
         agent_node: "meeting_agent_01"

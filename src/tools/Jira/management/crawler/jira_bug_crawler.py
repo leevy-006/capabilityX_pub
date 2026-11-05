@@ -1,7 +1,7 @@
 """
 Jira Bug Crawler
 This module provides functionality for crawling Jira bugs and storing them in database
-Author: WebexRegressShield Team
+Author: CapxAppRegressShield Team
 """
 
 import requests
@@ -39,7 +39,7 @@ class JiraBugCrawler:
         """
         self.project_key = project_key
         self.database_name = database_name
-        self.jira_server = 'https://jira-eng-gpk2.cisco.com/jira'
+        self.jira_server = 'https://jira-eng-gpk2.capx.com/jira'
         self.jira_token = JIRA_TOKEN
         self.jira_client = None
         self.db_connection = None

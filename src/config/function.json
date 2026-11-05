@@ -57,7 +57,7 @@
     },
     {
         "name": "start_meeting",
-        "description": "Start a Webex meeting",
+        "description": "Start a CapxApp meeting",
         "parameters": {
             "type": "object",
             "properties": {}
@@ -65,7 +65,7 @@
     },
     {
         "name": "stop_meeting",
-        "description": "Stop the Webex meeting",
+        "description": "Stop the CapxApp meeting",
         "parameters": {
             "type": "object",
             "properties": {}

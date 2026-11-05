@@ -1,10 +1,10 @@
-# File: navigations/functional/check_webex_app_health.yaml
+# File: navigations/functional/check_capxApp_app_health.yaml
 # owner: guhua
-# CheckWebexAppHealth flow for webex-regress-shield
-# Adapted from: CheckWebexAppStatus[webexapp-44.11].yaml (E2E testing framework)
+# CheckCapxAppAppHealth flow for capxApp-regress-shield
+# Adapted from: CheckCapxAppAppStatus[capxAppapp-44.11].yaml (E2E testing framework)
 
 test_case:
-  name: check_webex_app_health
+  name: check_capxApp_app_health
   description: >
     After sign-in, open Health Checker via Help menu,
     run service connection and cloud connection tests,

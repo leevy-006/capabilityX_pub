@@ -12,7 +12,7 @@ test_case:
     - name: "Run stress API test with dynamic parameters"
       action:
         type: function
-        value: send_stress_message_to_webex_dynamic
+        value: send_stress_message_to_capxApp_dynamic
         parameters: {}
         wait_time: 3
       expect_state: ""

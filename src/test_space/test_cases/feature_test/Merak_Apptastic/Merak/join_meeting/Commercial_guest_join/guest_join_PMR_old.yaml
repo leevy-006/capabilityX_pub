@@ -16,9 +16,9 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: cisco.webex.com/meet/minl5
+        value: capx.capxApp.com/meet/minl5
       expect_state: ""
-    - name: "Next-Join a meeting - Webex"
+    - name: "Next-Join a meeting - CapxApp"
       action:
         type: key
         value: default
@@ -34,9 +34,9 @@ test_case:
     - name: "Email address. Required."
       action:
         type: input
-        value: min@cisco.com
+        value: min@capx.com
       expect_state: ""
-    - name: "Next-Enter your information - Webex"
+    - name: "Next-Enter your information - CapxApp"
       action:
         type: key
         value: default

@@ -1,5 +1,5 @@
 """
-Meeting-related functions for Webex meetings
+Meeting-related functions for CapxApp meetings
 """
 import os
 import sys
@@ -18,7 +18,7 @@ from config.paths import LOG_PATH
 
 def run_bwc_calling_functions(test_suite_list = ['anwser_calling_bwc']):
     """
-    Run the specified test suites for Webex calling
+    Run the specified test suites for CapxApp calling
     """
     suite_case_runner = SuiteCaseRunner()
     suite_case_runner.run(test_suite_list)

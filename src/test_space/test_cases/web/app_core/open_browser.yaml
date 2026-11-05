@@ -1,7 +1,7 @@
 test_case:
   name: open_browser
-  description: Open Microsoft Edge browser and navigate to Webex web application
-  expect_result: Browser opens successfully and navigates to https://web.webex.com
+  description: Open Microsoft Edge browser and navigate to CapxApp web application
+  expect_result: Browser opens successfully and navigates to https://web.capxApp.com
   steps:
     - name: "open_browser"
       platforms: ["mac", "web"]
@@ -9,7 +9,7 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://web.webex.com"
+          site_url: "https://web.capxApp.com"
           browser: "chrome"
       wait_time: 15
       expect_state: ""
@@ -20,7 +20,7 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://web.webex.com"
+          site_url: "https://web.capxApp.com"
           browser: "edge"
         wait_time: 5
       expect_state: ""

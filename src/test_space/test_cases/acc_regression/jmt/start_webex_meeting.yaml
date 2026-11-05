@@ -1,11 +1,11 @@
 test_case:
-  name: start_webex_meeting
-  description: Start a Webex meeting.
-  expect_result: The user is able to start a Webex meeting and can end it.
+  name: start_capxApp_meeting
+  description: Start a CapxApp meeting.
+  expect_result: The user is able to start a CapxApp meeting and can end it.
   continue_on_error: true
   pre_conditions: []
   steps:
-    - name: "Relaunch Webex application"
+    - name: "Relaunch CapxApp application"
       action:
         type: function
         value: relaunch_app
@@ -13,7 +13,7 @@ test_case:
       action:
         type: key
         value: default
-    - name: "Start a Webex meeting"
+    - name: "Start a CapxApp meeting"
       action:
         type: key
         value: default

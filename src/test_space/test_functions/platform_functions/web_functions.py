@@ -3,7 +3,7 @@ from __future__ import annotations
 """
 Web platform specific functions for browser operations
 """
-from tools.webexApp import appHandler
+from tools.capxAppApp import appHandler
 from common.utils.logger import LOGGER_INFO, LOGGER_ERROR
 from config.paths import TEST_SUITE_PATH, TEST_CASES_PATH
 from pathlib import Path
@@ -93,12 +93,12 @@ def _kill_browser_processes(browser: str | None = "edge", timeout: float = 5.0) 
     return len(killed_names), remaining
 
 
-def open_browser(site_url: str = "https://web.webex.com", browser: str = "edge"):
+def open_browser(site_url: str = "https://web.capxApp.com", browser: str = "edge"):
     """
     Open a browser and navigate to the specified URL.
 
     Args:
-        site_url (str): URL to navigate to. Default is Webex web app.
+        site_url (str): URL to navigate to. Default is CapxApp web app.
         browser (str): Browser to use. Supports: chrome, edge, firefox, safari.
                        safari is macOS-only. Defaults to edge.
 
@@ -227,18 +227,18 @@ end tell
         }
 
 
-def navigate_to_webex(site_url: str = None):
+def navigate_to_capxApp(site_url: str = None):
     """
-    Navigate to Webex web application
+    Navigate to CapxApp web application
     
     Args:
-        site_url (str): Optional custom Webex URL. If not provided, uses default.
+        site_url (str): Optional custom CapxApp URL. If not provided, uses default.
     
     Returns:
         dict: Result with success status and message
     """
     if site_url is None:
-        site_url = "https://web.webex.com"
+        site_url = "https://web.capxApp.com"
     
     return open_browser(site_url=site_url)
 

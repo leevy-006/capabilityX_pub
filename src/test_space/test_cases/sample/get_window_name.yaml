@@ -5,10 +5,10 @@ test_case:
   check_points: ["Keyboard Navigation"]
   
   steps:
-    - name: "connect_webex_meeting_main_window"
+    - name: "connect_capxApp_meeting_main_window"
       action:
         type: function
-        value: connect_webex_meeting_main_window
+        value: connect_capxApp_meeting_main_window
         parameters:
           ctrl_id: "SparkApp.WhiteboardContainerNativeDialog"
 

@@ -1,7 +1,7 @@
 """
-webex_app_log_pack.py
+capxApp_app_log_pack.py
 
-Utilities for packaging Webex application log files into a ZIP archive.
+Utilities for packaging CapxApp application log files into a ZIP archive.
 Supports Windows and macOS platform-specific log directories.
 """
 import os
@@ -23,10 +23,10 @@ from common.utils.logger import LOGGER_INFO, LOGGER_DEBUG, LOGGER_ERROR, LOGGER_
 
 def get_log_dir() -> Path:
     """
-    Return the platform-specific Webex log directory (not a single file).
+    Return the platform-specific CapxApp log directory (not a single file).
 
     Returns:
-        Path: Directory that contains Webex log files.
+        Path: Directory that contains CapxApp log files.
 
     Raises:
         RuntimeError: If the platform is not Windows or macOS.
@@ -35,7 +35,7 @@ def get_log_dir() -> Path:
     home_dir = Path.home()
 
     if system == "Windows":
-        log_dir = home_dir / "AppData" / "Local" / "CiscoSpark"
+        log_dir = home_dir / "AppData" / "Local" / "CapxSpark"
     elif system == "Darwin":  # macOS
         log_dir = home_dir / "Library" / "Logs" / "SparkMacDesktop"
     else:
@@ -51,7 +51,7 @@ def bundle_logs(
     max_files: Optional[int] = None,
 ) -> Optional[str]:
     """
-    Package Webex log files into a ZIP archive.
+    Package CapxApp log files into a ZIP archive.
 
     Collects all files under the platform-specific log directory and writes
     them into a single ZIP file, preserving the relative directory structure.
@@ -60,7 +60,7 @@ def bundle_logs(
         output_dir (Optional[str]): Directory where the ZIP file will be saved.
             Defaults to the system temp directory.
         archive_name (Optional[str]): Base name for the ZIP file (without extension).
-            Defaults to ``webex_logs_<YYYYMMDD_HHMMSS>``.
+            Defaults to ``capxApp_logs_<YYYYMMDD_HHMMSS>``.
         include_patterns (Optional[List[str]]): Glob patterns to filter files,
             e.g. ``["*.txt", "*.log"]``.  When *None* all files are included.
         max_files (Optional[int]): Maximum number of files to include (newest
@@ -74,7 +74,7 @@ def bundle_logs(
         >>> # Default — pack everything, save to temp dir
         >>> zip_path = bundle_logs()
         >>> print(zip_path)
-        'C:/Users/user/webex_logs/webex_logs_20260401_120000.zip'
+        'C:/Users/user/capxApp_logs/capxApp_logs_20260401_120000.zip'
 
         >>> # Save to Desktop, only .txt and .log files
         >>> zip_path = bundle_logs(
@@ -112,8 +112,8 @@ def bundle_logs(
         # Resolve output path
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
         if archive_name is None:
-            archive_name = f"webex_logs_{timestamp}"
-        out_dir = Path(output_dir) if output_dir else Path.home() / "webex_logs"
+            archive_name = f"capxApp_logs_{timestamp}"
+        out_dir = Path(output_dir) if output_dir else Path.home() / "capxApp_logs"
         out_dir.mkdir(parents=True, exist_ok=True)
         zip_path = out_dir / f"{archive_name}.zip"
 
@@ -136,7 +136,7 @@ def bundle_logs(
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("Webex Log Pack - Example Usage")
+    print("CapxApp Log Pack - Example Usage")
     print("=" * 60)
 
     print(f"\nLog directory: {get_log_dir()}")

@@ -1,7 +1,7 @@
 """
 get_guest_join_metrics.py
 
-This module provides functionality to query Webex OneView Service API 
+This module provides functionality to query CapxApp OneView Service API 
 for meeting join metrics and results.
 
 Note: For log parsing and correlation ID extraction, see log_parser.py
@@ -26,7 +26,7 @@ from typing import Dict, Any, Optional
 from common.utils.logger import LOGGER_INFO, LOGGER_DEBUG, LOGGER_ERROR, LOGGER_WARNING
 
 # Import log parsing functions from separate module
-from test_space.test_functions.basic_functions.webex_app_log_parser import (
+from test_space.test_functions.basic_functions.capxApp_app_log_parser import (
     get_correlation_id_from_log,
     get_all_correlation_ids_from_log,
     search_log_for_pattern
@@ -65,7 +65,7 @@ def _save_correlation_id_store(correlation_ids: list[str]) -> None:
 
 class MeetingMetricsClient:
     """
-    Client for querying Webex OneView Service API for meeting metrics and join results.
+    Client for querying CapxApp OneView Service API for meeting metrics and join results.
     
     Attributes:
         bearer_token (str): The Bearer token for authentication
@@ -80,7 +80,7 @@ class MeetingMetricsClient:
             bearer_token (str, optional): Bearer token for authentication.
                                          If not provided, will auto-fetch from token_initializer.
         """
-        self.api_url = "https://oneviewservice.webex.com/api/internal/support/getQuery"
+        self.api_url = "https://oneviewservice.capxApp.com/api/internal/support/getQuery"
         self._bearer_token = bearer_token
     
     @property
@@ -94,14 +94,14 @@ class MeetingMetricsClient:
     
     def get_meeting_join_result(
         self,
-        columns = ["outcome", "mediaOutcome", "resultName", "identifiers_webexSiteName"]
+        columns = ["outcome", "mediaOutcome", "resultName", "identifiers_capxAppSiteName"]
     ) -> Dict[str, Any]:
         """
-        Query Webex OneView Service API to get meeting join result.
-        Automatically extracts correlation_id from the Webex app log file.
+        Query CapxApp OneView Service API to get meeting join result.
+        Automatically extracts correlation_id from the CapxApp app log file.
         
         Args:
-            columns (list, optional): List of columns to query (default: ["outcome", "mediaOutcome", "resultName", "identifiers_webexSiteName"])
+            columns (list, optional): List of columns to query (default: ["outcome", "mediaOutcome", "resultName", "identifiers_capxAppSiteName"])
         
         Returns:
             Dict[str, Any]: JSON response containing the query results
@@ -131,11 +131,11 @@ class MeetingMetricsClient:
         
         # Build the SQL query
         # query = (
-        #     f"select outcome as prejoinResult, mediaOutcome as mediaResult, resultName, identifiers_webexSiteName from callanalyzer_result_metrics "
+        #     f"select outcome as prejoinResult, mediaOutcome as mediaResult, resultName, identifiers_capxAppSiteName from callanalyzer_result_metrics "
         #     f"where identifiers_correlationId = '{correlation_id}' "
         #     f"and resultName = '{result_name}'"
         # )
-        #columns = ["outcome", "mediaOutcome", "resultName", "identifiers_webexSiteName"]
+        #columns = ["outcome", "mediaOutcome", "resultName", "identifiers_capxAppSiteName"]
         query = (
             f"select {', '.join(columns)} from callanalyzer_result_metrics "
             f"where identifiers_correlationId = '{correlation_id}' "
@@ -247,7 +247,7 @@ if __name__ == "__main__":
     print("Example 1: Extract Correlation ID from Log")
     print("=" * 60)
     
-    log_file = "C:/logs/webex_meeting.log"  # Replace with your log file path
+    log_file = "C:/logs/capxApp_meeting.log"  # Replace with your log file path
     
     # Get single correlation ID
     # correlation_id = get_correlation_id_from_log()
@@ -322,7 +322,7 @@ def get_meeting_join_result(
         >>> result = get_meeting_join_result(columns=["outcome", "mediaOutcome"])
     """
     if columns is None:
-        columns = ["outcome", "mediaOutcome", "resultName", "identifiers_webexSiteName"]
+        columns = ["outcome", "mediaOutcome", "resultName", "identifiers_capxAppSiteName"]
     
     client = MeetingMetricsClient()
     return client.get_meeting_join_result(columns=columns)

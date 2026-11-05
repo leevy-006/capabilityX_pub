@@ -1,7 +1,7 @@
 # Test Case Generation Prompt Template
 
 ## Purpose
-This prompt template guides the generation of keyboard navigation test cases based on control datasets for accessibility testing in Webex applications.
+This prompt template guides the generation of keyboard navigation test cases based on control datasets for accessibility testing in CapxApp applications.
 
 ## Input Requirements
 
@@ -37,7 +37,7 @@ The `control_specific_metadata.json` file contains controls in the exact Tab nav
 [
     {"name": "Personal Room", ...},           // First control - START HERE
     {"name": "Copy my personal room link", ...},
-    {"name": "Start a Webex meeting", ...},
+    {"name": "Start a CapxApp meeting", ...},
     // ... more controls in navigation order ...
     {"name": "Settings", ...},
     {"name": "Help menu", ...},

@@ -17,7 +17,7 @@ test_case:
         type: local_api
         value: "navigations/preconditions/app_entry/guest_join_a_meeting"
         parameters:
-          meeting_link: "cisco.webex.com/meet/yanfzhen"
+          meeting_link: "capx.capxApp.com/meet/yanfzhen"
           name: "faye"
 
     - name: "Wait call analyzer data"
@@ -33,7 +33,7 @@ test_case:
         type: function
         value: get_meeting_join_result
         parameters:
-          columns: ["outcome", "mediaOutcome", "resultName", "identifiers_webexSiteName"]
+          columns: ["outcome", "mediaOutcome", "resultName", "identifiers_capxAppSiteName"]
         save_to: result
       ai_check:
         prompt: "Ignore the picture which I uploaded to you, and only analyze the ${result} and check the outcome whether success, the resultName whether 'pre.join.result'. Output format: ✅Success or ❌Failed"

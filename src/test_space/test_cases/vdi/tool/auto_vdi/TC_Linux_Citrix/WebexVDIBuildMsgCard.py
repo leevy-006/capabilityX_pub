@@ -3,12 +3,12 @@ import json
 from datetime import datetime
 
 
-def WebexVDIBuildMsgCard(
+def CapxAppVDIBuildMsgCard(
     title,
     timestamp,
     platform,
     vdi_env,
-    webex_app_version,
+    capxApp_app_version,
     vdi_plugin_version,
     test_suite,
 ):
@@ -39,7 +39,7 @@ def WebexVDIBuildMsgCard(
                     _key_value_row("Time", timestamp),
                     _key_value_row("Platform", platform),
                     _key_value_row("VDI Env", vdi_env),
-                    _key_value_row("Webex App Version", webex_app_version),
+                    _key_value_row("CapxApp App Version", capxApp_app_version),
                     _key_value_row("VDI Plugin version", vdi_plugin_version),
                     _key_value_row("Test suite", test_suite),
                 ],
@@ -48,11 +48,11 @@ def WebexVDIBuildMsgCard(
     }
 
 
-def WebexVDIBuildFailureCard(
+def CapxAppVDIBuildFailureCard(
     title,
     timestamp,
     platform,
-    webex_app_version,
+    capxApp_app_version,
     vdi_plugin_version,
     test_suite,
     failures,
@@ -341,7 +341,7 @@ def _status_to_color(status):
 
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="Build Webex Adaptive Card JSON")
+    parser = argparse.ArgumentParser(description="Build CapxApp Adaptive Card JSON")
     parser.add_argument(
         "--mode",
         choices=["status", "failures"],
@@ -351,7 +351,7 @@ def parse_args():
     parser.add_argument("--title", required=True, help="Test running status")
     parser.add_argument("--time", dest="timestamp", default=None, help="Time string")
     parser.add_argument("--platform", required=True, help="Windows or Linux")
-    parser.add_argument("--webex-app-version", required=True, help="Webex App version")
+    parser.add_argument("--capxApp-app-version", required=True, help="CapxApp App version")
     parser.add_argument("--vdi-plugin-version", required=True, help="VDI Plugin version")
     parser.add_argument("--test-suite", required=True, help="Test suite name")
     parser.add_argument(
@@ -375,21 +375,21 @@ def main():
         if args.failures_file:
             with open(args.failures_file, "r", encoding="utf-8", errors="replace") as handle:
                 failures_text = handle.read()
-        card = WebexVDIBuildFailureCard(
+        card = CapxAppVDIBuildFailureCard(
             title=args.title,
             timestamp=timestamp,
             platform=args.platform,
-            webex_app_version=args.webex_app_version,
+            capxApp_app_version=args.capxApp_app_version,
             vdi_plugin_version=args.vdi_plugin_version,
             test_suite=args.test_suite,
             failures=failures_text,
         )
     else:
-        card = WebexVDIBuildMsgCard(
+        card = CapxAppVDIBuildMsgCard(
             title=args.title,
             timestamp=timestamp,
             platform=args.platform,
-            webex_app_version=args.webex_app_version,
+            capxApp_app_version=args.capxApp_app_version,
             vdi_plugin_version=args.vdi_plugin_version,
             test_suite=args.test_suite,
         )

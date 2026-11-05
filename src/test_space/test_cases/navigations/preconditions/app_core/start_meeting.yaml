@@ -11,7 +11,7 @@ test_case:
         type: key
         value: default
         
-    - name: "Start a Webex meeting"
+    - name: "Start a CapxApp meeting"
       action:
         type: key
         value: default

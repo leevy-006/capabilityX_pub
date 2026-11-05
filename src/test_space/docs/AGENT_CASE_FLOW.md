@@ -32,7 +32,7 @@ flowchart LR
 ## Flow Steps
 
 **1. Get Agent Nodes from**  
-https://confluence-eng-gpk2.cisco.com/conf/spaces/WMT/pages/692943834/03.+WRS+VM+list+desktop
+https://confluence-eng-gpk2.capx.com/conf/spaces/WMT/pages/692943834/03.+WRS+VM+list+desktop
 
 - IP: 10.224.118.133
 - Node: meeting_agent_01

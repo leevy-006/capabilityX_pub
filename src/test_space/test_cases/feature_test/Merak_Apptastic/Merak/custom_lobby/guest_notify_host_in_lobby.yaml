@@ -37,7 +37,7 @@ test_case:
         value: "navigations/preconditions/app_entry/guest_join_a_meeting"
         parameters:
           #meeting_link: "${meeting_link}"
-          meeting_link: "https://atsconvergeds1.webex.com/meet/atswebinar7"        
+          meeting_link: "https://atsconvergeds1.capxApp.com/meet/atswebinar7"        
           name: "NotifyHostTestGuest"
 
     # Step 2: In lobby — locate and click the "Notify host" button

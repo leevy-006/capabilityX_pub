@@ -2,8 +2,8 @@
 setlocal
 
 set "DEPLOY_KEY=1234567890"
-set "GIT_URL=git@github.com:user/webex-regress-shield.git"
-set "REPO=%USERPROFILE%\workspace\webex-regress-shield"
+set "GIT_URL=git@github.com:user/capxApp-regress-shield.git"
+set "REPO=%USERPROFILE%\workspace\capxApp-regress-shield"
 set "RESTART_CODE=42"
 
 set "GIT_SSH_COMMAND=ssh -i %DEPLOY_KEY% -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"

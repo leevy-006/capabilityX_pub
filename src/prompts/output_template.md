@@ -4,7 +4,7 @@
 {
   "scenario": "",
   "Reasoning": {
-      "1": "Navigate Webex Meetings interface and identify controls."
+      "1": "Navigate CapxApp Meetings interface and identify controls."
       "2": "Generate Control Dataset."
       "3": "GPT Analysis of Accessibility Compliance."
       "4": "Generate Accessibility Report."

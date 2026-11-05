@@ -1,7 +1,7 @@
 test_case:
   name: sign_in
   account: allianz31
-  site_url: "https://userhub-by.webex.com/webappng/hub/meeting/home"
+  site_url: "https://userhub-by.capxApp.com/webappng/hub/meeting/home"
   desciption: Verify that user can sign in successfully to User Hub, and validate keyboard navigation on the settings page
   expect_result: User is able to sign in successfully and navigate to Email templates under Settings using keyboard only
   steps:

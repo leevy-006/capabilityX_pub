@@ -22,7 +22,7 @@ JIRA_token = os.getenv("JIRA_TOKEN")
 
 class AcceptImage(object):
     def __init__(self, img_info: Union[str, Path], img_file: Optional[Union[str, Path]] = None) -> None:
-        host = 'gc-hgh05-level2-lab-irc-5.cisco.com'
+        host = 'gc-hgh05-level2-lab-irc-5.capx.com'
         port = 3306
         user = 'test'
         password = 'pass'

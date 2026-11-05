@@ -1,6 +1,6 @@
 # Control Datasets Generator
 
-Generate Webex control datasets from database.
+Generate CapxApp control datasets from database.
 
 ## Quick Start
 
@@ -38,8 +38,8 @@ uv run python src/test_space/datasets/datasets_generator.py --add-ui-path \
     --ui-path-input "src/test_space/datasets/control_datasets.json" \
     --ui-path-output "src/test_space/datasets/core/data/control_datasets_with_ui_path.json"
 
-# Specify project and platform: control_datasets_webex_app_windows.json
-uv run python src/test_space/datasets/datasets_generator.py --project 'webex_app' --platform 'windows'
+# Specify project and platform: control_datasets_capxApp_app_windows.json
+uv run python src/test_space/datasets/datasets_generator.py --project 'capxApp_app' --platform 'windows'
 
 # Force regenerate from scratch
 uv run python src/test_space/datasets/datasets_generator.py --force-reset
@@ -58,7 +58,7 @@ uv run python src/test_space/datasets/datasets_generator.py --force-reset
 
 | Parameter | Description |
 |-----------|-------------|
-| `--project 'webex_app'` | Specify project name |
+| `--project 'capxApp_app'` | Specify project name |
 | `--platform 'windows'` | Specify platform (windows/mac/web) |
 | `--skip-main-db` | Skip main DB, but still generate control_specific_metadata.json |
 | `--skip-custom-metadata` | Don't merge custom_control_metadata.json |
@@ -93,8 +93,8 @@ uv run python src/test_space/datasets/datasets_generator.py --mode incremental
 ### Generate for Specific Project
 
 ```bash
-# Output: control_datasets_webex_app_windows.json
-uv run python src/test_space/datasets/datasets_generator.py --project 'webex_app' --platform 'windows'
+# Output: control_datasets_capxApp_app_windows.json
+uv run python src/test_space/datasets/datasets_generator.py --project 'capxApp_app' --platform 'windows'
 ```
 
 ### Generate Specific Metadata Only
@@ -150,8 +150,8 @@ uv run python src/test_space/datasets/datasets_generator.py --add-images \
 
 # Using absolute path
 uv run python src/test_space/datasets/datasets_generator.py --add-images \
-    --db-path "C:/workspace/WebexRegressSheild/src/datasets/ControlINFO.db" \
-    --metadata-file "C:/workspace/WebexRegressSheild/src/datasets/control_metadata.json"
+    --db-path "C:/workspace/CapxAppRegressSheild/src/datasets/ControlINFO.db" \
+    --metadata-file "C:/workspace/CapxAppRegressSheild/src/datasets/control_metadata.json"
 
 # Save to a new file instead
 uv run python src/test_space/datasets/datasets_generator.py --add-images \
@@ -346,7 +346,7 @@ All commands (`--sync-from-db`, `--generate-metadata`, `--mode incremental`) aut
 
 **What it cleans:**
 - **Business patterns** (32 patterns):
-  - `https://converged-bts.webex.com/meet/pr1234567890, Copy` → `Meeting link, Copy`
+  - `https://converged-bts.capxApp.com/meet/pr1234567890, Copy` → `Meeting link, Copy`
   - `John Doe, Speaking, Video on, list item` → `Speaking, Video on, list item`
   - `Settings, Menu item, selected, 3 of 8, to activate press SPACEBAR` → `Settings, Menu item`
   - `Documents Tree item, Selected, expanded, 3 of 10, Level 2` → `Documents Tree item`
@@ -376,7 +376,7 @@ Default config: `src/test_space/test_suites/navigate.yaml`
 test_suite:
   name: navigate
   # platform: windows     # Optional: specify platform
-  # project: webex_app    # Optional: specify project
+  # project: capxApp_app    # Optional: specify project
 ```
 
 - **No platform/project**: Generates `control_datasets.json`

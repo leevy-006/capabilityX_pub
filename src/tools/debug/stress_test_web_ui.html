@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webex Stress Test Dashboard</title>
+    <title>CapxApp Stress Test Dashboard</title>
     <style>
         * {
             box-sizing: border-box;
@@ -327,7 +327,7 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>🚀 Webex Stress Test Dashboard</h1>
+            <h1>🚀 CapxApp Stress Test Dashboard</h1>
             <p>Execute dynamic stress tests with configurable participants and duration</p>
         </div>
 
@@ -534,7 +534,7 @@
             const durationMinutes = Math.floor(parseInt(stressDuration.value) / 60);
             const participants = participantCount.value;
 
-            const botMessage = `<@personEmail:awebexbot@webex.bot> join fullmode18@appletestci.webex.com audio=${audioSetting} video=${videoSetting} send_reactions=${reactionsSetting} send_chat=${chatSetting} with ${participants} ucf_api duration ${durationMinutes}`;
+            const botMessage = `<@personEmail:acapxAppbot@capxApp.bot> join fullmode18@appletestci.capxApp.com audio=${audioSetting} video=${videoSetting} send_reactions=${reactionsSetting} send_chat=${chatSetting} with ${participants} ucf_api duration ${durationMinutes}`;
             
             botMessagePreview.textContent = botMessage;
         }

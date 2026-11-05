@@ -1,7 +1,7 @@
 test_case:
   name: browser_join_redirect_to_desktop_app
-  description: Open a meeting link in the browser, trigger the protocol handler, and connect to the Webex desktop pre-join window.
-  expect_result: The browser opens the meeting link, redirects into the Webex desktop app, and lands on the pre-join window.
+  description: Open a meeting link in the browser, trigger the protocol handler, and connect to the CapxApp desktop pre-join window.
+  expect_result: The browser opens the meeting link, redirects into the CapxApp desktop app, and lands on the pre-join window.
 
   steps:
     - name: "Kill all browser instances"
@@ -17,7 +17,7 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "co.webex.com/meet/minl5"
+          site_url: "co.capxApp.com/meet/minl5"
           browser: "edge"
         wait_time: 5
 
@@ -27,10 +27,10 @@ test_case:
         value: default
         wait_time: 5
 
-    - name: "Connect to Webex app window"
+    - name: "Connect to CapxApp app window"
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
         parameters:
           ctrl_id: "MeetingInterstitialPageView"
         wait_time: 5

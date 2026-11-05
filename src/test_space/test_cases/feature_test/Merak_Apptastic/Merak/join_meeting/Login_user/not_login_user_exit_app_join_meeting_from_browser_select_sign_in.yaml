@@ -1,8 +1,8 @@
 # File: test_cases/feature_test/Merak_Apptastic/join_meeting/Login_user/not_login_user_exit_app_join_meeting_from_browser_select_sign_in.yaml
 test_case:
   name: not_login_user_exit_app_join_meeting_from_browser_select_sign_in
-  description: "Single IS Page (co.webex.com): not login Webex app and exit it, then start/join meeting from browser, select Sign in, and sign in with the weshi2 account"
-  expect_result: "The not-signed-in user exits Webex, launches a co.webex.com meeting link from browser, selects Sign in from the pre-join page, signs in with username/password, joins the meeting, then leaves the meeting"
+  description: "Single IS Page (co.capxApp.com): not login CapxApp app and exit it, then start/join meeting from browser, select Sign in, and sign in with the weshi2 account"
+  expect_result: "The not-signed-in user exits CapxApp, launches a co.capxApp.com meeting link from browser, selects Sign in from the pre-join page, signs in with username/password, joins the meeting, then leaves the meeting"
   owner: minli
   account: weshi2
   check_points: [Keyboard Navigation, Screen Reader, Focus Ring]
@@ -13,11 +13,11 @@ test_case:
     - navigations/basic/agree
 
   steps:
-    # Step 1: Exit the not-signed-in Webex app before starting from browser
-    - name: "Close Webex client"
+    # Step 1: Exit the not-signed-in CapxApp app before starting from browser
+    - name: "Close CapxApp client"
       action:
         type: function
-        value: close_webex_app
+        value: close_capxApp_app
         parameters:
           wait_time: 3
 
@@ -28,11 +28,11 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://co.webex.com/co/j.php?MTID=m57fd31d6a72d091f0d2ad5badd947153"
+          site_url: "https://co.capxApp.com/co/j.php?MTID=m57fd31d6a72d091f0d2ad5badd947153"
           browser: "safari"
         wait_time: 6
 
-    # Step 3: Allow Safari/browser to open Webex if a permission dialog appears
+    # Step 3: Allow Safari/browser to open CapxApp if a permission dialog appears
     - name: "Always Allow"
       platforms: [mac,]
       action:
@@ -40,20 +40,20 @@ test_case:
         value: click_macos_button
         parameters:
           process_name: "Safari"
-          button_name: "Always Allow,Allow,Open Webex"
+          button_name: "Always Allow,Allow,Open CapxApp"
           wait_time: 5
           retry: 4
       optional: true
 
     # Step 4: Click browser launch button variants if they appear
-    - name: "Open Webex"
+    - name: "Open CapxApp"
       action:
         type: key
         value: default
         wait_time: 5
       optional: true
 
-    - name: "Open Webex app"
+    - name: "Open CapxApp app"
       action:
         type: key
         value: default
@@ -67,7 +67,7 @@ test_case:
         wait_time: 5
       optional: true
 
-    # Step 5: Handle browser dialog to open Webex
+    # Step 5: Handle browser dialog to open CapxApp
     - name: "Open"
       action:
         type: key
@@ -75,11 +75,11 @@ test_case:
         wait_time: 5
       optional: true
 
-    # Step 6: Switch focus to Webex pre-join window that contains the Sign in option
-    - name: "Connect to Webex app window"
+    # Step 6: Switch focus to CapxApp pre-join window that contains the Sign in option
+    - name: "Connect to CapxApp app window"
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
         parameters:
           target_button: "sign in"
           wait_time: 20
@@ -91,7 +91,7 @@ test_case:
         type: function
         value: click_macos_button
         parameters:
-          process_name: "Webex"
+          process_name: "CapxApp"
           button_name: "sign in,Sign in,guest sign in"
           wait_time: 5
           retry: 5
@@ -113,7 +113,7 @@ test_case:
         type: function
         value: click_macos_button
         parameters:
-          process_name: "Webex"
+          process_name: "CapxApp"
           button_name: "Next"
           wait_time: 15
           retry: 3
@@ -123,7 +123,7 @@ test_case:
         type: function
         value: click_macos_button
         parameters:
-          process_name: "Webex"
+          process_name: "CapxApp"
           button_name: "Continue with email,Continue"
           wait_time: 3
           retry: 2
@@ -145,16 +145,16 @@ test_case:
         type: function
         value: click_macos_button
         parameters:
-          process_name: "Webex"
+          process_name: "CapxApp"
           button_name: "Sign In,Sign in"
           wait_time: 15
           retry: 3
 
-    # Step 12: Switch focus back to the Webex pre-join window with Join meeting button
-    - name: "Connect to Webex app window"
+    # Step 12: Switch focus back to the CapxApp pre-join window with Join meeting button
+    - name: "Connect to CapxApp app window"
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
         parameters:
           target_button: "Join meeting"
           wait_time: 20

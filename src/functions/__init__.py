@@ -1,5 +1,5 @@
 """
-Functions module for Webex RegressShield
+Functions module for CapxApp RegressShield
 """
 from .registry import FunctionRegistry, function_registry
 from .api import app, create_app, router

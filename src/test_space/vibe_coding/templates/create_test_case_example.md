@@ -27,14 +27,14 @@ steps:
 /add-test-case-join-meetings Create "guest join meeting" test case.
 
 steps:
-    1. guest join a meeting, meeting_link: <binbiwan@cisco.webex.com>, name: "tony"
+    1. guest join a meeting, meeting_link: <binbiwan@capx.capxApp.com>, name: "tony"
 
 ## sample 4: join meeting and auto run test case
 
 /add-test-case-join-meetings Create "guest join meeting" test case.
 
 steps:
-    1. guest join a meeting, meeting_link: <binbiwan@cisco.webex.com>, name: "tony"
+    1. guest join a meeting, meeting_link: <binbiwan@capx.capxApp.com>, name: "tony"
 
 after create the test case, run it automatically.
 
@@ -43,4 +43,4 @@ after create the test case, run it automatically.
 /add-test-case-join-meetings Create "user join meeting" test case.
 
 steps:
-    1. user allianz8 join a meeting with link, meeting_link: <binbiwan@cisco.webex.com>
+    1. user allianz8 join a meeting with link, meeting_link: <binbiwan@capx.capxApp.com>

@@ -2,7 +2,7 @@ import os
 import platform
 
 
-# Webex RegressShield Configurations
+# CapxApp RegressShield Configurations
 MODE_TOGGLE = 'PROD' # DEV or PROD
 
 # TERMINATION_CONTROL = 'efbe2ccd0e7cb9c5265b510f36f8cef89ae85844ca8c34755a948c8b2cf10201' # Termination control path hash for End meeting
@@ -46,7 +46,7 @@ PARTIAL_MATCH_CONTROLS = [
 
 
 NO_LOCATE_CONTROLS = ["Quit","Close AI FTE window",
-                      "Focus on calling window","call agent","agent initWebex","Connect Webex Main Window","Place call",
+                      "Focus on calling window","call agent","agent initCapxApp","Connect CapxApp Main Window","Place call",
                       "Direct Arrow Down Key Press","Direct Enter Key Press",
                       "Direct Arrow Up Key Press","Direct Arrow Left Key Press","Direct Arrow Right Key Press",
                       "Direct Space Key Press","Direct Tab Key Press","Direct Escape Key Press",
@@ -92,7 +92,7 @@ SHORTCUT_BACK_CONTROLS = ['Stop annotation']
 SKIP_CLOSE_WINDOW = ['Control bar', 'Video and content', 'Header']
 SKIP_CLOSE_WINDOW_BY_ID =["CallWindowDialogWindow.CallControlBar","CallWindowDialogWindow.MeetingContentView","CallWindowDialogWindow.CallTitleBar"]
 SKIP_CONTROLS_ID = [
-                    # Webex APP
+                    # CapxApp APP
                     "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.bannerButton",
                     "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.bannerButton",
                     "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.dismissButtonNew",
@@ -208,7 +208,7 @@ SKIP_CONTROLS_ID = [
                     "GeneralTabWidget.defaultFileLocaltionFrame.changeDefaultFileLocationButton",
                     "recordingMenu_recordingButton",
                     "MoreMenu.StepAway",
-                    "MoreMenu.AddGuestToWebexMeeting",
+                    "MoreMenu.AddGuestToCapxAppMeeting",
                     "SourceButton_2_0",
                     "addFilesButton",
                     "discardMessageBox.topContainer.messageContainerWidget.cancelButton",
@@ -219,7 +219,7 @@ SKIP_CONTROLS_ID = [
 
                     #schedule
                     "MeetingScheduleDialog.scheduleViewContainer.scheduleView.basicWidget.scrollAreaUp.qt_scrollarea_viewport.scrollAreaWidgetContents.basicSettingWidget.topicWidget.topicEdit.clearInputButton",
-                    "MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.webexSiteButton",
+                    "MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.capxAppSiteButton",
                     "MeetingScheduleDialog.StartTimeSelectPopupWidget.CentralWidget.ScheduleViewStartTimeListWidget.qt_scrollarea_viewport.ScheduleViewStartTimeItem",
                     "MeetingScheduleDialog.EndTimeSelectPopupWidget.CentralWidget.ScheduleViewEndTimeListWidget.qt_scrollarea_viewport.ScheduleViewEndTimeItem",
                      # emoji
@@ -272,7 +272,7 @@ SKIP_CONTROLS_ID = [
 
                     ]
 SKIP_CONTROLS_ID_QT68 = [
-                    # Webex APP
+                    # CapxApp APP
                     "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.bannerButton",
                     "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.stackedWidget.calendarEnabled.newAlertBanner.bannerButton",
                     "SparkApp.MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.applicationFooterView.leftWidget.ucConnectionStatusView.statusWidget.actionA",
@@ -401,7 +401,7 @@ SKIP_CONTROLS_ID_QT68 = [
 
                     #schedule
                     "SparkApp.MeetingScheduleDialog.scheduleViewContainer.scheduleView.basicWidget.scrollAreaUp.qt_scrollarea_viewport.scrollAreaWidgetContents.basicSettingWidget.topicWidget.topicEdit.clearInputButton",
-                    "SparkApp.MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.webexSiteButton",
+                    "SparkApp.MeetingScheduleDialog.scheduleViewContainer.advancedSettingView.capxAppSiteButton",
                     "SparkApp.StartTimeSelectPopupWidget.CentralWidget.ScheduleViewStartTimeListWidget.qt_scrollarea_viewport.ScheduleViewStartTimeItem",
                     "SparkApp.EndTimeSelectPopupWidget.CentralWidget.ScheduleViewEndTimeListWidget.qt_scrollarea_viewport.ScheduleViewEndTimeItem",
                     "SparkApp.MeetingScheduleDialog.scheduleViewContainer.scheduleView.basicWidget.attendeeWidget.inviteesStackedWidget.inviteesWidget.removeAllInviteeButton",
@@ -483,12 +483,12 @@ FORCE_VALIDATE_CONTROLS_ID = [
                               ]
 MULTI_STATE_CONTROL_FROM_CLASS_NAMES = ['UTBadgeTab']
 
-# Webex APP SignIn Configurations
+# CapxApp APP SignIn Configurations
 INPUT_FIELD_VALUES = {
-    "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput": "binbiwan.cisco@webex.com",
+    "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.dataStackedWidget.dataWidget.userInput.UTTextField.textInput": "binbiwan.capx@capxApp.com",
     "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.nameInput.UTTextField.textInput": "bts tony1",
     "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.emailInput.UTTextField.textInput": "bts_tony1@mailinator.com",
-    "enter-meeting-number-label": "binbiwan.cisco@webex.com",
+    "enter-meeting-number-label": "binbiwan.capx@capxApp.com",
     "react-aria2322965287-12": "bts tony1",
     "react-aria2322965287-17": "bts_tony1@mailinator.com",
     "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingSignInUpEmailWidget.dataStackedWidget.dataWidget.enterEmailField.UTTextField.textInput": "bts_tony2@mailinator.com",
@@ -496,26 +496,26 @@ INPUT_FIELD_VALUES = {
 }
 
 INPUT_FIELD_VALUES_BY_NAME = {
-    "Type your email address, required": "binbiwan.cisco@webex.com",
+    "Type your email address, required": "binbiwan.capx@capxApp.com",
     "Type your name, required": "bts tony1",
     "Name (required), Textbox, Type in your name": "bts tony1"
 }
 
 current_os = platform.system().lower()
 APP_WINDOW_LIST = {}
-# Webex APP SignIn Configurations
+# CapxApp APP SignIn Configurations
 ACCOUNT = {}
 
 
 if current_os == 'windows':
-    ACCOUNT = {# Webex APP SignIn Configurations
+    ACCOUNT = {# CapxApp APP SignIn Configurations
         "control_username_id": "Sign inStart by entering your email address.|50004|MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingSignInUpEmailWidget.dataStackedWidget.dataWidget.enterEmailField.textInput",
         "control_password_id": "Password |50004|IDToken2",
         "username": "cvgatsbeta7@mailinator.com",
         "password": "Happy123!@#"
     }
 elif current_os == 'darwin':
-    ACCOUNT = {# Webex APP SignIn Configurations
+    ACCOUNT = {# CapxApp APP SignIn Configurations
         "control_username_id": "Sign in, Start by entering your email address.|AXTextField|login_email_address",
         "control_password_id": "Password|AXTextField|",
         "username": "cvgatsbeta7@mailinator.com",
@@ -524,13 +524,13 @@ elif current_os == 'darwin':
 
 
 
-# Webex Troubleshooting Configurations
+# CapxApp Troubleshooting Configurations
 BEGIN_CONTROL_NUMBER = -1
 END_CONTROL_NUMBER = -1
 END_CONTROL_NUMBER_LEVEL = 200
 
 # SPECIAL_BUTTONS means the buttons that need to be skipped
-SPECIAL_BUTTONS = ["Open AI Assistant panel (Alt + I)","Suggestions for you, Slido, Polling and Q&A in Webex, 1 of 8, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options","Create breakout sessions","New whiteboard","Open for all","Disclaimer","Privacy policy","Developer support","Slido guidesLink, Press enter to activate it","Slido pageLink, Press enter to activate it","Open video"," Turn on Markdown","Your report and log files will be sent to Cisco to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Cisco Online Privacy Statement","New whiteboard","Learn more about keyboard navigation","Disconnect"," Add mention"," Add Giphy"," Add Giphy, menu item, has popup","Step away from meeting, Button, Step away from the meeting to mute your microphone, turn off your video, and set your status to Stepped away.","Invite people","Invite and remind, Menu item, 2 of 10","Step away from meeting, Menu item, 7 of 10"," Close"," Close ","Close app panel", "Minimize", "Maximize", "Close window", " Back", " Done", "Change sharing preferences", " Back to sharing settings"]
+SPECIAL_BUTTONS = ["Open AI Assistant panel (Alt + I)","Suggestions for you, Slido, Polling and Q&A in CapxApp, 1 of 8, use arrow keys to navigate the apps, press enter key to open the app, use Shift + F10 for more options","Create breakout sessions","New whiteboard","Open for all","Disclaimer","Privacy policy","Developer support","Slido guidesLink, Press enter to activate it","Slido pageLink, Press enter to activate it","Open video"," Turn on Markdown","Your report and log files will be sent to Capx to resolve technical problems and may be shared with your administrator. By sending this report, you accept the Capx Online Privacy Statement","New whiteboard","Learn more about keyboard navigation","Disconnect"," Add mention"," Add Giphy"," Add Giphy, menu item, has popup","Step away from meeting, Button, Step away from the meeting to mute your microphone, turn off your video, and set your status to Stepped away.","Invite people","Invite and remind, Menu item, 2 of 10","Step away from meeting, Menu item, 7 of 10"," Close"," Close ","Close app panel", "Minimize", "Maximize", "Close window", " Back", " Done", "Change sharing preferences", " Back to sharing settings"]
 SPECIAL_ACTIVE_BUTTONS = ["Back to meeting"," Discard", "Cancel", "Step away from meeting, Button, Step away from the meeting to mute your microphone, turn off your video, and set your status to Stepped away."]
 SPECIAL_MENU = ["End meeting, Menu item","End meeting: Menu item {1,?}"]
 SKIP_LOCATE = [" Thumbs up (Alt + Shift + 4)","Video and content"]
@@ -551,11 +551,11 @@ FTE = False
 DOWNUP = "DownUp"
 LEFTRIGHT = "LeftRight"
 
-# Webex APP Configurations
+# CapxApp APP Configurations
 CONTROL_PATH = 'src\\config\\controls_wbx.json'
 CLOSE_BUTTON_SECOND_LAYER_CONTROL = ["Close panel", "Close ", "Close", " Close", "Close app panel"]
 
-# Webex Window Configurations
+# CapxApp Window Configurations
 CLASS_NAME = 'MainWindow'
 CALLWINDOWAUTOID = 'CallWindowDialog'
 CALLCONTROLBARAUTOID = "CallWindowDialogWindow.CallControlBar"
@@ -568,7 +568,7 @@ AGREEMENT_AUTOID = 'EulaAgreementWindow.applyButton'
 AGREEMENTWINDOW='EulaAgreementWindow'
 START_JOIN_BUTTON = 'animatedJoinButtonItem'
 
-# Webex Meeting Configurations
+# CapxApp Meeting Configurations
 WAIT_CONTROLER_TIME = 0.1
 WAIT_CONTROLER_ACTION_TIME = 1
 WAIT_WINDOW_ACTION_TIME = 5
@@ -597,14 +597,14 @@ FOREGROUND_WINDOW_CLASS_NAME = ["WhiteboardContainerNativeDialog","AssociationCa
 OUTPUT_NAME = 'wrs-output'
 DATA_RETENTION_DAYS = 3
 
-# Default Webex notification room IDs
+# Default CapxApp notification room IDs
 DEFAULT_WINDOWS_ROOM = "c0af0ac0-772f-11ef-9431-6382b932281b"
 DEFAULT_MAC_ROOM     = "a83fa300-818d-11f0-9d5c-fb6fa60d4c49"
 PROMOTE_BLUE_ROOM    = "74988770-ca6b-11f0-b2ff-8d13d1d24d2e"
 
 BUG_REPORT_LIMIT = 15
 
-AI_URL = "http://wrs.qa.webex.com:9901/secret_service/get_client_secret/"
+AI_URL = "http://wrs.qa.capxApp.com:9901/secret_service/get_client_secret/"
 
 # OpenAI agent configuration (default)
 AI_PARAMS = {

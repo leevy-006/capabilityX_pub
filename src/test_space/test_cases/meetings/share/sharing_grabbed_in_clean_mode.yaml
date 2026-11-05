@@ -17,7 +17,7 @@ test_case:
         type: key
         value: default
       expect_state: ""
-    - name: "Hide Webex controls and panels"
+    - name: "Hide CapxApp controls and panels"
       action:
         type: key
         value: default
@@ -25,9 +25,9 @@ test_case:
     - name: "add bot to meeting"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> join rtuser030@appletestci.webex.com sharing=on with 1 ucf_api duration 3"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> join rtuser030@appletestci.capxApp.com sharing=on with 1 ucf_api duration 3"
           duration: 120
       expect_state: ""
     - name: "Jump to share control bar"

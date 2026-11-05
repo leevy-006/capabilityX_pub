@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 class ConfluenceCreator(object):
-    def __init__(self, confluence_token=os.getenv("BITBUCKET_TOKEN"), space_key="WMT", base_url="https://confluence-eng-gpk2.cisco.com/conf"):
+    def __init__(self, confluence_token=os.getenv("BITBUCKET_TOKEN"), space_key="WMT", base_url="https://confluence-eng-gpk2.capx.com/conf"):
         self.base_url = base_url
         self.confluence_token = confluence_token
         self.space_key = space_key

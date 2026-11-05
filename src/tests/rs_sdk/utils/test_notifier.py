@@ -18,7 +18,7 @@ def test_notifier_passed():
     print("🧪 Testing PASSED status...")
     execution_result = "PASSED"
     jira_open_count = 80  # Example Jira count
-    output_url = "https://wrs.qa.webex.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
+    output_url = "https://wrs.qa.capxApp.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
     
     # Test card notification with Jira and failure details
     print("  📱 Sending card notification with Jira and failure details...")
@@ -31,7 +31,7 @@ def test_notifier_failed():
     print("🧪 Testing FAILED status...")
     execution_result = "FAILED - 3 tests failed, 2 timeout errors"
     jira_open_count = 125  # Example higher Jira count for failed case
-    output_url = "https://wrs.qa.webex.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
+    output_url = "https://wrs.qa.capxApp.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
     
     # Test failed card notification with failure breakdown
     print("  📱 Sending FAILED card notification with failure breakdown...")
@@ -44,7 +44,7 @@ def test_notifier_running():
     print("🧪 Testing RUNNING status...")
     execution_result = "RUNNING - Test execution in progress (50% complete)"
     jira_open_count = 95  # Example Jira count for running case
-    output_url = "https://wrs.qa.webex.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
+    output_url = "https://wrs.qa.capxApp.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
     
     # Test card notification with Jira
     print("  📱 Sending card notification with Jira...")
@@ -78,7 +78,7 @@ def test_jira_only():
         print("🧪 Testing PASSED status with 3 buttons...")
         execution_result = "PASSED"
         jira_open_count = 80
-        output_url = "https://wrs.qa.webex.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
+        output_url = "https://wrs.qa.capxApp.com/report/45.10.0/Dell-XPS15-Inteli9-Utral-High_72RX2D3/20250807-104629/"
         
         print("  📱 Sending PASSED card with 3 buttons...")
         notifier.notify_messageBot_card(str(output_url), execution_result=execution_result, jira_open_count=jira_open_count)

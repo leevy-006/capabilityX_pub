@@ -7,14 +7,14 @@ test_case:
     - navigations/basic/install_app
     - navigations/basic/agree
     - navigations/preconditions/app_entry/sign_in_to_app
-    - navigations/preconditions/app_core/join_a_meeting_webex
+    - navigations/preconditions/app_core/join_a_meeting_capxApp
   steps:
     - name: "Enter the meeting information"
       action:
         type: input
-        value: https://testprod.webex.com/meet/allianz32
+        value: https://testprod.capxApp.com/meet/allianz32
 
-    - name: "https://testprod.webex.com/meet/allianz32, to join press enter"
+    - name: "https://testprod.capxApp.com/meet/allianz32, to join press enter"
       action:
         type: key
         value: Enter

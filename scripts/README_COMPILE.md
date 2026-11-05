@@ -1,6 +1,6 @@
 # WRS Cython Compilation Guide
 
-This document describes how to use the Webex RegressShield (WRS) Cython compilation script to compile performance-critical Python modules.
+This document describes how to use the CapxApp RegressShield (WRS) Cython compilation script to compile performance-critical Python modules.
 
 ## 📋 Table of Contents
 
@@ -49,7 +49,7 @@ pip install -r requirements.txt
 
 Ensure the project has the following structure:
 ```
-WebexRegressSheild/
+CapxAppRegressSheild/
 ├── scripts/
 │   ├── compile_wrs.py          # Compilation script
 │   └── compile_wrs.ps1         # PowerShell wrapper script
@@ -66,7 +66,7 @@ WebexRegressSheild/
 **Add submodule** (for new repository setup):
 
 ```bash
-git submodule add -b main git@sqbu-github.cisco.com:binbiwan/wrs-core.git src/core/windows/controls/source
+git submodule add -b main git@sqbu-github.capx.com:binbiwan/wrs-core.git src/core/windows/controls/source
 ```
 
 ### Method 1: Using PowerShell Script (Recommended)
@@ -115,7 +115,7 @@ compile_files = [
 ```
 
 ### Step 2: Prepare Build Environment 🧹
-- Clean existing build environment: `../WebexRegressSheild_build_env/`
+- Clean existing build environment: `../CapxAppRegressSheild_build_env/`
 - Create directory structure
 - Handle file locking issues
 
@@ -185,7 +185,7 @@ class ControlNavigator:
 After successful compilation, the following structure will be created:
 
 ```
-../WebexRegressSheild_build_env/
+../CapxAppRegressSheild_build_env/
 ├── src/
 │   ├── rs_sdk/utils/
 │   │   ├── control.pyd              # Compiled module
@@ -222,22 +222,22 @@ After successful compilation, the following structure will be created:
 
 ```bash
 # Windows PowerShell
-$env:PYTHONPATH = "../WebexRegressSheild_build_env/src"
+$env:PYTHONPATH = "../CapxAppRegressSheild_build_env/src"
 python your_script.py
 
 # Windows CMD
-set PYTHONPATH=..\WebexRegressSheild_build_env\src
+set PYTHONPATH=..\CapxAppRegressSheild_build_env\src
 python your_script.py
 
 # Linux/macOS
-export PYTHONPATH="../WebexRegressSheild_build_env/src"
+export PYTHONPATH="../CapxAppRegressSheild_build_env/src"
 python your_script.py
 ```
 
 ### Method 2: Run in Build Environment
 
 ```bash
-cd ../WebexRegressSheild_build_env
+cd ../CapxAppRegressSheild_build_env
 python src/run_explorer.py
 ```
 
@@ -248,7 +248,7 @@ import sys
 from pathlib import Path
 
 # Add build environment to Python path
-build_env = Path(__file__).parent.parent / "WebexRegressSheild_build_env" / "src"
+build_env = Path(__file__).parent.parent / "CapxAppRegressSheild_build_env" / "src"
 sys.path.insert(0, str(build_env))
 
 # Now you can import compiled modules

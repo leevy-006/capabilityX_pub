@@ -1,7 +1,7 @@
 """
 Jira Crawler Manager
 Advanced management for Jira bug crawling with scheduling, notifications, and batch processing
-Author: WebexRegressShield Team
+Author: CapxAppRegressShield Team
 """
 
 import json

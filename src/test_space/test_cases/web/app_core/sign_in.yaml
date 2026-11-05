@@ -1,6 +1,6 @@
 test_case:
   name: sign_in
-  custom_dataset: control_datasets_webex_app_web
+  custom_dataset: control_datasets_capxApp_app_web
   description: Verify that a user can successfully sign in with a valid email and password, and the focus moves to the Start Meeting button after login.
   check_points: [Keyboard Navigation, Screen Reader, Focus Ring]
 

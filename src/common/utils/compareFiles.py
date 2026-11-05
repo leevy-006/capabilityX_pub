@@ -20,7 +20,7 @@ def buildMessageToBot(compare_results):
 ## ACC Comparison Report: {compare_results['largest_version']} VS {compare_results['largest_lower_version']}
 
 ### Overall WCAG Complaint Report:
-- **Overall WCAG Summary**: [More detail](http://wbxregresssheild.qa.webex.com:8000/acc_report/)
+- **Overall WCAG Summary**: [More detail](http://wbxregresssheild.qa.capxApp.com:8000/acc_report/)
 
 ### Version compared:
 - **App version**: {compare_results['largest_version']}

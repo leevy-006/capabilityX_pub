@@ -15,7 +15,7 @@ def sendMessageToTeams(message,roomId ="c0af0ac0-772f-11ef-9431-6382b932281b"):
         
     if roomId is None:
         return None
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
             'Content-Type': 'application/json;charset=UTF-8',
             'Authorization': f'''Bearer {BEAR_TOKEN}'''
@@ -42,7 +42,7 @@ def sendMessageToPerson(emailaddress, message):
     
     if emailaddress is None:
         return
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
             'Content-Type': 'application/json;charset=UTF-8',
             'Authorization': f'''Bearer {BEAR_TOKEN}'''
@@ -77,7 +77,7 @@ def sendMessageInThread(message, roomId, parentId):
         LOGGER_ERROR("roomId and parentId are required for thread messages")
         return None
         
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
         'Content-Type': 'application/json;charset=UTF-8',
         'Authorization': f'''Bearer {BEAR_TOKEN}'''
@@ -105,7 +105,7 @@ def sendMessageInThread(message, roomId, parentId):
 
 def sendCardToTeams(card_content, roomId="c0af0ac0-772f-11ef-9431-6382b932281b", parentId=None, text=None):
     """
-    Send Adaptive Card to Webex Teams
+    Send Adaptive Card to CapxApp Teams
     
     Args:
         card_content: The Adaptive Card content (dict)
@@ -119,7 +119,7 @@ def sendCardToTeams(card_content, roomId="c0af0ac0-772f-11ef-9431-6382b932281b",
     if roomId is None:
         return None
         
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
         'Content-Type': 'application/json;charset=UTF-8',
         'Authorization': f'''Bearer {BEAR_TOKEN}'''
@@ -137,7 +137,7 @@ def sendCardToTeams(card_content, roomId="c0af0ac0-772f-11ef-9431-6382b932281b",
         }]
     }
     
-    # Note: parentId cannot be used with attachments due to Webex API limitation
+    # Note: parentId cannot be used with attachments due to CapxApp API limitation
     # Cards with attachments cannot be sent as thread replies
     
     try:
@@ -167,7 +167,7 @@ def sendCardToPerson(emailaddress, card_content):
     if emailaddress is None:
         return
         
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
         'Content-Type': 'application/json;charset=UTF-8',
         'Authorization': f'''Bearer {BEAR_TOKEN}'''
@@ -198,8 +198,8 @@ def sendCardToPerson(emailaddress, card_content):
 
 if __name__ == "__main__":
     # Test regular message
-    #sendMessageToPerson("jianphu2@cisco.com","nice to meet you")
-    #sendMessageToTeams("Hi <@personEmail:jianphu2@cisco.com|Bobby>, I am a bot to notification messages about RegressShield")
+    #sendMessageToPerson("jianphu2@capx.com","nice to meet you")
+    #sendMessageToTeams("Hi <@personEmail:jianphu2@capx.com|Bobby>, I am a bot to notification messages about RegressShield")
     
     # Test Adaptive Card
     sample_card = {

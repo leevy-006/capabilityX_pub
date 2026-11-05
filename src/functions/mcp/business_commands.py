@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-WebexRegressSheild MCP business command implementations
+CapxAppRegressSheild MCP business command implementations
 """
 import sys
 import os
@@ -90,7 +90,7 @@ def load_progress_config():
             return {
                 "progress_server": {
                     "enabled": True,
-                    "url": "https://wrs.qa.webex.com/mcp",
+                    "url": "https://wrs.qa.capxApp.com/mcp",
                     "timeout": 10,
                     "retry_attempts": 3,
                     "retry_delay": 1.0
@@ -135,7 +135,7 @@ def load_mcp_progress_config():
             return {
                 "progress_server": {
                     "enabled": True,
-                    "url": "https://wrs.qa.webex.com/mcp",
+                    "url": "https://wrs.qa.capxApp.com/mcp",
                     "timeout": 10,
                     "retry_attempts": 3,
                     "retry_delay": 1.0
@@ -493,7 +493,7 @@ def handle_execute_workflow(params: Dict[str, Any]) -> Dict[str, Any]:
         
         # Execution context
         execution_context = params.get('execution_context', {})
-        source = execution_context.get('source', 'webex_regress_shield_ai_gateway')
+        source = execution_context.get('source', 'capxApp_regress_shield_ai_gateway')
         test_suite_name = execution_context.get('test_suite_name', test_suite)  # Backup test_suite
         timestamp = execution_context.get('timestamp', '')
         
@@ -614,7 +614,7 @@ def handle_execute_workflow(params: Dict[str, Any]) -> Dict[str, Any]:
                             try:
                                 # Use progress server configuration
                                 progress_config = load_mcp_progress_config()
-                                server_url = progress_config.get("progress_server", {}).get("url", "https://wrs.qa.webex.com/mcp")
+                                server_url = progress_config.get("progress_server", {}).get("url", "https://wrs.qa.capxApp.com/mcp")
                                 timeout = progress_config.get("progress_server", {}).get("timeout", 3)
                                 
                                 print(f"📤 [PROGRESS] Sending to {server_url}: {normalized_progress['step']} - {normalized_progress['status']}")

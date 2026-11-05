@@ -20,4 +20,4 @@ test_case_batch:
     - feature_test/Merak_Apptastic/join_meeting/Commercial_guest_join/guest_join_from_browser
     - feature_test/Merak_Apptastic/join_meeting/user_join_meeting
     - feature_test/Merak_Apptastic/join_meeting/Commercial_guest_join/commercial_guest_join_fedramp_meeting
-    - feature_test/Merak_Apptastic/Apptastic/check_webex_app_health
+    - feature_test/Merak_Apptastic/Apptastic/check_capxApp_app_health

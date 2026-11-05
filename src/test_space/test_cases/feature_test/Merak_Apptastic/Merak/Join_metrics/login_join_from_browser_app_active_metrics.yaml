@@ -1,6 +1,6 @@
 test_case:
   name: join_from_browser_app_active_metrics
-  description: "Verify that a signed-in user can join a meeting from browser while the Webex app is already installed and active, and validate meeting join metrics from Call Analyzer."
+  description: "Verify that a signed-in user can join a meeting from browser while the CapxApp app is already installed and active, and validate meeting join metrics from Call Analyzer."
   expect_result: The signed-in user successfully joins the meeting from browser (app stays active) and CA metrics show successful join result.
   account: allianz8
   owner: minl5
@@ -19,10 +19,10 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://cisco.webex.com/meet/minl5"
+          site_url: "https://capx.capxApp.com/meet/minl5"
         wait_time: 5
 
-    # --- Handle browser dialog to open Webex ---
+    # --- Handle browser dialog to open CapxApp ---
     - name: "Open"
       action:
         type: key
@@ -31,10 +31,10 @@ test_case:
       optional: true
 
     # --- Connect to pre-join window (MeetingInterstitialPageView) ---
-    - name: "Connect to Webex app window"
+    - name: "Connect to CapxApp app window"
       action:
         type: function
-        value: connect_webex_app_pre_join_window
+        value: connect_capxApp_app_pre_join_window
         parameters:
           ctrl_id: "MeetingInterstitialPageView"
         wait_time: 10
@@ -59,7 +59,7 @@ test_case:
         type: function
         value: get_meeting_join_result
         parameters:
-          columns: ["outcome", "resultName", "identifiers_webexSiteName", "failureType"]
+          columns: ["outcome", "resultName", "identifiers_capxAppSiteName", "failureType"]
         save_to: pre_join_result
       ai_check:
         prompt: "analyze the ${pre_join_result}. Only check the record where resultName='pre.join.result': outcome must be 'success'. Output format: ✅Success or ❌Failed, and briefly state which check failed if any."

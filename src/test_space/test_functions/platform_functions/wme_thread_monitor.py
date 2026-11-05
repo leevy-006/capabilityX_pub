@@ -37,11 +37,11 @@ from common.utils.logger import LOGGER_ERROR, LOGGER_INFO, LOGGER_WARNING
 # Toolkit dir is resolved at call time from (in order):
 #   1) explicit `tool_dir` parameter from YAML
 #   2) WME_THREAD_TOOL_DIR environment variable
-#   3) /Users/webexdev/wme-thread-tools/apple-thread-test-01 (CI convention; pulled fresh from git per run)
+#   3) /Users/capxAppdev/wme-thread-tools/apple-thread-test-01 (CI convention; pulled fresh from git per run)
 DEFAULT_TOOL_DIR_CANDIDATES = [
-    "/Users/webexdev/wme-thread-tools/apple-thread-test-01",
+    "/Users/capxAppdev/wme-thread-tools/apple-thread-test-01",
 ]
-DEFAULT_TARGET_PROCESS = "Webex"
+DEFAULT_TARGET_PROCESS = "CapxApp"
 DEFAULT_DURATION = "30s"
 DEFAULT_FAIL_ON = ["CRITICAL", "HIGH"]
 ALL_SEVERITIES = ["CRITICAL", "HIGH", "MODERATE", "WARNING"]

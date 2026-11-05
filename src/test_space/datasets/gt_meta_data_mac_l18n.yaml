@@ -47,14 +47,14 @@
       de_DE: ^Mehr,.*\d+ von \d+$
       en_US: ^More,.*\d+ of \d+$
       zh_CN: ^更多,.*\d+/\d+$
-  - ^(Start a Webex meeting|Start)$:
-      de_DE: ^(Ein Webex-Meeting starten|Start)$
-      en_US: ^(Start a Webex meeting|Start)$
-      zh_CN: ^(开始 Webex 会议|开始)$
-  - Start a Webex meeting:
-      de_DE: Ein Webex-Meeting starten
-      en_US: Start a Webex meeting
-      zh_CN: 开始 Webex 会议
+  - ^(Start a CapxApp meeting|Start)$:
+      de_DE: ^(Ein CapxApp-Meeting starten|Start)$
+      en_US: ^(Start a CapxApp meeting|Start)$
+      zh_CN: ^(开始 CapxApp 会议|开始)$
+  - Start a CapxApp meeting:
+      de_DE: Ein CapxApp-Meeting starten
+      en_US: Start a CapxApp meeting
+      zh_CN: 开始 CapxApp 会议
   - Accept:
       de_DE: Annehmen
       en_US: Accept
@@ -337,10 +337,10 @@
       de_DE: Suchen
       en_US: Search
       zh_CN: 搜索
-  - More options for starting a Webex meeting:
-      de_DE: Weitere Optionen für das Starten eines Webex-Meetings
-      en_US: More options for starting a Webex meeting
-      zh_CN: 更多开始 Webex 会议的选项
+  - More options for starting a CapxApp meeting:
+      de_DE: Weitere Optionen für das Starten eines CapxApp-Meetings
+      en_US: More options for starting a CapxApp meeting
+      zh_CN: 更多开始 CapxApp 会议的选项
   - More options:
       de_DE: Weitere Optionen
       en_US: More options
@@ -375,7 +375,7 @@
       en_US: ^\s*Calling(?:\s*,[\s\S]*)?$
   - ^Open$:
       en_US: ^Open$
-  - ^(Open Webex|Open Webex app|Launch Webex App|Open Webex App|Launch meeting)$:
-      en_US: ^(Open Webex|Open Webex app|Launch Webex App|Open Webex App|Launch meeting)$
+  - ^(Open CapxApp|Open CapxApp app|Launch CapxApp App|Open CapxApp App|Launch meeting)$:
+      en_US: ^(Open CapxApp|Open CapxApp app|Launch CapxApp App|Open CapxApp App|Launch meeting)$
   - Always Allow:
       en_US: Always Allow

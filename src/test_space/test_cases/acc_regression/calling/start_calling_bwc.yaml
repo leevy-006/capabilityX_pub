@@ -6,7 +6,7 @@ test_case:
   expect_result: The vbg is changed to 'Executive office' and the focus is returned to the video options button.
   pre_conditions: null
   steps:
-    - name: "agent initWebex"
+    - name: "agent initCapxApp"
       action:
         type: api
         value: "run_init_app_functions_api"

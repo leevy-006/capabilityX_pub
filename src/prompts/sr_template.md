@@ -74,7 +74,7 @@ You will be provided with accessibility control descriptions from a video meetin
    | 1 | Mute, button, Mute (Ctrl + M) | This complies with WCAG 1.3.1 Info and Relationships and 4.1.2 Name, Role, Value | ✅ Compliant | N/A | N/A |
    | 2 | Audio Settings...: Menu item (1,?), menu item | The use of "(1,?)" is unclear and violates WCAG guidelines | ❌ Non-compliant | **WCAG 2.4.6 Headings and Labels, Level AA** | "Audio Settings, menu item (1 of ?)" |
    | 3 | Speaker, Use system setting (Remote Audio), Menu item, 1 of 2, selected | The description is explicit and adheres to user experience guidelines | ✅ Compliant | N/A | N/A |
-   | 4 | Turn on Webex Assistant, button, Turn on Webex Assistant | Redundant description that can be simplified | ❌ Non-compliant | **WCAG 2.4.6 Headings and Labels, Level AA** | "Turn on Webex Assistant, button" |
+   | 4 | Turn on CapxApp Assistant, button, Turn on CapxApp Assistant | Redundant description that can be simplified | ❌ Non-compliant | **WCAG 2.4.6 Headings and Labels, Level AA** | "Turn on CapxApp Assistant, button" |
    | 5 | Audio Settings..., Menu item | This complies with UE specifications | ✅ Compliant | N/A | N/A |
    | 6 | Show chat, new chat, button | Unclear description | ❌ Non-compliant | **WCAG 4.1.2 Name, Role, Value, Level A** | "Show chat and start new chat, button" |
    | 7 | Participants group, 1 participant, Collapsed, Level 1, button, Use arrow keys to navigate other people. | Name, role, description order should be adjusted | ❌ Non-compliant | **WCAG 4.1.2 Name, Role, Value, Level A** | "Participants group, 1 participant, button, Collapsed, Level 1. Use arrow keys to navigate other people." |

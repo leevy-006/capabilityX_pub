@@ -4,7 +4,7 @@ test_suite:
   account: allianz31
   owner: binbiwan
   platform: web
-  project: webex_app
+  project: capxApp_app
   language: [en]
   test_cases:
     - web/app_core/open_browser

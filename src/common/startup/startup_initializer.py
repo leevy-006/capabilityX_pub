@@ -28,7 +28,7 @@ class StartupInitializer:
 
         if settings.onNewVersion and settings.installOptions.version in ('latest', 'eft'):
             from common.finalizer.version_tracker import AppVersionTracker
-            from tools.webexApp.appHandler import get_latest_version
+            from tools.capxAppApp.appHandler import get_latest_version
             version = get_latest_version()
             version_tracker = AppVersionTracker()
             app_versions = version_tracker.get_app_versions(

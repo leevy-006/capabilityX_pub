@@ -6,7 +6,7 @@ test_case:
     - navigations/preconditions/app_entry/sign_in_to_app
 
   steps:
-    - name: "Start a Webex meeting"
+    - name: "Start a CapxApp meeting"
       action:
         type: key
         value: default

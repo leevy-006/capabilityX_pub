@@ -6,7 +6,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.joinMeetingButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "Onboarding Start"
             }
@@ -19,7 +19,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.nextButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "Onboarding Start"
             }
@@ -32,20 +32,20 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.createAccountLink",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "Onboarding Start"
             }
         }
     },
-    "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser": {
+    "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "By using Webex, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
+                "control_name": "By using CapxApp, you agree to the Terms of Service and Privacy Statement. Terms of Service Link Open in your default browser",
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.footerLabel",
                 "control_type": 50025,
                 "control_type_name": "custom",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "General"
             }
@@ -58,20 +58,20 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.settingsMenuButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "General"
             }
         }
     },
-    "Select Webex system mode": {
+    "Select CapxApp system mode": {
         "metadata": {
             "windows": {
-                "control_name": "Select Webex system mode",
+                "control_name": "Select CapxApp system mode",
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingStartWidget.changeAppConfigurationButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "Onboarding Start"
             }
@@ -84,7 +84,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.userInput.UTTextField.textInput",
                 "control_type": 50004,
                 "control_type_name": "edit",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "Converged Onboarding"
             }
@@ -97,7 +97,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.signInButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "Converged Onboarding"
             }
@@ -110,7 +110,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.backButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "General"
             }
@@ -123,7 +123,7 @@
                 "control_id": "SparkApp.MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingInfoWidget.nextButton.pillButton",
                 "control_type": 50000,
                 "control_type_name": "button",
-                "window_name": "Webex",
+                "window_name": "CapxApp",
                 "window_id": "SparkApp.MainWindow",
                 "window_stage": "Converged Onboarding"
             }
@@ -155,10 +155,10 @@
             }
         }
     },
-    "By using Webex, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser": {
+    "By using CapxApp, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser": {
         "metadata": {
             "windows": {
-                "control_name": "By using Webex, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser",
+                "control_name": "By using CapxApp, you accept the Terms of Service, Privacy Statement Terms of Service Link Open in your default browser",
                 "control_id": "SparkApp.MeetingInterstitialPageView.MeetingInterstitialPageForVdi.meetingBodyViewItem.termsServiceLink",
                 "control_type": 50025,
                 "control_type_name": "custom",
@@ -168,10 +168,10 @@
             }
         }
     },
-    "Sign in  Link If you're the host or have a Webex account, sign in.": {
+    "Sign in  Link If you're the host or have a CapxApp account, sign in.": {
         "metadata": {
             "windows": {
-                "control_name": "Sign in  Link If you're the host or have a Webex account, sign in.",
+                "control_name": "Sign in  Link If you're the host or have a CapxApp account, sign in.",
                 "control_id": "SparkApp.MeetingInterstitialPageView.MeetingInterstitialPageForVdi.meetingBodyViewItem.signInLink",
                 "control_type": 50025,
                 "control_type_name": "custom",

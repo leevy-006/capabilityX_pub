@@ -1,7 +1,7 @@
 test_case:
   name: guest_join_from_browser_next_tab_metrics
-  description: "Verify that when the Webex desktop client pre-join window is open (but does NOT join), a guest user can open a new browser tab and join the same meeting entirely from the browser, then validate meeting join metrics from Call Analyzer."
-  expect_result: The Webex desktop client stays at the pre-join window without joining. A new browser tab opens and the guest successfully joins the meeting from the browser. CA metrics show a successful join result.
+  description: "Verify that when the CapxApp desktop client pre-join window is open (but does NOT join), a guest user can open a new browser tab and join the same meeting entirely from the browser, then validate meeting join metrics from Call Analyzer."
+  expect_result: The CapxApp desktop client stays at the pre-join window without joining. A new browser tab opens and the guest successfully joins the meeting from the browser. CA metrics show a successful join result.
   account: allianz8
   owner: minl5
   check_points: [Keyboard Navigation]
@@ -26,22 +26,22 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://cisco.webex.com/meet/minl5"
+          site_url: "https://capx.capxApp.com/meet/minl5"
           browser: "edge"
         wait_time: 5
 
-    # --- Click Open on the "Open Webex" dialog to jump to the desktop client ---
+    # --- Click Open on the "Open CapxApp" dialog to jump to the desktop client ---
     - name: "Open"
       action:
         type: key
         value: default
         wait_time: 5
 
-    # --- Connect to Webex app pre-join window ---
-    - name: "Connect to Webex app window"
+    # --- Connect to CapxApp app pre-join window ---
+    - name: "Connect to CapxApp app window"
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
         parameters:
           ctrl_id: "MeetingInterstitialPageView"
         wait_time: 5
@@ -57,7 +57,7 @@ test_case:
         type: function
         value: open_browser
         parameters:
-          site_url: "https://cisco.webex.com/meet/minl5"
+          site_url: "https://capx.capxApp.com/meet/minl5"
           browser: "edge"
         wait_time: 5
 
@@ -70,7 +70,7 @@ test_case:
           browser: "edge"
         wait_time: 1
 
-    - name: "Cancel"          # Cancel "Open Webex" dialog → stay in browser
+    - name: "Cancel"          # Cancel "Open CapxApp" dialog → stay in browser
       action:
         type: key
         value: default
@@ -150,7 +150,7 @@ test_case:
         type: function
         value: get_meeting_join_result
         parameters:
-          columns: ["outcome", "resultName", "identifiers_webexSiteName", "failureType"]
+          columns: ["outcome", "resultName", "identifiers_capxAppSiteName", "failureType"]
         save_to: pre_join_result
       ai_check:
         prompt: "analyze the ${pre_join_result}. Only check the record where resultName='pre.join.result': outcome must be 'success'. Output format: [SUCCESS]Success or [FAILURE]Failed, and briefly state which check failed if any."
@@ -171,7 +171,7 @@ test_case:
           columns: ["outcome", "mediaOutcome", "resultName", "joinTimes_totalJmt"]
         save_to: join_result
       ai_check:
-        prompt: "analyze the ${join_result}. Only check the record where resultName='join.result': outcome must be 'success' (the guest joined from a new browser tab while the Webex desktop client pre-join window was open but did not join). Output format: [SUCCESS]Success or [FAILURE]Failed, and briefly state which check failed if any."
+        prompt: "analyze the ${join_result}. Only check the record where resultName='join.result': outcome must be 'success' (the guest joined from a new browser tab while the CapxApp desktop client pre-join window was open but did not join). Output format: [SUCCESS]Success or [FAILURE]Failed, and briefly state which check failed if any."
 
     - name: "print join result"
       action:

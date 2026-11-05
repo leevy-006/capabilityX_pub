@@ -5,7 +5,7 @@ test_case_batch:
   language: [en]
   test_cases:
     # src/test_space/test_batch/Apptastic
-    - feature_test/Merak_Apptastic/Apptastic/check_webex_app_health
+    - feature_test/Merak_Apptastic/Apptastic/check_capxApp_app_health
     # src/test_space/test_batch/Merak_custom_lobby
     - feature_test/Merak_Apptastic/Merak/custom_lobby/guest_notify_host_in_lobby
     # src/test_space/test_batch/Merak_commercial_guest_user_join

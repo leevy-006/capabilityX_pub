@@ -1,6 +1,6 @@
 test_case:
   name: vbg_lava
-  team: WebexRegressSheild
+  team: CapxAppRegressSheild
   owner: raey
   description: user start meeting, open video options, change vbg to 'Lava'.
   expect_result: The vbg is changed to 'Lava' and the focus is returned to the video options button.

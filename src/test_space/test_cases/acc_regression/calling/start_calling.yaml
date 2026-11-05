@@ -6,7 +6,7 @@ test_case:
   expect_result: traverse acc for calling window.
   pre_conditions: null
   steps:
-    - name: "agent initWebex"
+    - name: "agent initCapxApp"
       action:
         type: api
         value: "run_init_app_functions_api"

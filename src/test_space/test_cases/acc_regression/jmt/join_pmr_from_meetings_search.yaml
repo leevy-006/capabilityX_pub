@@ -14,7 +14,7 @@ test_case:
     - name: "Enter the meeting information"
       action:
         type: input
-        value: "weiqin6.cvgbts.converged-bts@webex.com"
+        value: "weiqin6.cvgbts.converged-bts@capxApp.com"
     - name: "Direct Enter Key Press"
       action:
         type: direct_key

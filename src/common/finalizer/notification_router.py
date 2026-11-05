@@ -1,5 +1,5 @@
 """
-Resolves which Webex room IDs to send test result notifications to, based on:
+Resolves which CapxApp room IDs to send test result notifications to, based on:
 - settings.botRoomId (manual override, highest priority)
 - Default room for the test suite / platform
 - message_room field in the case/suite/batch YAML
@@ -15,7 +15,7 @@ def get_notification_room_ids(settings_room_id=None, mode=None,
                                test_case=None, test_suite=None, test_batch=None,
                                default_room=None):
     """
-    Return a deduplicated list of Webex room IDs to notify.
+    Return a deduplicated list of CapxApp room IDs to notify.
     """
     if settings_room_id:
         return _normalize(settings_room_id)

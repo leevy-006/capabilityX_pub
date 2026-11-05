@@ -29,7 +29,7 @@ test_case:
     - name: "Search, meet and call"
       action:
         type: input
-        value: "https://co.webex.com/co/j.php?MTID=m57fd31d6a72d091f0d2ad5badd947153"
+        value: "https://co.capxApp.com/co/j.php?MTID=m57fd31d6a72d091f0d2ad5badd947153"
 
     # Step 4: Press Enter to navigate to the meeting IS page
     - name: "Direct Enter Key Press"

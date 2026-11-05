@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Webex RegressShield (WRS) Compilation Script
+CapxApp RegressShield (WRS) Compilation Script
 
 This script compiles control_navigator.py using Cython in an isolated build environment.
 The build environment can be used directly for running the compiled code.
@@ -35,8 +35,8 @@ class WRSCompiler_Mac:
         self.build_root = self.project_root.parent / f"{self.project_name}_build_env"
         self.build_src = self.build_root / "src"
         
-        # Target deployment directory (webex-regress-shield at same level as project)
-        self.target_deployment_dir = self.project_root.parent / "webex-regress-shield"
+        # Target deployment directory (capxApp-regress-shield at same level as project)
+        self.target_deployment_dir = self.project_root.parent / "capxApp-regress-shield"
         
         # Files
         self.setup_file = self.project_root / "setup_mac.py"
@@ -1257,8 +1257,8 @@ Build Environment: Isolated from source code development environment.
             raise
 
     def deploy_to_target_directory(self):
-        """Deploy build environment contents to webex-regress-shield directory"""
-        self.log("Deploying build environment to webex-regress-shield directory...")
+        """Deploy build environment contents to capxApp-regress-shield directory"""
+        self.log("Deploying build environment to capxApp-regress-shield directory...")
         
         try:
             # Create target directory if it doesn't exist
@@ -1272,7 +1272,7 @@ Build Environment: Isolated from source code development environment.
             # Deploy with progress tracking
             self._deploy_with_progress(self.build_root, self.target_deployment_dir, total_files)
             
-            self.log("✅ Successfully deployed build environment to webex-regress-shield")
+            self.log("✅ Successfully deployed build environment to capxApp-regress-shield")
             self.log(f"💡 Deployed directory: {self.target_deployment_dir}")
             
         except Exception as e:
@@ -1407,8 +1407,8 @@ Build Environment: Isolated from source code development environment.
             print("############### Step 13: Cleaning build environment for deployment ###############")
             self.clean_build_env_for_deployment()
             
-            # Step 14: Deploy to webex-regress-shield directory
-            print("############### Step 14: Deploying to webex-regress-shield directory ###############")
+            # Step 14: Deploy to capxApp-regress-shield directory
+            print("############### Step 14: Deploying to capxApp-regress-shield directory ###############")
             self.deploy_to_target_directory()
             
             # Summary

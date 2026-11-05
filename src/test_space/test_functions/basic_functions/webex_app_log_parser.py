@@ -16,7 +16,7 @@ def _get_log_dir() -> Path:
     system = platform.system()
     home_dir = Path.home()
     if system == "Windows":
-        return home_dir / "AppData" / "Local" / "CiscoSpark" / "Logs"
+        return home_dir / "AppData" / "Local" / "CapxSpark" / "Logs"
     elif system == "Darwin":  # macOS
         return home_dir / "Library" / "Logs" / "SparkMacDesktop"
     else:

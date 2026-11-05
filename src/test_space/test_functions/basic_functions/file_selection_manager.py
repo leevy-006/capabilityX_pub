@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 File Selection Manager
-Handles file selection dialog operations for sending files in Webex chat.
+Handles file selection dialog operations for sending files in CapxApp chat.
 Currently supports Windows platform with dynamic path resolution.
 """
 

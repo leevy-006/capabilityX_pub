@@ -5,7 +5,7 @@ def greet_user(name: str):
 def who_are_you():
     """Answer the question 'Who are you?'"""
     return {
-        "response": "I’m a Webex RegressShield AI assistant designed to help you with accessibility tasks. How can I assist you today?"
+        "response": "I’m a CapxApp RegressShield AI assistant designed to help you with accessibility tasks. How can I assist you today?"
     }
 
 def what_is_model():
@@ -18,8 +18,8 @@ def what_can_you_do():
     """Answer the question 'What can you do?'"""
     return {
         "response": "I can assist with the following tasks:\n"
-                    "- Starting or stopping a Webex meeting.\n"
-                    "- Validating accessibility features for Webex meetings.\n"
+                    "- Starting or stopping a CapxApp meeting.\n"
+                    "- Validating accessibility features for CapxApp meetings.\n"
                     "- Checking UI controls for accessibility compliance.\n"
                     "- Extracting and analyzing screen reader descriptions.\n"
                     "- Detecting focus rings and high contrast elements in images."

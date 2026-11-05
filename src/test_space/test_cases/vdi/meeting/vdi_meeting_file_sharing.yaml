@@ -55,14 +55,14 @@ test_case:
     - name: "File name direct_input"
       action:
         type: direct_input
-        value: "C:\\WebexVDI-VC-Status.pdf"
+        value: "C:\\CapxAppVDI-VC-Status.pdf"
         wait_time: 1
       expect_state: ""
       
     #- name: "File name:"
     #  action:
     #    type: input
-    #    value: "C:\\WebexVDI-VC-Status.pdf"
+    #    value: "C:\\CapxAppVDI-VC-Status.pdf"
     #    wait_time: 1
     #  expect_state: ""
 
@@ -92,7 +92,7 @@ test_case:
       stop_on_failure: true      
       stop_on_ai_check_failure: true
       ai_check:
-        prompt: "Analyze the window screenshot. The 'WebexVDI Virtual Channel Status' in blue background is visible in meeting window . Output: ✅Success or ❌Failure. Reasoning: <short explanation>"
+        prompt: "Analyze the window screenshot. The 'CapxAppVDI Virtual Channel Status' in blue background is visible in meeting window . Output: ✅Success or ❌Failure. Reasoning: <short explanation>"
 
 
     # Stop portion sharing

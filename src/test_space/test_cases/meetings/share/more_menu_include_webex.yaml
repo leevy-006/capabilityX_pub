@@ -1,10 +1,10 @@
 test_case:
-  name: more_menu_include_webex
+  name: more_menu_include_capxApp
   team: Sharing
   owner: jiaxiwan
   account: rtuser030
-  description: User excludes/includes Webex windows from screen sharing in local share control bar more menu.
-  expect_result: Webex windows are excluded/included from screen sharing in local share control bar more menu.
+  description: User excludes/includes CapxApp windows from screen sharing in local share control bar more menu.
+  expect_result: CapxApp windows are excluded/included from screen sharing in local share control bar more menu.
   pre_conditions:
     - navigations/basic/re-install_app
     - navigations/basic/sign_in
@@ -18,22 +18,22 @@ test_case:
         value: default
       expect_state: ""
       ai_check:
-        prompt: "Analyze this Webex screenshot and verify TWO independent conditions:
+        prompt: "Analyze this CapxApp screenshot and verify TWO independent conditions:
                 Condition 1: A share preview region is visible, highlighted by an orange border.
-                Condition 2: The preview region is showing the Webex app Schedule meeting page as the content selected for sharing. 
-                The dark UI in the middle is the expected Webex Schedule meeting window preview.
+                Condition 2: The preview region is showing the CapxApp app Schedule meeting page as the content selected for sharing. 
+                The dark UI in the middle is the expected CapxApp Schedule meeting window preview.
                 This is the EXPECTED and CORRECT state.
                 Do NOT treat the orange border as an error state.
                 Do NOT treat the dark center content as blank, broken, or failed rendering.
                 Both conditions must be TRUE for success.
                 Output: ✅Success or ❌Failure. Reasoning: <brief explanation of each condition result>"
-        reference: src/test_space/datasets/img/shareIncludeWebex.png
+        reference: src/test_space/datasets/img/shareIncludeCapxApp.png
     - name: "More sharing options"
       action:
         type: key
         value: default
       expect_state: ""
-    - name: "Show my Webex app"
+    - name: "Show my CapxApp app"
       action:
         type: key
         value: default
@@ -42,12 +42,12 @@ test_case:
         type: key
         value: esc
       ai_check:
-        prompt: "Analyze the window screenshot. Ignore the content on the orange background. Only focus on the content in the center of the screenshot. Webex window is a window with \"Start a Webex meeting\" and \"Join a meeting\" options at the top, and meeting schedul displayed under the options. There should be no Webex window in the screenshot. Output: ✅Success or ❌Failure. Reasoning: <short explanation>"
+        prompt: "Analyze the window screenshot. Ignore the content on the orange background. Only focus on the content in the center of the screenshot. CapxApp window is a window with \"Start a CapxApp meeting\" and \"Join a meeting\" options at the top, and meeting schedul displayed under the options. There should be no CapxApp window in the screenshot. Output: ✅Success or ❌Failure. Reasoning: <short explanation>"
     - name: "More sharing options"
       action:
         type: key
         value: default
-    - name: "Show my Webex app"
+    - name: "Show my CapxApp app"
       action:
         type: key
         value: default
@@ -56,16 +56,16 @@ test_case:
         type: key
         value: esc
       ai_check:
-        prompt: "Analyze this Webex screenshot and verify TWO independent conditions:
+        prompt: "Analyze this CapxApp screenshot and verify TWO independent conditions:
                 Condition 1: A share preview region is visible, highlighted by an orange border.
-                Condition 2: The preview region is showing the Webex app Schedule meeting page as the content selected for sharing. 
-                The dark UI in the middle is the expected Webex Schedule meeting window preview.
+                Condition 2: The preview region is showing the CapxApp app Schedule meeting page as the content selected for sharing. 
+                The dark UI in the middle is the expected CapxApp Schedule meeting window preview.
                 This is the EXPECTED and CORRECT state.
                 Do NOT treat the orange border as an error state.
                 Do NOT treat the dark center content as blank, broken, or failed rendering.
                 Both conditions must be TRUE for success.
                 Output: ✅Success or ❌Failure. Reasoning: <brief explanation of each condition result>"
-        reference: src/test_space/datasets/img/shareIncludeWebex.png
+        reference: src/test_space/datasets/img/shareIncludeCapxApp.png
   post_conditions:
     - meetings/share/stop_screen_sharing
     - meetings/actions/end_meeting_for_all

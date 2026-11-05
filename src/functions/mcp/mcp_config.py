@@ -81,7 +81,7 @@ AVAILABLE_SERVERS = {
 # Default client configuration
 DEFAULT_CLIENT_CONFIGS = {
     "primary": {
-        "base_url": "https://wrs.qa.webex.com/mcp",  # Use remote server address
+        "base_url": "https://wrs.qa.capxApp.com/mcp",  # Use remote server address
         "client_id": generate_unique_client_id()  # Auto-generate unique ID
     },
     "backup": {

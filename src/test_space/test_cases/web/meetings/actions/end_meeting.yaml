@@ -1,6 +1,6 @@
 test_case:
   name: end_meeting
-  custom_dataset: control_datasets_webex_app_web
+  custom_dataset: control_datasets_capxApp_app_web
   description:
   steps:
     - name: End meeting

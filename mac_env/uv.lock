@@ -3522,7 +3522,7 @@ wheels = [
 ]
 
 [[package]]
-name = "webex-regress-shield-mac"
+name = "capxApp-regress-shield-mac"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

@@ -4,7 +4,7 @@ test_case:
 
   pre_conditions:
     - navigations/preconditions/app_entry/sign_in_to_app
-    - navigations/preconditions/app_core/join_a_meeting_webex
+    - navigations/preconditions/app_core/join_a_meeting_capxApp
   
   steps:
     - name: Leave meeting button

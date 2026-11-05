@@ -1,5 +1,5 @@
 import os 
-import tools.webexApp.appHandler as wbxinstaller
+import tools.capxAppApp.appHandler as wbxinstaller
 from common.handler import reportHandler
 from config.paths import SETTINGS_PATH, FEATURE_TOGGLE_CONFIG_PATH
 from config.settingsInitializer import initSettings
@@ -9,8 +9,8 @@ from tools.Jira.screenReaderReport import CScreenReaderReportParser
 from common.handler.settingsHandler import DynamicConfig
 
 
-def webexInitialize():
-    wbxinstaller.installWebex()                                                                                                    
+def capxAppInitialize():
+    wbxinstaller.installCapxApp()                                                                                                    
 
 def main():
     LOGGER_INFO("start to file screen reader bugs ....")
@@ -18,7 +18,7 @@ def main():
     FeatureToggle.loadFromFile(FEATURE_TOGGLE_CONFIG_PATH)
 
     if FeatureToggle.isEnabled('installer'):
-        webexInitialize()
+        capxAppInitialize()
     
     reportHandler.setBasicInfo()
 

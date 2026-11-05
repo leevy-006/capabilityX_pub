@@ -14,9 +14,9 @@ test_case:
     - name: "Run stress API test"
       action:
         type: function
-        value: send_stress_message_to_webex
+        value: send_stress_message_to_capxApp
         parameters:
-          markdown_message: "<@personEmail:awebexbot@webex.bot> join fullmode18@appletestci.webex.com audio=on video=on send_reactions=on send_chat=off with 100 ucf_api duration 7"
+          markdown_message: "<@personEmail:acapxAppbot@capxApp.bot> join fullmode18@appletestci.capxApp.com audio=on video=on send_reactions=on send_chat=off with 100 ucf_api duration 7"
           duration: 90
       expect_state: ""
   

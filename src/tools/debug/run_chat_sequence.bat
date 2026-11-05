@@ -15,7 +15,7 @@ echo ========================================================
 echo.
 echo Running 4 chat test cases in sequence:
 echo   1. test_chat_in_pmr_meeting
-echo   2. test_chat_in_webex_meeting
+echo   2. test_chat_in_capxApp_meeting
 echo   3. test_chat_with_popout_and_popin
 echo   4. test_chat_and_layout_workflow
 echo.
@@ -45,17 +45,17 @@ echo.
 echo ⏳ Waiting 5 seconds before next test...
 timeout /t 5 /nobreak >nul
 
-REM Test 2: Chat in Webex Meeting
+REM Test 2: Chat in CapxApp Meeting
 echo.
 echo ========================================================
-echo 🧪 Test 2/4: test_chat_in_webex_meeting
+echo 🧪 Test 2/4: test_chat_in_capxApp_meeting
 echo ========================================================
-python run_test_simple.py --case meetings/chat/test_chat_in_webex_meeting
+python run_test_simple.py --case meetings/chat/test_chat_in_capxApp_meeting
 if !errorlevel! == 0 (
-    echo ✅ Test 2 PASSED: test_chat_in_webex_meeting
+    echo ✅ Test 2 PASSED: test_chat_in_capxApp_meeting
     set /a PASSED_TESTS+=1
 ) else (
-    echo ❌ Test 2 FAILED: test_chat_in_webex_meeting
+    echo ❌ Test 2 FAILED: test_chat_in_capxApp_meeting
     set /a FAILED_TESTS+=1
 )
 

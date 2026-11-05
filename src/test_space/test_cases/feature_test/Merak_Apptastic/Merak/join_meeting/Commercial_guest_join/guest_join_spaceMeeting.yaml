@@ -1,6 +1,6 @@
 test_case:
   name: guest_join_spaceMeeting
-  description: Webex app is active, click "Join a meeting", then join a space meeting by a video address
+  description: CapxApp app is active, click "Join a meeting", then join a space meeting by a video address
   expect_result: The guest user successfully join a space meeting by video address.
   pre_conditions:
     - navigations/basic/uninstall_app
@@ -14,7 +14,7 @@ test_case:
     - name: "Meeting number or link. Required."
       action:
         type: input
-        value: https://co.webex.com/co/j.php?MTID=m19086128980a5798c85eb6ae1d9cafa0
+        value: https://co.capxApp.com/co/j.php?MTID=m19086128980a5798c85eb6ae1d9cafa0
     - name: "Next"
       action:
         type: key

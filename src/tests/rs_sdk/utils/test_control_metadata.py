@@ -1,7 +1,7 @@
 """
 Test: control_metadata focus-change printer
 -----------------------------------------
-Run this script, then switch focus in the Webex app (Tab / click).
+Run this script, then switch focus in the CapxApp app (Tab / click).
 Each focus change prints:
   1. current_name   — CurrentName  (with force_update + ValuePattern fallbacks)
   2. current_id     — CurrentAutomationId
@@ -33,7 +33,7 @@ def test_control_metadata_on_focus_change():
     time.sleep(1)  # let listener settle
 
     LOGGER_INFO("=== control_metadata focus-change test started ===", "GREEN")
-    LOGGER_INFO("Switch focus in Webex (Tab / click). Press Ctrl+C to stop.\n", "CYAN")
+    LOGGER_INFO("Switch focus in CapxApp (Tab / click). Press Ctrl+C to stop.\n", "CYAN")
 
     step = 0
 

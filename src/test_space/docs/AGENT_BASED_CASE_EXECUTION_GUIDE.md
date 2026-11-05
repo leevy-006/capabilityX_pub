@@ -60,7 +60,7 @@ All parameters under `parameters:` are passed to the agent. Only use parameters 
 
 #### 1. Application Installation (installOptions)
 ```yaml
-- **`installOptions/version`**: Webex version - Default: "latest"; Options: "latest", "eft", "45.8.0.12345", etc.
+- **`installOptions/version`**: CapxApp version - Default: "latest"; Options: "latest", "eft", "45.8.0.12345", etc.
 - **`installOptions/source`**: Build source - Default: "shanghai"; Options: "shanghai", "galway", "sym"
 - **`installOptions/qtversion`**: Qt version - Default: "6"; Options: "5", "6", "6.8"
 - **`installOptions/arch`**: Architecture - Default: "x64"; Options: "x64", "arm64"

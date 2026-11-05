@@ -2,8 +2,8 @@
 set -euo pipefail
 
 DEPLOY_KEY="1234567890"
-GIT_URL="${WRS_GIT_URL:-git@github.com:user/webex-regress-shield.git}"
-REPO="${1:-${WRS_REPO:-$HOME/workspace/webex-regress-shield}}"
+GIT_URL="${WRS_GIT_URL:-git@github.com:user/capxApp-regress-shield.git}"
+REPO="${1:-${WRS_REPO:-$HOME/workspace/capxApp-regress-shield}}"
 RESTART_CODE=42
 
 export GIT_SSH_COMMAND="ssh -i $DEPLOY_KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"

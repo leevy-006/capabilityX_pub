@@ -601,10 +601,10 @@
       }
     }
   },
-  "Connect Webex Main Window": {
+  "Connect CapxApp Main Window": {
     "metadata": {
       "windows": {
-        "control_name": "Webex",
+        "control_name": "CapxApp",
         "control_id": "MainWindow",
         "control_type": 50000,
         "control_type_name": "button"
@@ -684,7 +684,7 @@
   "Start a meeting in app_core": {
     "metadata": {
       "windows": {
-        "control_name": " Start a Webex meeting",
+        "control_name": " Start a CapxApp meeting",
         "control_id": "MainWindow.ConversationsForm.topLevelStack.mainAreasWidget.sidePanelSplitter.rightSideStack.UnifiedMeetingViewWidget.splitter.mainStackedWidget.calendarMainWidget.meetingsHeadWidget.MeetingsHeadView.expandedLine.startMeetingLayoutWidget.startMeetingButton",
         "control_type": 50000,
         "control_type_name": "button"
@@ -767,7 +767,7 @@
               "control_id": ["MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.dataStackedWidget.dataWidget.captchaWidgetHolder.captchaInput.UTTextField.textInput", "MainWindow.OnboardingView.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedGuestInfoWidget.captchaWidgetHolder.captchaInput.UTTextField.textInput"],
               "control_type": 50004,
               "control_type_name": "edit",
-              "window_name": "Enter your information -  Webex",
+              "window_name": "Enter your information -  CapxApp",
               "window_id": "MainWindow"
           }
       }
@@ -819,7 +819,7 @@
         "control_id": "meetingInfoPassword",
         "control_type": 50004,
         "control_type_name": "edit",
-        "window_name": "Meeting Detail - Webex",
+        "window_name": "Meeting Detail - CapxApp",
         "window_id": "view_24"
       }
     }
@@ -868,10 +868,10 @@
       }
     }
   },
-  "Webex and meeting window (2)": {
+  "CapxApp and meeting window (2)": {
     "metadata": {
       "windows": {
-        "control_name": "Webex and meeting window (2)",
+        "control_name": "CapxApp and meeting window (2)",
         "control_id": "SourceButton_2_0"
       }
     }
@@ -989,7 +989,7 @@
         "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingPasswordWidget.dataStackedWidget.dataWidget.captchaWidgetHolder.captchaContainer.refreshCaptcha",
         "control_type": 50000,
         "control_type_name": "button",
-        "window_name": "Enter your information -  Webex",
+        "window_name": "Enter your information -  CapxApp",
         "window_id": "MainWindow"
       }
     }
@@ -1001,7 +1001,7 @@
         "control_id": "MainWindow.OnboardingView.onboardingScreen.stackedWidget.normalViewsPage.onboardingStackWidget.OnboardingConvergedMeetingPasswordWidget.dataStackedWidget.dataWidget.captchaWidgetHolder.captchaInput.UTTextField.textInput",
         "control_type": 50004,
         "control_type_name": "edit",
-        "window_name": "Enter your information -  Webex",
+        "window_name": "Enter your information -  CapxApp",
         "window_id": "MainWindow"
       }
     }
@@ -1188,10 +1188,10 @@
             }
         }
     },
-    "Switch to Webex App": {
+    "Switch to CapxApp App": {
         "metadata": {
             "windows": {
-                "control_name": "Webex",
+                "control_name": "CapxApp",
                 "control_type": 50007,
                 "control_type_name": "list item"
             }

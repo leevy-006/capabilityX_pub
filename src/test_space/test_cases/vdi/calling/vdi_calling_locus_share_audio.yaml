@@ -78,10 +78,10 @@ test_case:
         wait_time: 1
       expect_state: ""
 
-    - name: connect_webex_app_main_window
+    - name: connect_capxApp_app_main_window
       action:
         type: function
-        value: connect_webex_app_main_window
+        value: connect_capxApp_app_main_window
       expect_state: ""
 
     - name: "Clean mode"

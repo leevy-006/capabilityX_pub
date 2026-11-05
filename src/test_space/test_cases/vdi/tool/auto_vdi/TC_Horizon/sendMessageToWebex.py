@@ -25,7 +25,7 @@ def sendMessageToTeams(message):
 
     #roomId = "7d6b04f0-ff44-11f0-a678-4559f92c6a95"
     roomId = ROOM_ID
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
             'Content-Type': 'application/json;charset=UTF-8',
             'Authorization': f'''Bearer {BEAR_TOKEN}'''
@@ -46,7 +46,7 @@ def sendMessageToTeams(message):
         return None
 
 def sendFileToTeams(file_path, room_id=ROOM_ID):
-    sparkapi = 'https://webexapis.com/v1/messages'
+    sparkapi = 'https://capxAppapis.com/v1/messages'
     headers = {
         'Authorization': f'''Bearer {BEAR_TOKEN}'''
     }
@@ -61,7 +61,7 @@ def sendFileToTeams(file_path, room_id=ROOM_ID):
 
     data = {
         "roomId": room_id,
-        "text": "CiscoSpark logs archive"
+        "text": "CapxSpark logs archive"
     }
 
     try:

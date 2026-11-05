@@ -7,7 +7,7 @@ This module provides functionality for interacting with JIRA system, including:
 - Counting bug statistics
 - Managing attachments and comments
 
-Author: WebexRegressShield Team
+Author: CapxAppRegressShield Team
 """
 
 import os
@@ -51,7 +51,7 @@ class JiraHandler:
         self.watchers = []
         self.team = {"value": "Polaris"}
         self.found = {"value": "Test"}
-        self.labels = ["WebexRegressSheild"]
+        self.labels = ["CapxAppRegressSheild"]
         self.assignee = {"name": "binbiwan"}
         self.severity = {"value": "S3 - Moderate"}
         self.priority = {'name': "P3"}
@@ -117,7 +117,7 @@ class JiraHandler:
 
     def send_create_issue_request(self, payload):
         """Send create issue request"""
-        url = "https://jira-eng-gpk2.cisco.com/jira/rest/api/2/issue/"
+        url = "https://jira-eng-gpk2.capx.com/jira/rest/api/2/issue/"
 
         headers = {
             "Accept": "application/json",
@@ -143,12 +143,12 @@ class JiraHandler:
     
     def modify_watcher(self, jira_id, watcher):
         """Add watcher to JIRA issue"""
-        jira_client = JIRA(server='https://jira-eng-gpk2.cisco.com/jira', token_auth=self.jira_token)
+        jira_client = JIRA(server='https://jira-eng-gpk2.capx.com/jira', token_auth=self.jira_token)
         jira_client.add_watcher(jira_id, watcher)
 
     def update_reporter(self, jira_id, reporter="binbiwan"):
         """Update JIRA issue reporter"""
-        jira_url = 'https://jira-eng-gpk2.cisco.com/jira'
+        jira_url = 'https://jira-eng-gpk2.capx.com/jira'
         jira_client = JIRA(server=jira_url, token_auth=JIRA_TOKEN)
         issue = jira_client.issue(jira_id)
         fields = {}
@@ -160,7 +160,7 @@ class JiraHandler:
 
     def update_fields_for_issue(self, issue_id, field):
         """Update JIRA issue fields"""
-        jira_url = 'https://jira-eng-gpk2.cisco.com/jira'
+        jira_url = 'https://jira-eng-gpk2.capx.com/jira'
         jira_client = JIRA(server=jira_url, token_auth=JIRA_TOKEN)
         try:
             issue = jira_client.issue(issue_id)
@@ -182,7 +182,7 @@ class JiraHandler:
         Returns:
             str: Success or error message
         """
-        jira_url = 'https://jira-eng-gpk2.cisco.com/jira'
+        jira_url = 'https://jira-eng-gpk2.capx.com/jira'
         jira_client = JIRA(server=jira_url, token_auth=JIRA_TOKEN)
         
         try:
@@ -263,7 +263,7 @@ class JiraHandler:
         payload = self.__format_bug_payload()
         jira_id = self.send_create_issue_request(payload)
         if jira_id !=None:
-            LOGGER_INFO(f'''New Jira Created: https://jira-eng-gpk2.cisco.com/jira/browse/{jira_id}''')
+            LOGGER_INFO(f'''New Jira Created: https://jira-eng-gpk2.capx.com/jira/browse/{jira_id}''')
             for watcher in self.watchers:
                 self.modify_watcher(jira_id, watcher)
             self.update_reporter(jira_id)
@@ -274,7 +274,7 @@ class JiraHandler:
             "Authorization": AUTHORIZATION,
             "X-Atlassian-Token": "no-check"
         }
-        url = f"https://jira-eng-gpk2.cisco.com/jira/rest/api/2/issue/{issue_key}/attachments"
+        url = f"https://jira-eng-gpk2.capx.com/jira/rest/api/2/issue/{issue_key}/attachments"
         files = []
         try:
             for image_path in image_paths:
@@ -295,7 +295,7 @@ class JiraHandler:
                 file_tuple[1].close()
 
     def delete_attachment(self, attachment_id):
-        url = f"https://jira-eng-gpk2.cisco.com/jira/rest/api/2/attachment/{attachment_id}"
+        url = f"https://jira-eng-gpk2.capx.com/jira/rest/api/2/attachment/{attachment_id}"
         headers = {
             "Authorization": AUTHORIZATION
         }
@@ -309,7 +309,7 @@ class JiraHandler:
     @staticmethod
     def add_comments(jira_id, comments):
         """Add comment to JIRA issue"""
-        jira_client = JIRA(server='https://jira-eng-gpk2.cisco.com/jira', token_auth=JIRA_TOKEN)
+        jira_client = JIRA(server='https://jira-eng-gpk2.capx.com/jira', token_auth=JIRA_TOKEN)
         jira_client.add_comment(jira_id, comments)
     
     @staticmethod
@@ -325,7 +325,7 @@ class JiraHandler:
             bool: True if deletion successful, False otherwise
         """
         try:
-            jira_client = JIRA(server='https://jira-eng-gpk2.cisco.com/jira', token_auth=JIRA_TOKEN)
+            jira_client = JIRA(server='https://jira-eng-gpk2.capx.com/jira', token_auth=JIRA_TOKEN)
             issue = jira_client.issue(jira_id)
             comment = jira_client.comment(jira_id, comment_id)
             comment.delete()
@@ -347,7 +347,7 @@ class JiraHandler:
             list: List of comment objects with id, body, author, and created date
         """
         try:
-            jira_client = JIRA(server='https://jira-eng-gpk2.cisco.com/jira', token_auth=JIRA_TOKEN)
+            jira_client = JIRA(server='https://jira-eng-gpk2.capx.com/jira', token_auth=JIRA_TOKEN)
             issue = jira_client.issue(jira_id)
             comments = []
             for comment in issue.fields.comment.comments:
@@ -366,7 +366,7 @@ class JiraHandler:
     @staticmethod
     def search(jql):
         """Search JIRA issues by JQL query"""
-        url = f'''https://jira-eng-gpk2.cisco.com/jira/rest/api/2/search?{jql}'''
+        url = f'''https://jira-eng-gpk2.capx.com/jira/rest/api/2/search?{jql}'''
 
         headers = {
             "Content-Type": "application/json",
@@ -388,7 +388,7 @@ class JiraHandler:
     @staticmethod
     def filter_and_update_team_pt():
         """Filter and update team/PT information"""
-        jql = f'''jql=labels%20%3D%20WebexRegressSheild%20and%20"Epic%20Link"%20%3DSPARK-559755%20and%20"Team%2FPT"%20not%20in%20(Polaris)'''
+        jql = f'''jql=labels%20%3D%20CapxAppRegressSheild%20and%20"Epic%20Link"%20%3DSPARK-559755%20and%20"Team%2FPT"%20not%20in%20(Polaris)'''
         jira_ids = JiraHandler.search(jql)
         for jira_id in jira_ids:
             jira_handler = JiraHandler(None, None)
@@ -402,14 +402,14 @@ class JiraHandler:
         """
         Count issues by JQL query
         Args:
-            jql: JQL query string. If None, defaults to WebexRegressShield bug filter
+            jql: JQL query string. If None, defaults to CapxAppRegressShield bug filter
         Returns:
             dict: Dictionary containing issue count and detailed information
         """
         if jql is None:
-            jql = 'labels = WebexRegressSheild and issuetype = Bug'
+            jql = 'labels = CapxAppRegressSheild and issuetype = Bug'
         
-        url = 'https://jira-eng-gpk2.cisco.com/jira/rest/api/2/search'
+        url = 'https://jira-eng-gpk2.capx.com/jira/rest/api/2/search'
         
         headers = {
             "Content-Type": "application/json",
@@ -465,8 +465,8 @@ class JiraHandler:
     @staticmethod
     def count_bug_by_filter():
         """
-        Count bugs in WebexRegressShield filter (backward compatibility)
+        Count bugs in CapxAppRegressShield filter (backward compatibility)
         Returns:
             dict: Dictionary containing bug count and detailed information
         """
-        return JiraHandler.count_issues_by_jql('labels = WebexRegressSheild and issuetype = Bug')
+        return JiraHandler.count_issues_by_jql('labels = CapxAppRegressSheild and issuetype = Bug')

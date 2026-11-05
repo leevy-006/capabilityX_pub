@@ -301,7 +301,7 @@ Total: 20-50 controls recommended
 {"name": " Sign In ", "selected": true}
 
 // Depth 5
-{"name": " Start a Webex meeting", "selected": true}
+{"name": " Start a CapxApp meeting", "selected": true}
 {"name": " Meetings menu item", "selected": true}
 {"name": " Settings", "selected": true}
 
@@ -786,12 +786,12 @@ For questions or issues:
 
 ## 📄 License & Usage
 
-This workflow is part of the Webex Regression Shield project.
+This workflow is part of the CapxApp Regression Shield project.
 Use these scripts to generate core control datasets for automation testing purposes.
 
 ---
 
 **Last Updated**: December 2025  
 **Version**: 1.0  
-**Maintainer**: Webex Test Automation Team
+**Maintainer**: CapxApp Test Automation Team
 

@@ -234,10 +234,10 @@ class CFocusRingReportParser(object):
         for jiraInfo in JiraInfos:
             jiraID = jiraInfo[0]
             title = jiraInfo[1]
-            newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID})** [{title}]\n'''
+            newLine = f'''* **[{jiraID}](https://jira-eng-gpk2.capx.com/jira/browse/{jiraID})** [{title}]\n'''
             message = message + newLine
         
-        message = message + f'''* **[More ... ](https://jira-eng-gpk2.cisco.com/jira/secure/Dashboard.jspa?selectPageId=61721)**'''
+        message = message + f'''* **[More ... ](https://jira-eng-gpk2.capx.com/jira/secure/Dashboard.jspa?selectPageId=61721)**'''
         sendMessageToTeams(message,roomId="a48ab4a0-7d98-11f0-95e9-4735252c61fe")
 
     def ParserReportAndFileBugs(self):
@@ -281,7 +281,7 @@ class CFocusRingReportParser(object):
             # df = df.drop(columns=["Description Without Timestamp"], errors='ignore')
             jiraID,title = self._fileJiraBug(row)
             if jiraID is not None:
-                LOGGER_INFO(f'''New focus ring bug: https://jira-eng-gpk2.cisco.com/jira/browse/{jiraID}''')
+                LOGGER_INFO(f'''New focus ring bug: https://jira-eng-gpk2.capx.com/jira/browse/{jiraID}''')
                 if maxCount is not None:
                     maxCount = maxCount - 1
                 date = datetime.today().date()
@@ -303,7 +303,7 @@ class CFocusRingReportParser(object):
             df.at[index, 'References'] = f'''<b>{row["References"]}</b>'''
 
             if len(data) >0:
-                df.at[index, 'Jira'] = f'''<a href="https://jira-eng-gpk2.cisco.com/jira/browse/{data[0][0]}" target="_blank">{data[0][0]}</a>''' 
+                df.at[index, 'Jira'] = f'''<a href="https://jira-eng-gpk2.capx.com/jira/browse/{data[0][0]}" target="_blank">{data[0][0]}</a>''' 
     
         MarkdownToDataframe.DataframeToHTML(df,htmlPath)
 
